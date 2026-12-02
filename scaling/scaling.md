@@ -106,32 +106,50 @@ ________________________________________
 
 16 — The Demiurge Spectrum (Author's Ceiling of TCC)
 Structural Exception: Demiurges are not subdivided into Starting, Average, Large, or Extra-large. Their standing is determined not by raw destructive output, but by independence from creation, absence of vulnerabilities, non-descent into the world, and the architectural quality of the cosmos itself.
+
 16-A — Local Demiurge
 •	Nature & Scope: A creator whose authority and creative nature are confined within a single local world, isolated universe, pocket realm, or bounded sector of reality.
 •	Constraints: Beyond its native domain or against higher cosmological layers, its creative supremacy ceases to apply. It remains bound by internal laws, finite reserves, emotional limits, or direct defeat by comparable forces, and actively interacts with its creation.
+
 16-B — Bound Demiurge
 •	Nature & Scope: The creator of a vast, multi-layered cosmos (including higher dimensions) that still falls short of absolute autonomy due to direct attachment, internal limits, or world constraints.
 •	Key Identifiers (Any of the following locks an entity into 16-B):
 o	Descent & Interference: Steps down into creation directly or through avatars, communicates with inhabitants, or intervenes in mortal affairs.
 o	Vulnerabilities & Dependence: Possesses confirmed weaknesses (can be harmed, weakened, deceived, or disrupted) or depends on the state, laws, or balance of its creation.
 o	Architectural Limits: Leaves traceable anchors inside the world or presides over a small, flawed, or logically inconsistent cosmology.
+
 16-C — Autonomous Demiurge / Creator-Observer (Absolute Ceiling)
 •	Nature & Scope: The supreme, most coherent formulation of a creator within fiction. It rejects the self-contradictory label of "Boundless"—as anything written exists within the boundary of the work—yet within that boundary, its supremacy is total and unblemished.
 Strict Qualification Criteria for 16-C (The Absolute Architect)
+
 •	Zero Structural Vulnerabilities: No splitting into avatars, emanations, or aspects; no attempts at self-expression inside the creation, and zero dependence on cosmological structures, energy sources, or narrative laws.
+
 •	Absolute Prohibition of Descent: The entity never enters the creation physically, nor through projections, avatars, or voices.
+
 •	Creation as a Pure Drawing: To the entity, the entire colossal cosmology beneath it is strictly a drawing behind one-way glass and nothing more.
+
 •	Informational Sterility: Characters inside the universe have zero knowledge of its existence; there are no cults, prophecies, meta-hints, or hidden references to it anywhere in the world.
+
 •	Zero Emotional Attachment: The entity possesses no love, wrath, pride, pity, or personal interest toward its characters or world, maintaining complete ontological neutrality.
+
 •	Ban on Names and Titles: A vague silhouette or contour may exist, but it has no name, title, or epithet in canon.
+
 •	Completely Unreadable Visuals: Even if depicted visually, its form remains 100% indecipherable, lacking facial features, recognizable anatomy, symbols, or identifiable details.
+
 •	Monumental Cosmological Scale: The universe beneath it must be colossal—at least on par with TCC in structural depth, density, and scale; small or mid-sized verses are automatically disqualified.
+
 •	Trinity of Consistency: Lore, logic, and scaling must interlock seamlessly without plot holes, retcons, or single-box fallacies.
+
 •	Zero Impact from Internal Scaling: Internal power levels mean nothing to the entity and cannot affect it, regardless of how high characters ascend inside the creation.
+
 •	Purposeful Creation: The universe must carry genuine meaning and design rather than existing as an empty ladder of numbers.
+
 •	Ban on Checklist Worlds: A universe built artificially solely to pass the 16-C requirements is instantly rejected.
+
 •	Compelling Story and Moral Core: The creation cannot be a dry encyclopedia; it must feature a gripping saga with real conflict, drama, and moral weight.
+
 •	Absolute Solitude at the Apex: There is no second creator, co-architect, equal peer, or council of absolutes beside it; it stands strictly alone.
+
 •	Total Ban on Fanfiction Worlds: The universe must be 100% original and independent in lore, names, races, and cosmology; any AUs, crossovers, fan-continuations, or remixes of existing franchises are disqualified regardless of the rendering engine used.
 
 
