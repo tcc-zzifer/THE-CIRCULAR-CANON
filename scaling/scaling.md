@@ -206,8 +206,9 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 •	The real-world human author stands strictly outside the scale and is excluded from evaluation.
 
 11. The Law of Price & Impact Classification
-•	Consequence of Action: Every deployment of force carries a mandatory cost—ranging from stamina drain and structural recoil to psychological strain and moral consequences within the narrative.
+•	Consequence of Action (Scope & Nature Exceptions): Every deployment of force carries a mandatory cost—ranging from stamina drain and structural recoil to psychological strain and moral consequences—for entities bound by natural limits. Exceptions exist for beings whose fundamental nature bypasses physical tolls (for example, Mannds, who bear no physical exhaustion due to their innate constitution, though they still experience psychological weight). When a cost exists within a character's nature, it must be strictly accounted for in evaluations.
 •	Three Tiers of Structural Impact:
-o	Fracture / Breach: Piercing or cracking a target without destroying its overall structural mass.
-o	Destruction: Shattering or collapsing a target into debris.
-o	Total Erasure: Complete annihilation of matter or existence without remainder.
+	o	Breaching / Cracking: Piercing or fracturing a target without destroying its overall structural mass.
+	o	Destruction: Shattering or collapsing a target into rubble or debris.
+	o	Total Annihilation: Complete eradication of matter or existence leaving zero remainder.
+
