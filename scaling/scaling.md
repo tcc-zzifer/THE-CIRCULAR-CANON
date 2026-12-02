@@ -136,7 +136,7 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Completely Unreadable Visuals: Even if depicted visually, its form remains 100% indecipherable, lacking facial features, recognizable anatomy, symbols, or identifiable details.
 
-•	Monumental Cosmological Scale: The universe beneath it must be colossal—at least on par with TCC in structural depth, density, and scale; small or mid-sized verses are automatically disqualified.
+• Monumental Cosmological Scale: The cosmology and universe beneath it must be colossal—strictly not smaller than TCC in structural depth, density, and scale; any verse smaller than TCC is automatically disqualified.
 
 •	Trinity of Consistency: Lore, logic, and scaling must interlock seamlessly without plot holes, retcons, or single-box fallacies.
 
