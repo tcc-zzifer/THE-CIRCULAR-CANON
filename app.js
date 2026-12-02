@@ -1,9 +1,6 @@
 const TCC_PAGES = [
   { title: "01 // TCC SCALING CODE", path: "scaling/scaling.md" },
-  { title: "02 // COSMOLOGY ATLAS", path: "cosmology/cosmology.md" },
-  { title: "03 // CHRONICLE: PROLOGUE", path: "lore/chronicle.md" },
-  { title: "04 // DOSSIER: ZZIFMANND", path: "lore/zzifmannd.md" },
-  { title: "05 // DOSSIER: PERJARI & REDCORE", path: "lore/perjari.md" }
+  { title: "02 // LORE & COSMOLOGY", path: "lore-and-cosmology/lore-and-cosmology.md" }
 ];
 
 const params = new URLSearchParams(window.location.search);
