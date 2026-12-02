@@ -152,6 +152,8 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Total Ban on Fanfiction Worlds: The universe must be 100% original and independent in lore, names, races, and cosmology; any AUs, crossovers, fan-continuations, or remixes of existing franchises are disqualified regardless of the rendering engine used.
 
+•	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
+
 
 1. Visual Primacy (Feat >>>>>> Statement)
 •	Only visual media (animation, film, scripted video game cutscenes, comics, manga) are valid for evaluation. Purely textual novels, audio narratives, and unillustrated lore entries are excluded.
