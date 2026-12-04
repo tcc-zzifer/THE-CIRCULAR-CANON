@@ -6,17 +6,41 @@ TCC Deconstruction applies the same structural rigor used to build the TCC cosmo
 Whether you agree with these evaluations or reject them makes no difference to their foundation. Every case study here is grounded in verifiable patterns, primary-source context, and internal consistency rather than community approval.
 ________________________________________
 Case Study 1 — The Factory of Illusion (CapEditz219)
+
 •	Analytical Void (Statement Over Substance): Content farms do not analyze fiction; they reduce complex narratives into 60-second binary labels such as "Wins," "Loses," or "Solos." Stripping characters of their worldbuilding, tactical conditions, and psychological constraints violates every principle of legitimate evaluation. Empty on-screen text layered over stolen footage amounts to nothing more than an unverified Statement—devoid of context, Battle Intelligence (BIQ), or situational mechanics.
+
 •	The Quantity Paradox & Absence of Price: Over a four-year span, CapEditz219 produced more than 5,700 videos (averaging roughly four uploads per day), scaling everything from fictional combatants to kitchen egg whisks and random historical figures. This is not creative labor; it is an algorithmic assembly line. True worldbuilding and serious analysis obey the Law of Price—demanding time, structural weight, and narrative consequence. Automated daily comparisons carry zero artistic cost and leave behind zero dramatic substance.
+
 •	Inflated Metrics vs. Hollow Community: The emptiness of assembly-line output is exposed by the gap between passive traffic and genuine audience loyalty. Despite accumulating over 345,000 subscribers, the associated Discord server holds roughly 3,300 members (with fewer than 600 active online). Viewers scroll through vertical Shorts in a dopamine loop and forget them within seconds. Clickbait generates disposable views, never a dedicated readership or enduring cultural weight.
+
 •	Artistic Parasitism vs. True Authorship: Across thousands of uploads, CapEditz219 has created zero original worlds, zero original characters, and zero independent lore. Repackaging other creators' animation, music, and artwork behind flashy transitions and audio filters does not constitute authorship—it is pure parasitism. Real Creators build universes from zero and abide by their own internal rules; content farmers merely feed off finished media while contributing nothing of their own.
+
 •	Algorithmic Oblivion vs. Structural Legacy: The lifespan of a content-farm editor is tied entirely to platform recommendation engines. The moment algorithms shift, thousands of interchangeable comparison clips vanish into digital irrelevance. Real Architects—who forge coherent cosmologies, original characters, and uncompromising stories—leave behind lasting legacies that audiences study and remember long after viral trends die out.
+
 •	The TCC Directive: Algorithmic marketers manufacture noise; real Creators build worlds. Under the Circular Canon, stolen-footage editors and assembly-line content farms hold zero analytical authority. When the algorithm moves on, the parasites disappear—while genuine creations remain. Pure logic rules here.
 
 ________________________________________
 Case Study 2 — The Anti-VSBW & Anti-Powerscaling Coalition (Performative Opposition)
+
 •	Performative Resistance & Zero Constructive Action: The self-proclaimed "Anti-VSBW" and "Anti-Powerscaling" coalition builds its entire identity on complaining about tiering wikis while doing nothing to fix the underlying analytical flaws. Rather than constructing a coherent, logically grounded framework or establishing fair evaluation standards, they limit themselves to passive mockery, reaction posts, and moral grandstanding. Criticizing a broken system without offering a functional alternative is not intellectual superiority—it is analytical laziness.
+
 •	Erasure of Valid Comparison ("Stan Lee's Fallacy"): Instead of defining proper situational conditions, tactical variables, and narrative rules, this coalition attempts to abolish cross-verse and in-verse comparisons altogether. They hide behind the tired, misapplied cliché—citing Stan Lee's remark that "the winner is whoever the writer wants to win"—to dismiss every serious analytical discussion. Powerscaling, when stripped of pixel-math, hollow statements, and bias, is a completely valid and normal analytical practice for measuring narrative stakes and capability. Using authorial fiat as an excuse to shut down logic destroys media analysis rather than protecting it.
+
 •	Internal Contradiction & Hypocritical Calculation: Despite preaching against scaling systems, members of this coalition cannot even agree on what is actually wrong with VSBW. Worse, whenever their own favorite characters or franchises are challenged, they immediately abandon their anti-scaling stance and engage in the exact same biased, illogical debates—relying on arbitrary headcanons, double standards, and inconsistent math while pretending to stand above the hobby.
+
 •	The TCC Directive: Opposing a flawed system by banning logic entirely is just another form of intellectual cowardice. Under the Circular Canon, structured comparison is recognized as a legitimate, disciplined analytical tool when governed by strict rules and primary-source evidence. Those who refuse to build real standards while secretly practicing the very bias they condemn hold zero credibility. Pure logic rules here.
 
+________________________________________
+Case Study 3 — VS Battles Wiki (Institutionalized Pseudo-Math & Bureaucratic Bias)
+
+•	Pseudo-Mathematical Delusion (Pixel-Scaling & Calc Inflation): VSBW disguises subjective guesswork as hard physics by measuring screen pixels, cloud dispersion, and decorative visual flashes to calculate arbitrary joule values. Artists draw for composition and dramatic impact, not as structural blueprints. By treating artistic exaggeration as literal engineering data, the platform routinely inflates street-level or building-level characters into cosmic tiers based on a single inconsistent frame.
+
+•	Statement Worship & Databook Abuse: Instead of enforcing strict visual primacy, VSBW elevates hyperbolic character dialogue, flowery narration, and marketing databooks above actual on-screen feats. Words like "omnipotent," "infinite," or "dimension" are taken literally without structural proof, allowing weak or poorly written verses to hijack top tiers through empty buzzwords.
+
+•	Linear Chain-Scaling & Erasure of Context (A > B > C): The platform treats combat like a static spreadsheet, assuming that defeating or tagging an opponent automatically grants equal destructive output and speed. It ignores Battle Intelligence (BIQ), elemental counters, preparation, terrain, and the Law of Price—erasing stamina drain, anatomical weak points, and canonical psychological limiters to protect inflated stat profiles.
+
+•	The "Boundless" Paradox & Tier-0 Decay: By maintaining an incoherent "Boundless" ceiling, VSBW encourages checklist worldbuilding and endless pseudoscientific jargon (dimensional tiering abuse and hollow set-theory buzzwords). Instead of rewarding coherent, well-written cosmologies, the system rewards authors and editors who pile up abstract buzzwords to win wiki debates.
+
+•	Mob Bureaucracy & Selective Standards: Profile ratings on VSBW are decided not by objective logic, but by Content Revision Threads (CRTs) dominated by dedicated fanboys and entrenched staff. Popular verses receive endless leniency and composite scaling, while rival or less popular works are subjected to hyper-strict scrutiny and arbitrary downgrades.
+
+•	The TCC Directive: Fake math and wiki bureaucracy do not measure truth; they manufacture tribal status symbols. Under the Circular Canon, pixel calculations, hyperbolic databook statements, linear chain-scaling, and the self-contradictory "Boundless" label are permanently rejected. Evaluation belongs to concrete visual evidence, tactical logic, and structural consistency—never forum consensus. Pure logic rules here.
