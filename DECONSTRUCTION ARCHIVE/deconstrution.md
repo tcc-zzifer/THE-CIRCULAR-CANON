@@ -44,3 +44,18 @@ Case Study 3 — VS Battles Wiki (Institutionalized Pseudo-Math & Bureaucratic B
 •	Mob Bureaucracy & Selective Standards: Profile ratings on VSBW are decided not by objective logic, but by Content Revision Threads (CRTs) dominated by dedicated fanboys and entrenched staff. Popular verses receive endless leniency and composite scaling, while rival or less popular works are subjected to hyper-strict scrutiny and arbitrary downgrades.
 
 •	The TCC Directive: Fake math and wiki bureaucracy do not measure truth; they manufacture tribal status symbols. Under the Circular Canon, pixel calculations, hyperbolic databook statements, linear chain-scaling, and the self-contradictory "Boundless" label are permanently rejected. Evaluation belongs to concrete visual evidence, tactical logic, and structural consistency—never forum consensus. Pure logic rules here.
+
+________________________________________
+Case Study 4 — Modern Fandoms (Tribalism, Agenda-Posting & Media Illiteracy)
+
+•	Proxy Wars Over Storytelling ("The Pixel Wars"): Modern fandoms rarely analyze themes, character motives, or structural craft; instead, they reduce fiction into tribal proxy wars centered on "my character beats yours." Debating narrative depth requires reading comprehension and honesty, whereas memorizing tier buzzwords offers instant ego defense. Once a community becomes obsessed with stat cards, genuine appreciation of the story dies.
+
+•	Agenda-Posting & The "GOAT vs. Fraud" Binary: Nuance has been replaced by stock-market meme culture. Fandoms artificially inflate their favorite character's "stock" while running smear campaigns against rivals. When a character suffers a tactical loss, endures trauma, or pays the narrative Law of Price, the mob ignores the drama and slaps a "Fraud" label on the canvas to farm likes. Vulnerability and struggle—the core of real storytelling—are treated as ammunition for slander.
+
+•	Fanon Override & Harassment of Creators: Communities routinely replace official scripts with collective headcanons, romantic pairings, and fan theories, treating their own fantasies as binding law. When a character acts according to canonical psychology rather than fan expectations, the mob cries "character assassination" and resorts to direct harassment, threats, and brigading against the actual writers and artists.
+
+•	Nostalgia Purism & Fear of Evolution: Generational tribalism splits communities into rigid "old-guards" and newcomers. Nostalgia purists treat childhood installments as untouchable scripture—excusing blatant plot holes out of comfort—while attacking any modern continuation or structural evolution on arrival. They do not love the living universe; they only worship how they felt years ago.
+
+•	Short-Form Tourism & Pseudo-Intellectual Gatekeeping: A massive segment of modern fandoms never engages with primary sources, building their entire understanding from 15-second vertical edits and out-of-context clips. Meanwhile, self-appointed "lore masters" hide basic plots behind stolen academic jargon and artificial complexity to intimidate newcomers and monopolize status.
+
+•	The TCC Directive: Mob consensus, meme slander, and headcanon tyranny hold zero authority under the Circular Canon. Fandoms do not own the canvas—the human architect does. Every work must be evaluated strictly through full primary-source context, canonical psychology, and internal logic, free from tribal noise and short-form distortion. Pure logic rules here.
