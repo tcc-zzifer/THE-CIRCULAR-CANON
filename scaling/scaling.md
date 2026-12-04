@@ -158,6 +158,8 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Substantive Visualized World (No Text-Only "Water" or Contradictory Lore): The creation beneath the Demiurge cannot be a purely text-based construct, a collection of self-contradictory scriptures, or hollow "concepts for the sake of concepts" padded with empty word-salad. In strict alignment with Visual Primacy, the cosmos must be concretely visualized, structurally coherent, and built on tangible substance rather than unillustrated prose or conflicting lore entries; otherwise, 16-C qualification is permanently denied.
 
+•	Non-Directional Speech (Unaddressed Statements of Fact): The entity may vocalize isolated observations behind the one-way glass, provided such speech has zero recipient—directed neither inward toward the creation or its inhabitants, nor outward toward the audience, nor formatted as a personal dialogue. Any spoken line must function purely as a detached, unaddressed statement of fact, akin to impersonal text existing in a vacuum without breaking informational sterility or ontological neutrality.
+
 •	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
