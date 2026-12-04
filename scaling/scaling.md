@@ -287,3 +287,13 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 •	No Superior Archetype: Every well-crafted character carries both narrative strengths and weaknesses, and no archetype is inherently "better" than another—whether a classic superhero, a cosmic dictator, a duty-bound sentinel, or a villain driven by trauma and conviction. Each exists to fulfill a distinct dramatic function within its own story.
 
 •	The Standard of a Bad Character: Under TCC standards, a genuinely poorly written character is not defined by having fewer stat points, minor flaws, or losing a comparison to another figure. A bad character is an empty shell with no actual story, identity, or dramatic role—an entity that possesses nothing memorable beyond raw power and tier inflation.
+
+18. Ontological Status vs. Combat Supremacy (15 Scale vs. 16-A / 16-B):
+
+•	Nature Over Linear Power: The distinction between 15 Scale and 16-A is strictly ontological—separating an inhabitant of higher dimensions (15 Scale) from a creator of a bounded domain (16-A)—rather than a linear step in raw combat power.
+
+•	Vulnerability to Superior Cosmologies: Because 16-A is confined to its local creation and 16-B retains confirmed vulnerabilities, descent, or attachment, a lower-numbered tier can legitimately surpass or defeat them.
+
+•	Example & Rationale: An inhabitant of an 11D+ realm (15-Higher) originating from a vast, deep cosmology effortlessly outscales and crushes a Local Demiurge (16-A) who created only a single 3D universe or pocket world, and under situational conditions can even defeat a flawed or vulnerable Bound Demiurge (16-B). Only at 16-C does complete ontological immunity apply, where internal scaling and higher-dimensional inhabitants hold zero impact.
+
+Note: The 15 Scale vs. 16-A / 16-B scenario above is purely an illustrative example. This principle applies universally across any lower-scale entities or superior cosmologies facing vulnerable 16-A or 16-B Demiurges—with 16-C remaining the sole absolute exception.
