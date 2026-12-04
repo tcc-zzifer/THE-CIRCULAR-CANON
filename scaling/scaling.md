@@ -275,3 +275,11 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 •	Prohibition of Narrative Scorecards: Comparing story quality, character writing, tragedy, backstories, themes, or cultural impact in a competitive "VS" point-scoring format is strictly prohibited. Assigning arbitrary points to narrative elements to declare one story "objectively superior" to another is analytical fraud.
 
 •	Logic vs. Taste Separation: Physical capabilities, structural scale, and tactical mechanics can be analyzed through rigorous logical systems and visual evidence—even if not to 100% mathematical perfection. Narrative appreciation, emotional resonance, and thematic value, however, belong entirely to personal taste. Different stories serve different genres and artistic purposes; reducing subjective storytelling to a scoreboard falsifies both art and analysis.
+
+16. Ban on VS-Style Plot & Writing Comparisons (Subjectivity Boundary)
+
+•    Prohibition of Narrative Scorecards: Comparing story quality, character writing, tragedy, backstories, themes, or cultural impact in a competitive "VS" point-scoring format is strictly prohibited. Assigning arbitrary points to narrative elements to declare one story "objectively superior" to another is analytical fraud.
+
+•	Logic vs. Taste Separation: Physical capabilities, structural scale, and tactical mechanics can be analyzed through rigorous logical systems and visual evidence—even if not to 100% mathematical perfection. Narrative appreciation, emotional resonance, and thematic value, however, belong entirely to personal taste. Different stories serve different genres and artistic purposes; reducing subjective storytelling to a scoreboard falsifies both art and analysis.
+
+•	Narrative Roles & Definition of a Hollow Character: Every character possesses both narrative strengths and flaws, and no archetype is inherently "better" than another—whether a classic superhero, a cosmic dictator, a duty-bound sentinel, or a villain driven by trauma and conviction. Each serves a distinct dramatic role. Under TCC standards, a genuinely poorly written character is not one who loses a stat comparison or has minor imperfections, but a hollow shell that lacks any story, identity, or purpose beyond raw power and tier inflation.
