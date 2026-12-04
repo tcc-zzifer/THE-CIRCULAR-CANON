@@ -160,6 +160,8 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Non-Directional Speech (Unaddressed Statements of Fact): The entity may vocalize isolated observations behind the one-way glass, provided such speech has zero recipient—directed neither inward toward the creation or its inhabitants, nor outward toward the audience, nor formatted as a personal dialogue. Any spoken line must function purely as a detached, unaddressed statement of fact, akin to impersonal text existing in a vacuum without breaking informational sterility or ontological neutrality.
 
+•	Non-Directional & Impersonal Speech (Zero Self-Reference): The entity may vocalize isolated observations behind the one-way glass, provided such speech has zero recipient—directed neither inward toward the creation or its inhabitants, nor outward toward the audience—and contains zero self-reference (never speaking about itself or using first-person pronouns). Any spoken line must function purely as an impersonal, unaddressed statement of fact about the drawing, akin to detached text existing in a vacuum without breaking informational sterility or ontological neutrality.
+
 •	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
