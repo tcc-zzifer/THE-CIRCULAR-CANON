@@ -152,6 +152,10 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Total Ban on Fanfiction Worlds: The universe must be 100% original and independent in lore, names, races, and cosmology; any AUs, crossovers, fan-continuations, or remixes of existing franchises are disqualified regardless of the rendering engine used.
 
+•	Unblemished Ontological Continuity (No Retroactive Ascension): The entity’s autonomous standing must be absolute across the entire canonical history of the work. If the entity was ever humiliated, defeated, depicted as weak, bound, or mortal in an earlier draft, previous canon, or pre-retcon version—and was later rewritten into an "Autonomous Demiurge"—it is permanently disqualified from 16-C and capped at 16-B or lower. True ontological supremacy cannot be retroactively patched onto a flawed character.
+
+•	Innate & Immutable Supremacy (Zero Retcons, Zero Ascension from Below): An Autonomous Demiurge must exist in its supreme, untouchable state from its very first conception and appearance in the work. No character originating from lower tiers (1–15 Scale or 16-A/16-B) can ever ascend, evolve, or "awaken" into 16-C. Furthermore, if the entity was ever humiliated, defeated, depicted as weak, bound, or mortal in an earlier draft, previous canon, or pre-retcon version—and was later rewritten into an Autonomous Demiurge—it is permanently disqualified and capped at 16-B or lower. True supremacy is innate and immutable; it cannot be earned from below or retroactively patched through retcons.
+
 •	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
