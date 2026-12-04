@@ -258,3 +258,6 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 13. Minimum Structural Threshold for a Complete Cosmology
 •	A fictional world does not qualify as a complete, valid cosmology unless it contains at least five structurally distinct dimensions/realms (differing in physical laws, architecture, or ontological nature rather than identical copies) and an established Creator entity (at minimum 16-A — Local Demiurge). Worlds lacking this foundational structural depth and origin point are classified as incomplete fragments or isolated settings rather than full cosmologies.
+
+14. Narrative Primacy & Ban on Plotless Lorebooks
+•	A valid cosmology cannot exist merely as an empty worldbuilding encyclopedia, dry lorebook, or conceptual showcase written solely to inflate scaling tiers. To qualify as a legitimate cosmology, the work must feature a genuine, coherent narrative—complete with driving conflict, character agency, stakes, and plot progression—where the cosmological structure serves the story rather than replacing it. Plotless lore manuals and "cosmology-for-the-sake-of-cosmology" texts are automatically disqualified.
