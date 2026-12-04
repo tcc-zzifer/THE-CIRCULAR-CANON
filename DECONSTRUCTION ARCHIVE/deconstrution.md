@@ -59,3 +59,14 @@ Case Study 4 — Modern Fandoms (Tribalism, Agenda-Posting & Media Illiteracy)
 •	Short-Form Tourism & Pseudo-Intellectual Gatekeeping: A massive segment of modern fandoms never engages with primary sources, building their entire understanding from 15-second vertical edits and out-of-context clips. Meanwhile, self-appointed "lore masters" hide basic plots behind stolen academic jargon and artificial complexity to intimidate newcomers and monopolize status.
 
 •	The TCC Directive: Mob consensus, meme slander, and headcanon tyranny hold zero authority under the Circular Canon. Fandoms do not own the canvas—the human architect does. Every work must be evaluated strictly through full primary-source context, canonical psychology, and internal logic, free from tribal noise and short-form distortion. Pure logic rules here.
+
+________________________________________
+Case Study 5 — The Infinite Content Farm (Monetizing Stolen Fiction via Power & Plot Scaling)
+
+•	The Perpetual Money Engine: Modern internet powerscaling—along with its pseudo-intellectual offshoot, "plot scaling"—has evolved into a zero-effort content farm designed purely to farm views, engagement, and ad revenue off characters created by other people. Without writing a single original line or animating a single frame, editors extract endless monetization from intellectual property they had zero hand in building.
+
+•	Infinite Permutations, Zero Substance: By reducing complex characters into interchangeable stat checklists (Strength, Speed, Hax) or arbitrary writing scorecards (Tragedy, Depth, Symbolism), content farmers generate an endless conveyor belt of 15-second matchups. The same character can be recycled across hundreds of identical videos, flipping outcomes at will simply to bait fresh waves of comment-section outrage.
+
+•	Weaponized Rage-Bait & Algorithmic Parasitism: Outrage is the primary currency of this economy. Absurd claims—such as elevating street-level or star-level characters to "Tier 0" through out-of-context interviews or isolated panels—are deliberately engineered to provoke tribal arguments, boosting algorithmic retention while contributing zero genuine insight to fiction.
+
+•	The TCC Directive: Parasitic content farms and algorithmic rage-baiters treat storytelling as cheap fuel for a view-count machine. Under the Circular Canon, both stat-card farming and competitive plot-scaling are exposed for what they truly are: intellectual parasitism disguised as analysis. Create your own world, respect primary-source truth, or step off the stage. Pure logic rules here.
