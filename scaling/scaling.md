@@ -261,3 +261,7 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 14. Narrative Primacy & Ban on Plotless Lorebooks
 •	A valid cosmology cannot exist merely as an empty worldbuilding encyclopedia, dry lorebook, or conceptual showcase written solely to inflate scaling tiers. To qualify as a legitimate cosmology, the work must feature a genuine, coherent narrative—complete with driving conflict, character agency, stakes, and plot progression—where the cosmological structure serves the story rather than replacing it. Plotless lore manuals and "cosmology-for-the-sake-of-cosmology" texts are automatically disqualified.
+
+15. Mandatory Inclusion of Narrative Losses & Infinite Situational Variance
+•	Rejection of the "Plot-Induced Stupidity" Excuse: Canonical defeats, tactical blunders, and so-called "plot losses" are never dismissed as outliers or ignored to protect a character's rating. On-screen failures prove that a combatant is fallible, capable of miscalculation, susceptible to tunnel vision, and bound by hard operational limits.
+•	The Law of Astronomical Variables: Real confrontations are never decided in a sterile vacuum of static stats. Every engagement is governed by an astronomical web of situational variables—timing, blind spots, terrain irregularities, micro-distractions, psychological pressure, weather, footing, and split-second hesitation. No character possesses flawless omniscience in battle; accounting for these countless factors is mandatory in every TCC evaluation.
