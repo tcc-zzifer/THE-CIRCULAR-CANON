@@ -162,7 +162,7 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Non-Directional & Impersonal Speech (Zero Self-Reference): The entity may vocalize isolated observations behind the one-way glass, provided such speech has zero recipient—directed neither inward toward the creation or its inhabitants, nor outward toward the audience—and contains zero self-reference (never speaking about itself or using first-person pronouns). Any spoken line must function purely as an impersonal, unaddressed statement of fact about the drawing, akin to detached text existing in a vacuum without breaking informational sterility or ontological neutrality.
 
-•	Total Ban on Projections & Mandatory Authentic Presence: The entity cannot manifest, split, or operate through projections, avatars, echoes, or proxy silhouettes—neither inside the creation nor behind the one-way glass. Any visual depiction of the 16-C entity behind the glass must represent its actual, singular, indivisible self—rendered blurred, obscured, and completely indecipherable to preserve ontological sterility, yet genuinely present as the true original rather than a surrogate or hollow shell.
+•	Absolute Ban on Projections (Inside or Behind the Glass): The entity cannot use, cast, or appear as a projection, avatar, or surrogate anywhere—neither inside the creation nor even behind the one-way glass. Any blurred, indecipherable silhouette shown behind the glass must be the true, singular 16-C entity itself, never a projection.
 
 •	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
