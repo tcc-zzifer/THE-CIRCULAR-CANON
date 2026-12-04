@@ -156,6 +156,8 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Innate & Immutable Supremacy (Zero Retcons, Zero Ascension from Below): An Autonomous Demiurge must exist in its supreme, untouchable state from its very first conception and appearance in the work. No character originating from lower tiers (1–15 Scale or 16-A/16-B) can ever ascend, evolve, or "awaken" into 16-C. Furthermore, if the entity was ever humiliated, defeated, depicted as weak, bound, or mortal in an earlier draft, previous canon, or pre-retcon version—and was later rewritten into an Autonomous Demiurge—it is permanently disqualified and capped at 16-B or lower. True supremacy is innate and immutable; it cannot be earned from below or retroactively patched through retcons.
 
+•	Substantive Visualized World (No Text-Only "Water" or Contradictory Lore): The creation beneath the Demiurge cannot be a purely text-based construct, a collection of self-contradictory scriptures, or hollow "concepts for the sake of concepts" padded with empty word-salad. In strict alignment with Visual Primacy, the cosmos must be concretely visualized, structurally coherent, and built on tangible substance rather than unillustrated prose or conflicting lore entries; otherwise, 16-C qualification is permanently denied.
+
 •	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
