@@ -257,15 +257,21 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 •	Strict Prohibition of "Possibly" & Speculative Inflation: Lack of a definitive rating is never grounds for endless forum debates, chain-scaling gymnastics, or slapping speculative labels such as "Possibly" onto a profile. An entity is rated strictly by what is concretely proven—never by guesswork.
 
 13. Minimum Structural Threshold for a Complete Cosmology
+
 •	A fictional world does not qualify as a complete, valid cosmology unless it contains at least five structurally distinct dimensions/realms (differing in physical laws, architecture, or ontological nature rather than identical copies) and an established Creator entity (at minimum 16-A — Local Demiurge). Worlds lacking this foundational structural depth and origin point are classified as incomplete fragments or isolated settings rather than full cosmologies.
 
 14. Narrative Primacy & Ban on Plotless Lorebooks
+
 •	A valid cosmology cannot exist merely as an empty worldbuilding encyclopedia, dry lorebook, or conceptual showcase written solely to inflate scaling tiers. To qualify as a legitimate cosmology, the work must feature a genuine, coherent narrative—complete with driving conflict, character agency, stakes, and plot progression—where the cosmological structure serves the story rather than replacing it. Plotless lore manuals and "cosmology-for-the-sake-of-cosmology" texts are automatically disqualified.
 
 15. Mandatory Inclusion of Narrative Losses & Infinite Situational Variance
+
 •	Rejection of the "Plot-Induced Stupidity" Excuse: Canonical defeats, tactical blunders, and so-called "plot losses" are never dismissed as outliers or ignored to protect a character's rating. On-screen failures prove that a combatant is fallible, capable of miscalculation, susceptible to tunnel vision, and bound by hard operational limits.
+
 •	The Law of Astronomical Variables: Real confrontations are never decided in a sterile vacuum of static stats. Every engagement is governed by an astronomical web of situational variables—timing, blind spots, terrain irregularities, micro-distractions, psychological pressure, weather, footing, and split-second hesitation. No character possesses flawless omniscience in battle; accounting for these countless factors is mandatory in every TCC evaluation.
 
 16. Ban on VS-Style Plot & Writing Comparisons (Subjectivity Boundary)
+
 •	Prohibition of Narrative Scorecards: Comparing story quality, character writing, tragedy, backstories, themes, or cultural impact in a competitive "VS" point-scoring format is strictly prohibited. Assigning arbitrary points to narrative elements to declare one story "objectively superior" to another is analytical fraud.
+
 •	Logic vs. Taste Separation: Physical capabilities, structural scale, and tactical mechanics can be analyzed through rigorous logical systems and visual evidence—even if not to 100% mathematical perfection. Narrative appreciation, emotional resonance, and thematic value, however, belong entirely to personal taste. Different stories serve different genres and artistic purposes; reducing subjective storytelling to a scoreboard falsifies both art and analysis.
