@@ -110,6 +110,7 @@ Structural Exception: Demiurges are not subdivided into Starting, Average, Large
 16-A — Local Demiurge
 •	Nature & Scope: A creator whose authority and creative nature are confined within a single local world, isolated universe, pocket realm, or bounded sector of reality.
 •	Constraints: Beyond its native domain or against higher cosmological layers, its creative supremacy ceases to apply. It remains bound by internal laws, finite reserves, emotional limits, or direct defeat by comparable forces, and actively interacts with its creation.
+•	Note (15 Scale Inhabitant vs. 16-A Local Creator): The distinction between 15 Scale and 16-A is strictly ontological—separating an inhabitant living inside higher dimensions (15 Scale) from the creator of a bounded, local structure (16-A). Even though 15 Scale entities operate within higher dimensions, they remain inhabitants rather than creators of their framework; conversely, a 16-A entity is a true creator, but strictly of a localized domain. Consequently, an inhabitant of higher dimensions (15 Scale) from a vast cosmology can readily outscale and defeat a 16-A Demiurge whose authority is limited to a local universe or pocket realm.
 
 16-B — Bound Demiurge
 •	Nature & Scope: The creator of a vast, multi-layered cosmos (including higher dimensions) that still falls short of absolute autonomy due to direct attachment, internal limits, or world constraints.
