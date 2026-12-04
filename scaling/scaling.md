@@ -255,3 +255,6 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 •	Natural Ambiguity Over Forced Ratings: It is completely valid and expected for certain entities to lack a precise, fixed tier when their canonical feats or cosmological limits are intentionally undefined or unquantifiable.
 
 •	Strict Prohibition of "Possibly" & Speculative Inflation: Lack of a definitive rating is never grounds for endless forum debates, chain-scaling gymnastics, or slapping speculative labels such as "Possibly" onto a profile. An entity is rated strictly by what is concretely proven—never by guesswork.
+
+13. Minimum Structural Threshold for a Complete Cosmology
+•	A fictional world does not qualify as a complete, valid cosmology unless it contains at least five structurally distinct dimensions/realms (differing in physical laws, architecture, or ontological nature rather than identical copies) and an established Creator entity (at minimum 16-A — Local Demiurge). Worlds lacking this foundational structural depth and origin point are classified as incomplete fragments or isolated settings rather than full cosmologies.
