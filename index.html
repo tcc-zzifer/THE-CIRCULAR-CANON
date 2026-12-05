@@ -3,63 +3,582 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TCC — THE CIRCULAR CANON</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>THE CIRCULAR CANON — Official Archive</title>
+  <style>
+    :root {
+      --bg-void: #0b0c0e;
+      --bg-panel: #121417;
+      --bg-elevated: #181b20;
+      --border-steel: #2a2f37;
+      --border-active: #d97724;
+      --accent-amber: #e68a2e;
+      --accent-amber-dim: rgba(230, 138, 46, 0.14);
+      --accent-cyan: #5bc0be;
+      --text-primary: #e2e6ec;
+      --text-secondary: #9aa3b0;
+      --text-muted: #636c7a;
+      --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: "Consolas", "JetBrains Mono", "Courier New", monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-void);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(230, 138, 46, 0.05) 0%, transparent 55%),
+        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+      background-size: 100% 100%, 32px 32px, 32px 32px;
+    }
+
+    /* TOP HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 12, 14, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: var(--font-mono);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--text-primary);
+      text-transform: uppercase;
+    }
+
+    .brand-title span {
+      color: var(--accent-amber);
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* NAVIGATION TABS */
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      background: var(--bg-panel);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-steel);
+      padding: 8px 14px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--text-secondary);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: var(--accent-amber-dim);
+      border-color: var(--border-active);
+      color: var(--accent-amber);
+    }
+
+    /* MAIN WORKSPACE */
+    .workspace {
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 24px;
+      flex: 1;
+    }
+
+    /* SIDEBAR TOC */
+    aside {
+      position: sticky;
+      top: 78px;
+      align-self: start;
+      background: var(--bg-panel);
+      border: 1px solid var(--border-steel);
+      padding: 16px;
+      max-height: calc(100vh - 100px);
+      overflow-y: auto;
+    }
+
+    .aside-header {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent-amber);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border-steel);
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .toc-list a {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 4px 6px;
+      border-left: 2px solid transparent;
+      transition: all 0.14s ease;
+      word-break: break-word;
+    }
+
+    .toc-list a:hover {
+      color: var(--text-primary);
+      border-left-color: var(--accent-amber);
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    /* DOCUMENT VIEWPORT */
+    main {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-steel);
+      padding: 32px 36px;
+      min-width: 0;
+    }
+
+    .doc-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-steel);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .doc-toolbar a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      border: 1px solid rgba(91, 192, 190, 0.35);
+      padding: 4px 10px;
+      transition: background 0.15s ease;
+    }
+
+    .doc-toolbar a:hover {
+      background: rgba(91, 192, 190, 0.1);
+    }
+
+    /* RENDERED CONTENT STYLES */
+    .doc-body h1 {
+      font-family: var(--font-mono);
+      font-size: 1.55rem;
+      color: var(--accent-amber);
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+
+    .doc-body h2 {
+      font-family: var(--font-mono);
+      font-size: 1.18rem;
+      color: var(--text-primary);
+      margin-top: 28px;
+      margin-bottom: 12px;
+      padding-left: 10px;
+      border-left: 3px solid var(--accent-amber);
+    }
+
+    .doc-body h3 {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      color: var(--accent-cyan);
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    .doc-body p {
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    .doc-body hr {
+      border: none;
+      border-top: 1px solid var(--border-steel);
+      margin: 26px 0;
+    }
+
+    .doc-body ul {
+      list-style: none;
+      margin: 10px 0 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .doc-body li {
+      position: relative;
+      padding-left: 18px;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+
+    .doc-body li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--accent-amber);
+      font-family: var(--font-mono);
+    }
+
+    .doc-body li.sub-item {
+      margin-left: 22px;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .doc-body li.sub-item::before {
+      content: "›";
+      color: var(--accent-cyan);
+    }
+
+    .lead-label {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .notice-box {
+      background: var(--bg-elevated);
+      border-left: 3px solid var(--accent-amber);
+      padding: 14px 16px;
+      margin: 14px 0 20px;
+      color: var(--text-secondary);
+      font-size: 0.93rem;
+    }
+
+    .status-msg {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      color: var(--accent-amber);
+      padding: 24px 0;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border-steel);
+      background: var(--bg-panel);
+      padding: 16px 20px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+    }
+
+    /* BACK TO TOP */
+    #topBtn {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: var(--bg-elevated);
+      color: var(--accent-amber);
+      border: 1px solid var(--border-active);
+      padding: 8px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      cursor: pointer;
+      display: none;
+      z-index: 99;
+    }
+
+    #topBtn:hover {
+      background: var(--accent-amber-dim);
+    }
+
+    @media (max-width: 860px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+      aside {
+        position: static;
+        max-height: none;
+      }
+      main {
+        padding: 22px 18px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header class="topbar">
-    <a href="index.html" class="brand">
-      <span class="brand-main">TCC<sup>™</sup></span>
-      <span class="brand-sub">(THE CIRCULAR CANON) ❯</span>
-    </a>
-    <nav class="nav-links">
-      <a href="reader.html?file=scaling/scaling.md">SCALING CODE</a>
-      <a href="reader.html?file=lore-and-cosmology/lore-and-cosmology.md">LORE & COSMOLOGY</a>
-      <a href="#archive">ARCHIVE / LORE</a>
-    </nav>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-title">THE <span>CIRCULAR</span> CANON</div>
+        <div class="brand-sub">AUTHOR: ZZIFER // MONOLITH ARCHIVE</div>
+      </div>
+      <nav id="navTabs">
+        <button class="tab-btn active" data-doc="scaling">TCC SCALING 4.0</button>
+        <button class="tab-btn" data-doc="deconstruction">DECONSTRUCTION ARCHIVE</button>
+        <button class="tab-btn" data-doc="lore">LORE &amp; COSMOLOGY</button>
+      </nav>
+    </div>
   </header>
 
-  <main class="hero-container">
-    <section class="hero-block">
-      <div class="circle-emblem">
-        <div class="ring outer"></div>
-        <div class="ring mid"></div>
-        <div class="ring inner"></div>
-        <div class="emblem-core">
-          <h1>TCC<sup>™</sup></h1>
-          <p class="tcc-subtitle">(THE CIRCULAR CANON) ❯</p>
-        </div>
+  <div class="workspace">
+    <aside>
+      <div class="aside-header">// INDEX NAVIGATION</div>
+      <ul class="toc-list" id="tocList">
+        <li><a href="#">Loading structure...</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <div class="doc-toolbar">
+        <span id="filePathDisplay">SOURCE: scaling/scaling.md</span>
+        <a id="githubLink" href="https://github.com/tcc-zzifer/THE-CIRCULAR-CANON/blob/main/scaling/scaling.md" target="_blank" rel="noopener">VIEW RAW ON GITHUB ↗</a>
       </div>
-
-      <p class="hero-desc">
-        Official analytical standard, 16-tier scale, and independent universe.
-        Visual truth. Law of Price. Pure logic without compromises.
-      </p>
-
-      <div class="cards-grid" id="archive">
-        <a href="reader.html?file=scaling/scaling.md" class="sector-card">
-          <span class="sector-tag">SECTOR 01 // RULES</span>
-          <h2>TCC SCALING 4.0</h2>
-          <p>Code of rules, Visual Primacy, Asymmetry of Scale, and the four locks of 16-C.</p>
-        </a>
-
-        <a href="reader.html?file=cosmology/cosmology.md" class="sector-card">
-          <span class="sector-tag">SECTOR 02 // STRUCTURE</span>
-          <h2>COSMOLOGY ATLAS</h2>
-          <p>World 0 (Manndra, Redcore), cascade of absorbing circles, Spheres of Code and Time.</p>
-        </a>
-
-        <a href="reader.html?file=lore/chronicle.md" class="sector-card">
-          <span class="sector-tag">SECTOR 03 // SAGA</span>
-          <h2>CHRONICLES & DOSSIERS</h2>
-          <p>Chronicle of Emperor Zzifmannd, the schism with Zzifi Light, Perjari, and factions.</p>
-        </a>
+      <div class="doc-body" id="docContent">
+        <div class="status-msg">[INITIALIZING ARCHIVE STREAM...]</div>
       </div>
-    </section>
-  </main>
+    </main>
+  </div>
 
-  <footer class="footer">
-    <span>CREATED BY ZZIFER // PURE LOGIC RULES HERE</span>
+  <footer>
+    THE CIRCULAR CANON — PURE LOGIC RULES HERE // ALL RIGHTS RESERVED TO THE ARCHITECT
   </footer>
-</body>
-</html>
+
+  <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">▲ TOP</button>
+
+  <script>
+    const REPO_OWNER = "tcc-zzifer";
+    const REPO_NAME = "THE-CIRCULAR-CANON";
+    const BRANCH = "main";
+
+    const DOCS = {
+      scaling: {
+        title: "TCC SCALING 4.0",
+        path: "scaling/scaling.md"
+      },
+      deconstruction: {
+title: "DECONSTRUCTION ARCHIVE",
+path: "DECONSTRUCTION ARCHIVE/deconstrution.md"
+},
+lore: {
+title: "LORE & COSMOLOGY",
+path: "lore and cosmology/lore and cosmology.md"
+}
+};
+const docContent = document.getElementById("docContent");
+const tocList = document.getElementById("tocList");
+const filePathDisplay = document.getElementById("filePathDisplay");
+const githubLink = document.getElementById("githubLink");
+const tabButtons = document.querySelectorAll(".tab-btn");
+const topBtn = document.getElementById("topBtn");
+function escapeHtml(str) {
+return str
+.replace(/&/g, "&")
+.replace(/</g, "<")
+.replace(/>/g, ">");
+}
+function formatInline(text) {
+let safe = escapeHtml(text);
+// Markdown bold text
+safe = safe.replace(/**(.+?)**/g, '$1');
+// Highlight "Label:" at the start of bullet items
+safe = safe.replace(/^([^:]{2,75}:)(\s)/, '$1$2');
+return safe;
+}
+function slugify(text, idx) {
+return "sec-" + idx + "-" + text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+}
+function parseTCCDocument(rawText) {
+const lines = rawText.replace(/\r\n/g, "\n").split("\n");
+let html = "";
+let toc = [];
+let inList = false;
+let secCounter = 0;
+const closeList = () => {
+if (inList) {
+html += "\n";
+inList = false;
+}
+};
+lines.forEach((rawLine, index) => {
+const trimmed = rawLine.trim();
+if (!trimmed) {
+closeList();
+return;
+}
+// Horizontal divider lines (____ or ---)
+if (/^[_-]{5,}$/.test(trimmed)) {
+closeList();
+html += "\n";
+return;
+}
+// Markdown headings (#, ##, ###)
+const mdHeading = trimmed.match(/^(#{1,3})\s+(.+)$/);
+if (mdHeading) {
+closeList();
+const level = mdHeading[1].length;
+const title = mdHeading[2];
+const id = slugify(title, ++secCounter);
+html += <h${level} id="${id}">${escapeHtml(title)}</h${level}>\n;
+if (level <= 2) toc.push({ id, title });
+return;
+}
+// Notice block
+if (trimmed.startsWith("Notice:")) {
+closeList();
+html += <div class="notice-box">${formatInline(trimmed)}</div>\n;
+return;
+}
+// Bullet items (• or * or -)
+if (/^[•-]\s+/.test(trimmed)) {
+if (!inList) {
+html += "\n";
+inList = true;
+}
+const content = trimmed.replace(/^[•-]\s+/, "");
+html += <li>${formatInline(content)}</li>\n;
+return;
+}
+// Sub-bullets (o\t or indented o )
+if (/^o(\t|\s{2,})/.test(trimmed)) {
+if (!inList) {
+html += "\n";
+inList = true;
+}
+const content = trimmed.replace(/^o(\t|\s{2,})/, "");
+html += <li class="sub-item">${formatInline(content)}</li>\n;
+return;
+}
+// First line main title
+if (index === 0) {
+closeList();
+const id = slugify(trimmed, ++secCounter);
+html += <h1 id="${id}">${escapeHtml(trimmed)}</h1>\n;
+toc.push({ id, title: trimmed });
+return;
+}
+// Numbered Rules / Scales / Case Studies / 16-A..C headers
+const isSectionHeader =
+/^\d+.\s+[A-Z]/.test(trimmed) ||
+/^\d+\s+Scale\b/i.test(trimmed) ||
+/^16\s+[—-]\s+/.test(trimmed) ||
+/^16-[ABC]\s+[—-]\s+/.test(trimmed) ||
+/^Case Study\s+\d+/i.test(trimmed) ||
+/^(Author's Vision|Built Specifically|Tier Hierarchy|Purpose & Analytical Standard|Strict Qualification Criteria)/i.test(trimmed);
+if (isSectionHeader) {
+closeList();
+const id = slugify(trimmed, ++secCounter);
+html += <h2 id="${id}">${escapeHtml(trimmed)}</h2>\n;
+toc.push({ id, title: trimmed });
+return;
+}
+// Standard paragraph
+closeList();
+html += <p>${formatInline(trimmed)}</p>\n;
+});
+closeList();
+return { html, toc };
+}
+async function loadDoc(key) {
+const cfg = DOCS[key] || DOCS.scaling;
+tabButtons.forEach(btn => {
+btn.classList.toggle("active", btn.dataset.doc === key);
+});
+const encodedPath = cfg.path.split("/").map(encodeURIComponent).join("/");
+const rawUrl = https://githubusercontent.com{REPO_OWNER}/${REPO_NAME}/${BRANCH}/${encodedPath};
+const blobUrl = https://github.com{REPO_OWNER}/${REPO_NAME}/blob/${BRANCH}/${encodedPath};
+filePathDisplay.textContent = SOURCE: ${cfg.path};
+githubLink.href = blobUrl;
+docContent.innerHTML = <div class="status-msg">[LOADING ${escapeHtml(cfg.path)}...]</div>;
+tocList.innerHTML = <li><a href="#">Parsing index...</a></li>;
+try {
+const res = await fetch(rawUrl);
+if (!res.ok) throw new Error(HTTP ${res.status});
+const text = await res.text();
+if (!text.trim()) {
+docContent.innerHTML = <div class="notice-box">This archive section is currently empty or scheduled for future release.</div>;
+tocList.innerHTML = <li><a href="#">No sections yet</a></li>;
+return;
+}
+const { html, toc } = parseTCCDocument(text);
+docContent.innerHTML = html;
+if (toc.length > 0) {
+tocList.innerHTML = toc
+.map(item => <li><a href="#${item.id}">${escapeHtml(item.title)}</a></li>)
+.join("");
+} else {
+tocList.innerHTML = <li><a href="#">Document loaded</a></li>;
+}
+} catch (err) {
+docContent.innerHTML =  <div class="notice-box"> <strong>[ARCHIVE STREAM ERROR]</strong><br/> Could not fetch <code>${escapeHtml(cfg.path)}</code> (${escapeHtml(err.message)}).<br/> Verify that the repository is public and the file path matches exactly. </div>;
+tocList.innerHTML = <li><a href="#">Unavailable</a></li>;
+}
+}
+tabButtons.forEach(btn => {
+btn.addEventListener("click", () => {
+const key = btn.dataset.doc;
+history.replaceState(null, "", #${key});
+loadDoc(key);
+});
+});
+window.addEventListener("scroll", () => {
+topBtn.style.display = window.scrollY > 360 ? "block" : "none";
+});
+// Initial load based on URL hash (#scaling, #deconstruction, #lore)
+const initialHash = window.location.hash.replace("#", "");
+loadDoc(DOCS[initialHash] ? initialHash : "scaling");
