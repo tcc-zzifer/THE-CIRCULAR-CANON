@@ -165,6 +165,8 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Absolute Ban on Projections (Inside or Behind the Glass): The entity cannot use, cast, or appear as a projection, avatar, or surrogate anywhere—neither inside the creation nor even behind the one-way glass. Any blurred, indecipherable silhouette shown behind the glass must be the true, singular 16-C entity itself, never a projection.
 
+•	Qualitative Supremacy & Absolute Authorship (Why 16-C Stands Above Everything): Because the 16-C entity exists qualitatively above the entire creation behind one-way glass, every single event, law, hierarchy, and cosmic battle inside the world is purely its own design and fiction. Even if an internal deity or supreme entity within the canvas annihilates the entire internal cosmology, that destruction occurs strictly within the story drawn on the sheet—never affecting the sheet's true foundation or leaving the slightest mark on the 16-C entity itself. Only 16-C can erase the canvas as a whole, for the obvious reason that the entire creation is nothing more than its own fictional drawing.
+
 •	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
