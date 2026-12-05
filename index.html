@@ -6,17 +6,18 @@
   <title>THE CIRCULAR CANON — Official Archive</title>
   <style>
     :root {
-      --bg-void: #0b0c0e;
-      --bg-panel: #121417;
-      --bg-elevated: #181b20;
-      --border-steel: #2a2f37;
-      --border-active: #d97724;
-      --accent-amber: #e68a2e;
-      --accent-amber-dim: rgba(230, 138, 46, 0.14);
-      --accent-cyan: #5bc0be;
-      --text-primary: #e2e6ec;
-      --text-secondary: #9aa3b0;
-      --text-muted: #636c7a;
+      --bg-void: #0a0b0d;
+      --bg-panel: #111317;
+      --bg-elevated: #171a20;
+      --border-steel: #282d36;
+      --border-active: #e07a22;
+      --accent-amber: #eb892b;
+      --accent-amber-dim: rgba(235, 137, 43, 0.14);
+      --accent-cyan: #58c4c2;
+      --accent-red: #d9534f;
+      --text-primary: #e4e8ef;
+      --text-secondary: #9da6b5;
+      --text-muted: #646e7d;
       --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
       --font-mono: "Consolas", "JetBrains Mono", "Courier New", monospace;
     }
@@ -40,24 +41,23 @@
       display: flex;
       flex-direction: column;
       background-image:
-        radial-gradient(circle at 50% 0%, rgba(230, 138, 46, 0.05) 0%, transparent 55%),
+        radial-gradient(circle at 50% 0%, rgba(235, 137, 43, 0.06) 0%, transparent 55%),
         linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
         linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
       background-size: 100% 100%, 32px 32px, 32px 32px;
     }
 
-    /* TOP HEADER */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(11, 12, 14, 0.94);
+      background: rgba(10, 11, 13, 0.95);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border-steel);
     }
 
     .header-inner {
-      max-width: 1280px;
+      max-width: 1300px;
       margin: 0 auto;
       padding: 14px 20px;
       display: flex;
@@ -65,11 +65,6 @@
       align-items: center;
       justify-content: space-between;
       gap: 14px;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
     }
 
     .brand-title {
@@ -93,7 +88,6 @@
       text-transform: uppercase;
     }
 
-    /* NAVIGATION TABS */
     nav {
       display: flex;
       flex-wrap: wrap;
@@ -111,7 +105,7 @@
       letter-spacing: 0.06em;
       text-transform: uppercase;
       cursor: pointer;
-      transition: all 0.16s ease;
+      transition: all 0.15s ease;
     }
 
     .tab-btn:hover {
@@ -125,19 +119,17 @@
       color: var(--accent-amber);
     }
 
-    /* MAIN WORKSPACE */
     .workspace {
-      max-width: 1280px;
+      max-width: 1300px;
       width: 100%;
       margin: 0 auto;
       padding: 24px 20px 64px;
       display: grid;
-      grid-template-columns: 260px 1fr;
+      grid-template-columns: 270px 1fr;
       gap: 24px;
       flex: 1;
     }
 
-    /* SIDEBAR TOC */
     aside {
       position: sticky;
       top: 78px;
@@ -164,13 +156,13 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
     .toc-list a {
       display: block;
       font-family: var(--font-mono);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--text-secondary);
       text-decoration: none;
       padding: 4px 6px;
@@ -182,10 +174,9 @@
     .toc-list a:hover {
       color: var(--text-primary);
       border-left-color: var(--accent-amber);
-      background: rgba(255, 255, 255, 0.02);
+      background: rgba(255, 255, 255, 0.03);
     }
 
-    /* DOCUMENT VIEWPORT */
     main {
       background: var(--bg-panel);
       border: 1px solid var(--border-steel);
@@ -210,28 +201,26 @@
     .doc-toolbar a {
       color: var(--accent-cyan);
       text-decoration: none;
-      border: 1px solid rgba(91, 192, 190, 0.35);
+      border: 1px solid rgba(88, 196, 194, 0.35);
       padding: 4px 10px;
-      transition: background 0.15s ease;
     }
 
     .doc-toolbar a:hover {
-      background: rgba(91, 192, 190, 0.1);
+      background: rgba(88, 196, 194, 0.1);
     }
 
-    /* RENDERED CONTENT STYLES */
     .doc-body h1 {
       font-family: var(--font-mono);
-      font-size: 1.55rem;
+      font-size: 1.5rem;
       color: var(--accent-amber);
       letter-spacing: 0.04em;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       text-transform: uppercase;
     }
 
     .doc-body h2 {
       font-family: var(--font-mono);
-      font-size: 1.18rem;
+      font-size: 1.15rem;
       color: var(--text-primary);
       margin-top: 28px;
       margin-bottom: 12px;
@@ -302,9 +291,26 @@
       background: var(--bg-elevated);
       border-left: 3px solid var(--accent-amber);
       padding: 14px 16px;
-      margin: 14px 0 20px;
+      margin: 12px 0 18px;
       color: var(--text-secondary);
-      font-size: 0.93rem;
+      font-size: 0.94rem;
+    }
+
+    .critique-box {
+      background: rgba(217, 83, 79, 0.08);
+      border-left: 3px solid var(--accent-red);
+      padding: 14px 16px;
+      margin: 12px 0 18px;
+      color: var(--text-primary);
+      font-size: 0.94rem;
+    }
+
+    .signoff-box {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      color: var(--accent-amber);
+      margin-top: 16px;
+      letter-spacing: 0.04em;
     }
 
     .status-msg {
@@ -314,7 +320,6 @@
       padding: 24px 0;
     }
 
-    /* FOOTER */
     footer {
       border-top: 1px solid var(--border-steel);
       background: var(--bg-panel);
@@ -326,7 +331,6 @@
       letter-spacing: 0.06em;
     }
 
-    /* BACK TO TOP */
     #topBtn {
       position: fixed;
       bottom: 22px;
@@ -380,17 +384,17 @@
     <aside>
       <div class="aside-header">// INDEX NAVIGATION</div>
       <ul class="toc-list" id="tocList">
-        <li><a href="#">Loading structure...</a></li>
+        <li><a href="#">Initializing...</a></li>
       </ul>
     </aside>
 
     <main>
       <div class="doc-toolbar">
         <span id="filePathDisplay">SOURCE: scaling/scaling.md</span>
-        <a id="githubLink" href="https://github.com/tcc-zzifer/THE-CIRCULAR-CANON/blob/main/scaling/scaling.md" target="_blank" rel="noopener">VIEW RAW ON GITHUB ↗</a>
+        <a id="githubLink" href="https://github.com/tcc-zzifer/THE-CIRCULAR-CANON/blob/main/scaling/scaling.md" target="_blank" rel="noopener">OPEN FILE ON GITHUB ↗</a>
       </div>
       <div class="doc-body" id="docContent">
-        <div class="status-msg">[INITIALIZING ARCHIVE STREAM...]</div>
+        <div class="status-msg">[LOADING ARCHIVE DATA...]</div>
       </div>
     </main>
   </div>
@@ -407,11 +411,11 @@
     const BRANCH = "main";
 
     const DOCS = {
-      scaling: {
-        title: "TCC SCALING 4.0",
-        path: "scaling/scaling.md"
-      },
-      deconstruction: {
+scaling: {
+title: "TCC SCALING 4.0",
+path: "scaling/scaling.md"
+},
+deconstruction: {
 title: "DECONSTRUCTION ARCHIVE",
 path: "DECONSTRUCTION ARCHIVE/deconstrution.md"
 },
@@ -434,14 +438,52 @@ return str
 }
 function formatInline(text) {
 let safe = escapeHtml(text);
-// Markdown bold text
 safe = safe.replace(/**(.+?)**/g, '$1');
-// Highlight "Label:" at the start of bullet items
-safe = safe.replace(/^([^:]{2,75}:)(\s)/, '$1$2');
+safe = safe.replace(/^([^:]{2,85}:)(\s)/, '$1$2');
 return safe;
 }
 function slugify(text, idx) {
-return "sec-" + idx + "-" + text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+const clean = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+return "sec-" + idx + (clean ? "-" + clean : "");
+}
+function decodeBase64Utf8(base64) {
+const binary = atob(base64.replace(/\s/g, ""));
+const bytes = new Uint8Array(binary.length);
+for (let i = 0; i < binary.length; i++) {
+bytes[i] = binary.charCodeAt(i);
+}
+return new TextDecoder("utf-8").decode(bytes);
+}
+async function fetchMarkdownSource(path) {
+const encodedPath = path.split("/").map(encodeURIComponent).join("/");
+// 1. Try relative path first (works directly on GitHub Pages)
+try {
+const localRes = await fetch(./${encodedPath}?v=${Date.now()});
+if (localRes.ok) {
+const text = await localRes.text();
+if (!text.trim().startsWith("<!DOCTYPE html")) {
+return text;
+}
+}
+} catch (_) {}
+// 2. Fallback to GitHub REST API (works anywhere, bypasses raw CDN cache issues)
+const apiUrl = https://github.com{REPO_OWNER}/${REPO_NAME}/contents/${encodedPath}?ref=${BRANCH};
+const apiRes = await fetch(apiUrl, {
+headers: { "Accept": "application/vnd.github.v3+json" }
+});
+if (apiRes.ok) {
+const data = await apiRes.json();
+if (data && data.content) {
+return decodeBase64Utf8(data.content);
+}
+}
+// 3. Final fallback to githubusercontent.com
+const rawUrl = https://githubusercontent.com{REPO_OWNER}/${REPO_NAME}/${BRANCH}/${encodedPath};
+const rawRes = await fetch(rawUrl);
+if (rawRes.ok) {
+return await rawRes.text();
+}
+throw new Error("All archive endpoints returned an error.");
 }
 function parseTCCDocument(rawText) {
 const lines = rawText.replace(/\r\n/g, "\n").split("\n");
@@ -461,13 +503,11 @@ if (!trimmed) {
 closeList();
 return;
 }
-// Horizontal divider lines (____ or ---)
 if (/^[_-]{5,}$/.test(trimmed)) {
 closeList();
 html += "\n";
 return;
 }
-// Markdown headings (#, ##, ###)
 const mdHeading = trimmed.match(/^(#{1,3})\s+(.+)$/);
 if (mdHeading) {
 closeList();
@@ -478,13 +518,21 @@ html += <h${level} id="${id}">${escapeHtml(title)}</h${level}>\n;
 if (level <= 2) toc.push({ id, title });
 return;
 }
-// Notice block
 if (trimmed.startsWith("Notice:")) {
 closeList();
 html += <div class="notice-box">${formatInline(trimmed)}</div>\n;
 return;
 }
-// Bullet items (• or * or -)
+if (trimmed.startsWith("Author's Note on Direct Critique:")) {
+closeList();
+html += <div class="critique-box">${formatInline(trimmed)}</div>\n;
+return;
+}
+if (trimmed === "Thanks for understanding.") {
+closeList();
+html += <div class="signoff-box">${escapeHtml(trimmed)}</div>\n;
+return;
+}
 if (/^[•-]\s+/.test(trimmed)) {
 if (!inList) {
 html += "\n";
@@ -494,7 +542,6 @@ const content = trimmed.replace(/^[•-]\s+/, "");
 html += <li>${formatInline(content)}</li>\n;
 return;
 }
-// Sub-bullets (o\t or indented o )
 if (/^o(\t|\s{2,})/.test(trimmed)) {
 if (!inList) {
 html += "\n";
@@ -504,7 +551,6 @@ const content = trimmed.replace(/^o(\t|\s{2,})/, "");
 html += <li class="sub-item">${formatInline(content)}</li>\n;
 return;
 }
-// First line main title
 if (index === 0) {
 closeList();
 const id = slugify(trimmed, ++secCounter);
@@ -512,7 +558,6 @@ html += <h1 id="${id}">${escapeHtml(trimmed)}</h1>\n;
 toc.push({ id, title: trimmed });
 return;
 }
-// Numbered Rules / Scales / Case Studies / 16-A..C headers
 const isSectionHeader =
 /^\d+.\s+[A-Z]/.test(trimmed) ||
 /^\d+\s+Scale\b/i.test(trimmed) ||
@@ -527,7 +572,6 @@ html += <h2 id="${id}">${escapeHtml(trimmed)}</h2>\n;
 toc.push({ id, title: trimmed });
 return;
 }
-// Standard paragraph
 closeList();
 html += <p>${formatInline(trimmed)}</p>\n;
 });
@@ -540,19 +584,16 @@ tabButtons.forEach(btn => {
 btn.classList.toggle("active", btn.dataset.doc === key);
 });
 const encodedPath = cfg.path.split("/").map(encodeURIComponent).join("/");
-const rawUrl = https://githubusercontent.com{REPO_OWNER}/${REPO_NAME}/${BRANCH}/${encodedPath};
 const blobUrl = https://github.com{REPO_OWNER}/${REPO_NAME}/blob/${BRANCH}/${encodedPath};
 filePathDisplay.textContent = SOURCE: ${cfg.path};
 githubLink.href = blobUrl;
 docContent.innerHTML = <div class="status-msg">[LOADING ${escapeHtml(cfg.path)}...]</div>;
-tocList.innerHTML = <li><a href="#">Parsing index...</a></li>;
+tocList.innerHTML = <li><a href="#">Parsing structure...</a></li>;
 try {
-const res = await fetch(rawUrl);
-if (!res.ok) throw new Error(HTTP ${res.status});
-const text = await res.text();
-if (!text.trim()) {
-docContent.innerHTML = <div class="notice-box">This archive section is currently empty or scheduled for future release.</div>;
-tocList.innerHTML = <li><a href="#">No sections yet</a></li>;
+const text = await fetchMarkdownSource(cfg.path);
+if (!text || !text.trim()) {
+docContent.innerHTML =  <div class="notice-box"> <strong>[SCHEDULED FOR RELEASE]</strong><br/> This archive section (<code>${escapeHtml(cfg.path)}</code>) is currently locked while the 0 Contour map and Universe 0 lore are being finalized. </div>;
+tocList.innerHTML = <li><a href="#">Locked / Pending</a></li>;
 return;
 }
 const { html, toc } = parseTCCDocument(text);
@@ -565,20 +606,19 @@ tocList.innerHTML = toc
 tocList.innerHTML = <li><a href="#">Document loaded</a></li>;
 }
 } catch (err) {
-docContent.innerHTML =  <div class="notice-box"> <strong>[ARCHIVE STREAM ERROR]</strong><br/> Could not fetch <code>${escapeHtml(cfg.path)}</code> (${escapeHtml(err.message)}).<br/> Verify that the repository is public and the file path matches exactly. </div>;
+docContent.innerHTML =  <div class="critique-box"> <strong>[ARCHIVE STREAM ERROR]</strong><br/> Failed to load <code>${escapeHtml(cfg.path)}</code> (${escapeHtml(err.message)}).<br/> You can view the file directly via the GitHub button above. </div>;
 tocList.innerHTML = <li><a href="#">Unavailable</a></li>;
 }
 }
 tabButtons.forEach(btn => {
 btn.addEventListener("click", () => {
 const key = btn.dataset.doc;
-history.replaceState(null, "", #${key});
+try { history.replaceState(null, "", #${key}); } catch (_) {}
 loadDoc(key);
 });
 });
 window.addEventListener("scroll", () => {
 topBtn.style.display = window.scrollY > 360 ? "block" : "none";
 });
-// Initial load based on URL hash (#scaling, #deconstruction, #lore)
 const initialHash = window.location.hash.replace("#", "");
 loadDoc(DOCS[initialHash] ? initialHash : "scaling");
