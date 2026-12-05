@@ -1,4 +1,7 @@
 TCC DECONSTRUCTION — Introduction & Author's Note
+
+Author's Note on Direct Critique: I make no effort to hide my direct, unfiltered criticism, strong stance, or exact thoughts regarding these platforms, creators, and fandoms. Everything written here is stated openly and without softening for anyone's comfort.
+
 Notice: This archive is not a public drama board, nor does it exist to chase internet trends. It is a deliberate, author-driven dismantling of algorithmic content farms, hypocritical creators, manipulative platforms, and media-illiterate fandoms—evaluated strictly through the logical framework of TCC.
 ________________________________________
 Purpose & Analytical Standard
@@ -70,3 +73,6 @@ Case Study 5 — The Infinite Content Farm (Monetizing Stolen Fiction via Power 
 •	Weaponized Rage-Bait & Algorithmic Parasitism: Outrage is the primary currency of this economy. Absurd claims—such as elevating street-level or star-level characters to "Tier 0" through out-of-context interviews or isolated panels—are deliberately engineered to provoke tribal arguments, boosting algorithmic retention while contributing zero genuine insight to fiction.
 
 •	The TCC Directive: Parasitic content farms and algorithmic rage-baiters treat storytelling as cheap fuel for a view-count machine. Under the Circular Canon, both stat-card farming and competitive plot-scaling are exposed for what they truly are: intellectual parasitism disguised as analysis. Create your own world, respect primary-source truth, or step off the stage. Pure logic rules here.
+
+________________________________________
+Thanks for understanding.
