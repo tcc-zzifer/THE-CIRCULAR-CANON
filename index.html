@@ -3,622 +3,289 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>THE CIRCULAR CANON — Official Archive</title>
+  <title>THE CIRCULAR CANON</title>
   <style>
     :root {
-      --bg-void: #0a0b0d;
-      --bg-panel: #111317;
-      --bg-elevated: #171a20;
-      --border-steel: #282d36;
-      --border-active: #e07a22;
-      --accent-amber: #eb892b;
-      --accent-amber-dim: rgba(235, 137, 43, 0.14);
-      --accent-cyan: #58c4c2;
-      --accent-red: #d9534f;
-      --text-primary: #e4e8ef;
-      --text-secondary: #9da6b5;
-      --text-muted: #646e7d;
-      --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
-      --font-mono: "Consolas", "JetBrains Mono", "Courier New", monospace;
+      --bg: #0b0c0e;
+      --panel: #13151a;
+      --border: #2a2f38;
+      --amber: #e68a2e;
+      --cyan: #58c4c2;
+      --red: #d9534f;
+      --text: #e4e8ef;
+      --muted: #8c96a6;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      background-color: var(--bg-void);
-      color: var(--text-primary);
-      font-family: var(--font-sans);
-      line-height: 1.65;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      background-image:
-        radial-gradient(circle at 50% 0%, rgba(235, 137, 43, 0.06) 0%, transparent 55%),
-        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
-      background-size: 100% 100%, 32px 32px, 32px 32px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
     }
-
     header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(10, 11, 13, 0.95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-steel);
-    }
-
-    .header-inner {
-      max-width: 1300px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .brand-title {
-      font-family: var(--font-mono);
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--text-primary);
-      text-transform: uppercase;
-    }
-
-    .brand-title span {
-      color: var(--accent-amber);
-    }
-
-    .brand-sub {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tab-btn {
-      background: var(--bg-panel);
-      color: var(--text-secondary);
-      border: 1px solid var(--border-steel);
-      padding: 8px 14px;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .tab-btn:hover {
-      border-color: var(--text-secondary);
-      color: var(--text-primary);
-    }
-
-    .tab-btn.active {
-      background: var(--accent-amber-dim);
-      border-color: var(--border-active);
-      color: var(--accent-amber);
-    }
-
-    .workspace {
-      max-width: 1300px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 270px 1fr;
-      gap: 24px;
-      flex: 1;
-    }
-
-    aside {
-      position: sticky;
-      top: 78px;
-      align-self: start;
-      background: var(--bg-panel);
-      border: 1px solid var(--border-steel);
-      padding: 16px;
-      max-height: calc(100vh - 100px);
-      overflow-y: auto;
-    }
-
-    .aside-header {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--accent-amber);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding-bottom: 10px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid var(--border-steel);
-    }
-
-    .toc-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .toc-list a {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-secondary);
-      text-decoration: none;
-      padding: 4px 6px;
-      border-left: 2px solid transparent;
-      transition: all 0.14s ease;
-      word-break: break-word;
-    }
-
-    .toc-list a:hover {
-      color: var(--text-primary);
-      border-left-color: var(--accent-amber);
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    main {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-steel);
-      padding: 32px 36px;
-      min-width: 0;
-    }
-
-    .doc-toolbar {
+      z-index: 50;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      padding-bottom: 16px;
-      margin-bottom: 24px;
-      border-bottom: 1px solid var(--border-steel);
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--text-muted);
     }
-
-    .doc-toolbar a {
-      color: var(--accent-cyan);
-      text-decoration: none;
-      border: 1px solid rgba(88, 196, 194, 0.35);
-      padding: 4px 10px;
-    }
-
-    .doc-toolbar a:hover {
-      background: rgba(88, 196, 194, 0.1);
-    }
-
-    .doc-body h1 {
-      font-family: var(--font-mono);
-      font-size: 1.5rem;
-      color: var(--accent-amber);
-      letter-spacing: 0.04em;
-      margin-bottom: 16px;
-      text-transform: uppercase;
-    }
-
-    .doc-body h2 {
-      font-family: var(--font-mono);
+    .logo {
+      font-family: monospace;
       font-size: 1.15rem;
-      color: var(--text-primary);
-      margin-top: 28px;
-      margin-bottom: 12px;
-      padding-left: 10px;
-      border-left: 3px solid var(--accent-amber);
+      font-weight: bold;
+      letter-spacing: 2px;
     }
-
-    .doc-body h3 {
-      font-family: var(--font-mono);
-      font-size: 1rem;
-      color: var(--accent-cyan);
-      margin-top: 20px;
-      margin-bottom: 8px;
+    .logo span { color: var(--amber); }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-family: monospace;
+      font-size: 0.82rem;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      cursor: pointer;
     }
-
-    .doc-body p {
-      color: var(--text-primary);
-      margin-bottom: 12px;
-      font-size: 0.96rem;
+    nav a:hover { color: var(--text); border-color: var(--muted); }
+    nav a.active {
+      color: var(--amber);
+      border-color: var(--amber);
+      background: rgba(230, 138, 46, 0.12);
     }
-
-    .doc-body hr {
-      border: none;
-      border-top: 1px solid var(--border-steel);
-      margin: 26px 0;
+    .wrap {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 16px 60px;
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 20px;
     }
-
-    .doc-body ul {
-      list-style: none;
-      margin: 10px 0 18px;
+    aside {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 14px;
+      align-self: start;
+      position: sticky;
+      top: 72px;
+      max-height: calc(100vh - 90px);
+      overflow-y: auto;
+    }
+    aside h4 {
+      font-family: monospace;
+      font-size: 0.75rem;
+      color: var(--amber);
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    #toc { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    #toc span {
+      display: block;
+      font-family: monospace;
+      font-size: 0.75rem;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 3px 4px;
+    }
+    #toc span:hover { color: var(--amber); }
+    main {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 26px 30px;
+      min-width: 0;
+    }
+    .bar {
       display: flex;
-      flex-direction: column;
-      gap: 9px;
+      justify-content: space-between;
+      align-items: center;
+      font-family: monospace;
+      font-size: 0.75rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 20px;
     }
-
-    .doc-body li {
-      position: relative;
-      padding-left: 18px;
-      color: var(--text-primary);
-      font-size: 0.95rem;
+    .bar a { color: var(--cyan); text-decoration: none; }
+    .bar a:hover { text-decoration: underline; }
+    h1 { font-family: monospace; font-size: 1.4rem; color: var(--amber); margin-bottom: 14px; }
+    h2 {
+      font-family: monospace;
+      font-size: 1.1rem;
+      margin: 24px 0 10px;
+      padding-left: 10px;
+      border-left: 3px solid var(--amber);
     }
-
-    .doc-body li::before {
-      content: "▪";
-      position: absolute;
-      left: 0;
-      color: var(--accent-amber);
-      font-family: var(--font-mono);
-    }
-
-    .doc-body li.sub-item {
-      margin-left: 22px;
-      color: var(--text-secondary);
+    p { margin-bottom: 10px; font-size: 0.95rem; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 22px 0; }
+    ul { list-style: none; margin: 8px 0 16px; }
+    li { padding-left: 16px; position: relative; margin-bottom: 7px; font-size: 0.94rem; }
+    li::before { content: "▪"; position: absolute; left: 0; color: var(--amber); }
+    li.sub { margin-left: 20px; color: var(--muted); }
+    li.sub::before { content: "›"; color: var(--cyan); }
+    b { color: #fff; }
+    .box {
+      background: #1a1d24;
+      border-left: 3px solid var(--amber);
+      padding: 12px 14px;
+      margin: 12px 0;
       font-size: 0.92rem;
     }
-
-    .doc-body li.sub-item::before {
-      content: "›";
-      color: var(--accent-cyan);
-    }
-
-    .lead-label {
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .notice-box {
-      background: var(--bg-elevated);
-      border-left: 3px solid var(--accent-amber);
-      padding: 14px 16px;
-      margin: 12px 0 18px;
-      color: var(--text-secondary);
-      font-size: 0.94rem;
-    }
-
-    .critique-box {
-      background: rgba(217, 83, 79, 0.08);
-      border-left: 3px solid var(--accent-red);
-      padding: 14px 16px;
-      margin: 12px 0 18px;
-      color: var(--text-primary);
-      font-size: 0.94rem;
-    }
-
-    .signoff-box {
-      font-family: var(--font-mono);
-      font-size: 0.9rem;
-      color: var(--accent-amber);
-      margin-top: 16px;
-      letter-spacing: 0.04em;
-    }
-
-    .status-msg {
-      font-family: var(--font-mono);
-      font-size: 0.9rem;
-      color: var(--accent-amber);
-      padding: 24px 0;
-    }
-
-    footer {
-      border-top: 1px solid var(--border-steel);
-      background: var(--bg-panel);
-      padding: 16px 20px;
-      text-align: center;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-muted);
-      letter-spacing: 0.06em;
-    }
-
-    #topBtn {
-      position: fixed;
-      bottom: 22px;
-      right: 22px;
-      background: var(--bg-elevated);
-      color: var(--accent-amber);
-      border: 1px solid var(--border-active);
-      padding: 8px 12px;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      cursor: pointer;
-      display: none;
-      z-index: 99;
-    }
-
-    #topBtn:hover {
-      background: var(--accent-amber-dim);
-    }
-
-    @media (max-width: 860px) {
-      .workspace {
-        grid-template-columns: 1fr;
-      }
-      aside {
-        position: static;
-        max-height: none;
-      }
-      main {
-        padding: 22px 18px;
-      }
+    .box.red { border-left-color: var(--red); background: rgba(217, 83, 79, 0.08); }
+    @media (max-width: 800px) {
+      .wrap { grid-template-columns: 1fr; }
+      aside { position: static; max-height: none; }
+      main { padding: 18px; }
     }
   </style>
 </head>
 <body>
 
-  <header>
-    <div class="header-inner">
-      <div class="brand">
-        <div class="brand-title">THE <span>CIRCULAR</span> CANON</div>
-        <div class="brand-sub">AUTHOR: ZZIFER // MONOLITH ARCHIVE</div>
-      </div>
-      <nav id="navTabs">
-        <button class="tab-btn active" data-doc="scaling">TCC SCALING 4.0</button>
-        <button class="tab-btn" data-doc="deconstruction">DECONSTRUCTION ARCHIVE</button>
-        <button class="tab-btn" data-doc="lore">LORE &amp; COSMOLOGY</button>
-      </nav>
+<header>
+  <div class="logo">THE <span>CIRCULAR</span> CANON</div>
+  <nav>
+    <a href="#scaling" id="tab-scaling">SCALING 4.0</a>
+    <a href="#deconstruction" id="tab-deconstruction">DECONSTRUCTION</a>
+    <a href="#lore" id="tab-lore">LORE &amp; COSMOLOGY</a>
+  </nav>
+</header>
+
+<div class="wrap">
+  <aside>
+    <h4>INDEX</h4>
+    <ul id="toc"></ul>
+  </aside>
+  <main>
+    <div class="bar">
+      <span id="pathText">scaling/scaling.md</span>
+      <a id="ghLink" href="https://github.com" target="_blank" rel="noopener">GITHUB SOURCE ↗</a>
     </div>
-  </header>
+    <div id="content">Loading...</div>
+  </main>
+</div>
 
-  <div class="workspace">
-    <aside>
-      <div class="aside-header">// INDEX NAVIGATION</div>
-      <ul class="toc-list" id="tocList">
-        <li><a href="#">Initializing...</a></li>
-      </ul>
-    </aside>
+<script>
+  const USER = "tcc-zzifer";
+  const REPO = "THE-CIRCULAR-CANON";
+  const FILES = {
+    scaling: "scaling/scaling.md",
+    deconstruction: "DECONSTRUCTION ARCHIVE/deconstrution.md",
+    lore: "lore and cosmology/lore and cosmology.md"
+  };
 
-    <main>
-      <div class="doc-toolbar">
-        <span id="filePathDisplay">SOURCE: scaling/scaling.md</span>
-        <a id="githubLink" href="https://github.com/tcc-zzifer/THE-CIRCULAR-CANON/blob/main/scaling/scaling.md" target="_blank" rel="noopener">OPEN FILE ON GITHUB ↗</a>
-      </div>
-      <div class="doc-body" id="docContent">
-        <div class="status-msg">[LOADING ARCHIVE DATA...]</div>
-      </div>
-    </main>
-  </div>
+  function esc(s) {
+    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
 
-  <footer>
-    THE CIRCULAR CANON — PURE LOGIC RULES HERE // ALL RIGHTS RESERVED TO THE ARCHITECT
-  </footer>
+  function boldLead(s) {
+    return esc(s).replace(/^([^:]{2,85}:)(\s)/, "<b>$1</b>$2");
+  }
 
-  <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">▲ TOP</button>
+  async function getText(path) {
+    const enc = path.split("/").map(encodeURIComponent).join("/");
+    try {
+      const r = await fetch("./" + enc + "?t=" + Date.now());
+      if (r.ok) {
+        const t = await r.text();
+        if (!t.trim().startsWith("<!DOCTYPE")) return t;
+      }
+    } catch (e) {}
 
-  <script>
-    const REPO_OWNER = "tcc-zzifer";
-    const REPO_NAME = "THE-CIRCULAR-CANON";
-    const BRANCH = "main";
+    const api = await fetch(`https://github.com{USER}/${REPO}/contents/${enc}`);
+    if (api.ok) {
+      const j = await api.json();
+      const bin = atob(j.content.replace(/\s/g, ""));
+      const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+      return new TextDecoder("utf-8").decode(bytes);
+    }
+    throw new Error("Load failed");
+  }
 
-    const DOCS = {
-scaling: {
-title: "TCC SCALING 4.0",
-path: "scaling/scaling.md"
-},
-deconstruction: {
-title: "DECONSTRUCTION ARCHIVE",
-path: "DECONSTRUCTION ARCHIVE/deconstrution.md"
-},
-lore: {
-title: "LORE & COSMOLOGY",
-path: "lore and cosmology/lore and cosmology.md"
-}
-};
-const docContent = document.getElementById("docContent");
-const tocList = document.getElementById("tocList");
-const filePathDisplay = document.getElementById("filePathDisplay");
-const githubLink = document.getElementById("githubLink");
-const tabButtons = document.querySelectorAll(".tab-btn");
-const topBtn = document.getElementById("topBtn");
-function escapeHtml(str) {
-return str
-.replace(/&/g, "&")
-.replace(/</g, "<")
-.replace(/>/g, ">");
-}
-function formatInline(text) {
-let safe = escapeHtml(text);
-safe = safe.replace(/**(.+?)**/g, '$1');
-safe = safe.replace(/^([^:]{2,85}:)(\s)/, '$1$2');
-return safe;
-}
-function slugify(text, idx) {
-const clean = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-return "sec-" + idx + (clean ? "-" + clean : "");
-}
-function decodeBase64Utf8(base64) {
-const binary = atob(base64.replace(/\s/g, ""));
-const bytes = new Uint8Array(binary.length);
-for (let i = 0; i < binary.length; i++) {
-bytes[i] = binary.charCodeAt(i);
-}
-return new TextDecoder("utf-8").decode(bytes);
-}
-async function fetchMarkdownSource(path) {
-const encodedPath = path.split("/").map(encodeURIComponent).join("/");
-// 1. Try relative path first (works directly on GitHub Pages)
-try {
-const localRes = await fetch(./${encodedPath}?v=${Date.now()});
-if (localRes.ok) {
-const text = await localRes.text();
-if (!text.trim().startsWith("<!DOCTYPE html")) {
-return text;
-}
-}
-} catch (_) {}
-// 2. Fallback to GitHub REST API (works anywhere, bypasses raw CDN cache issues)
-const apiUrl = https://github.com{REPO_OWNER}/${REPO_NAME}/contents/${encodedPath}?ref=${BRANCH};
-const apiRes = await fetch(apiUrl, {
-headers: { "Accept": "application/vnd.github.v3+json" }
-});
-if (apiRes.ok) {
-const data = await apiRes.json();
-if (data && data.content) {
-return decodeBase64Utf8(data.content);
-}
-}
-// 3. Final fallback to githubusercontent.com
-const rawUrl = https://githubusercontent.com{REPO_OWNER}/${REPO_NAME}/${BRANCH}/${encodedPath};
-const rawRes = await fetch(rawUrl);
-if (rawRes.ok) {
-return await rawRes.text();
-}
-throw new Error("All archive endpoints returned an error.");
-}
-function parseTCCDocument(rawText) {
-const lines = rawText.replace(/\r\n/g, "\n").split("\n");
-let html = "";
-let toc = [];
-let inList = false;
-let secCounter = 0;
-const closeList = () => {
-if (inList) {
-html += "\n";
-inList = false;
-}
-};
-lines.forEach((rawLine, index) => {
-const trimmed = rawLine.trim();
-if (!trimmed) {
-closeList();
-return;
-}
-if (/^[_-]{5,}$/.test(trimmed)) {
-closeList();
-html += "\n";
-return;
-}
-const mdHeading = trimmed.match(/^(#{1,3})\s+(.+)$/);
-if (mdHeading) {
-closeList();
-const level = mdHeading[1].length;
-const title = mdHeading[2];
-const id = slugify(title, ++secCounter);
-html += <h${level} id="${id}">${escapeHtml(title)}</h${level}>\n;
-if (level <= 2) toc.push({ id, title });
-return;
-}
-if (trimmed.startsWith("Notice:")) {
-closeList();
-html += <div class="notice-box">${formatInline(trimmed)}</div>\n;
-return;
-}
-if (trimmed.startsWith("Author's Note on Direct Critique:")) {
-closeList();
-html += <div class="critique-box">${formatInline(trimmed)}</div>\n;
-return;
-}
-if (trimmed === "Thanks for understanding.") {
-closeList();
-html += <div class="signoff-box">${escapeHtml(trimmed)}</div>\n;
-return;
-}
-if (/^[•-]\s+/.test(trimmed)) {
-if (!inList) {
-html += "\n";
-inList = true;
-}
-const content = trimmed.replace(/^[•-]\s+/, "");
-html += <li>${formatInline(content)}</li>\n;
-return;
-}
-if (/^o(\t|\s{2,})/.test(trimmed)) {
-if (!inList) {
-html += "\n";
-inList = true;
-}
-const content = trimmed.replace(/^o(\t|\s{2,})/, "");
-html += <li class="sub-item">${formatInline(content)}</li>\n;
-return;
-}
-if (index === 0) {
-closeList();
-const id = slugify(trimmed, ++secCounter);
-html += <h1 id="${id}">${escapeHtml(trimmed)}</h1>\n;
-toc.push({ id, title: trimmed });
-return;
-}
-const isSectionHeader =
-/^\d+.\s+[A-Z]/.test(trimmed) ||
-/^\d+\s+Scale\b/i.test(trimmed) ||
-/^16\s+[—-]\s+/.test(trimmed) ||
-/^16-[ABC]\s+[—-]\s+/.test(trimmed) ||
-/^Case Study\s+\d+/i.test(trimmed) ||
-/^(Author's Vision|Built Specifically|Tier Hierarchy|Purpose & Analytical Standard|Strict Qualification Criteria)/i.test(trimmed);
-if (isSectionHeader) {
-closeList();
-const id = slugify(trimmed, ++secCounter);
-html += <h2 id="${id}">${escapeHtml(trimmed)}</h2>\n;
-toc.push({ id, title: trimmed });
-return;
-}
-closeList();
-html += <p>${formatInline(trimmed)}</p>\n;
-});
-closeList();
-return { html, toc };
-}
-async function loadDoc(key) {
-const cfg = DOCS[key] || DOCS.scaling;
-tabButtons.forEach(btn => {
-btn.classList.toggle("active", btn.dataset.doc === key);
-});
-const encodedPath = cfg.path.split("/").map(encodeURIComponent).join("/");
-const blobUrl = https://github.com{REPO_OWNER}/${REPO_NAME}/blob/${BRANCH}/${encodedPath};
-filePathDisplay.textContent = SOURCE: ${cfg.path};
-githubLink.href = blobUrl;
-docContent.innerHTML = <div class="status-msg">[LOADING ${escapeHtml(cfg.path)}...]</div>;
-tocList.innerHTML = <li><a href="#">Parsing structure...</a></li>;
-try {
-const text = await fetchMarkdownSource(cfg.path);
-if (!text || !text.trim()) {
-docContent.innerHTML =  <div class="notice-box"> <strong>[SCHEDULED FOR RELEASE]</strong><br/> This archive section (<code>${escapeHtml(cfg.path)}</code>) is currently locked while the 0 Contour map and Universe 0 lore are being finalized. </div>;
-tocList.innerHTML = <li><a href="#">Locked / Pending</a></li>;
-return;
-}
-const { html, toc } = parseTCCDocument(text);
-docContent.innerHTML = html;
-if (toc.length > 0) {
-tocList.innerHTML = toc
-.map(item => <li><a href="#${item.id}">${escapeHtml(item.title)}</a></li>)
-.join("");
-} else {
-tocList.innerHTML = <li><a href="#">Document loaded</a></li>;
-}
-} catch (err) {
-docContent.innerHTML =  <div class="critique-box"> <strong>[ARCHIVE STREAM ERROR]</strong><br/> Failed to load <code>${escapeHtml(cfg.path)}</code> (${escapeHtml(err.message)}).<br/> You can view the file directly via the GitHub button above. </div>;
-tocList.innerHTML = <li><a href="#">Unavailable</a></li>;
-}
-}
-tabButtons.forEach(btn => {
-btn.addEventListener("click", () => {
-const key = btn.dataset.doc;
-try { history.replaceState(null, "", #${key}); } catch (_) {}
-loadDoc(key);
-});
-});
-window.addEventListener("scroll", () => {
-topBtn.style.display = window.scrollY > 360 ? "block" : "none";
-});
-const initialHash = window.location.hash.replace("#", "");
-loadDoc(DOCS[initialHash] ? initialHash : "scaling");
+  function render(raw) {
+    const lines = raw.replace(/\r/g, "").split("\n");
+    let html = "", tocHtml = "", inUl = false, idCount = 0;
+
+    lines.forEach((line, i) => {
+      const t = line.trim();
+      if (!t) { if (inUl) { html += "</ul>"; inUl = false; } return; }
+      if (/^[_-]{5,}$/.test(t)) { if (inUl) { html += "</ul>"; inUl = false; } html += "<hr>"; return; }
+
+      if (t.startsWith("Notice:")) {
+        if (inUl) { html += "</ul>"; inUl = false; }
+        html += `<div class="box">${boldLead(t)}</div>`;
+        return;
+      }
+      if (t.startsWith("Author's Note on Direct Critique:")) {
+        if (inUl) { html += "</ul>"; inUl = false; }
+        html += `<div class="box red">${boldLead(t)}</div>`;
+        return;
+      }
+      if (/^[•*-]\s+/.test(t)) {
+        if (!inUl) { html += "<ul>"; inUl = true; }
+        html += `<li>${boldLead(t.replace(/^[•*-]\s+/, ""))}</li>`;
+        return;
+      }
+      if (/^o(\t|\s{2,})/.test(t)) {
+        if (!inUl) { html += "<ul>"; inUl = true; }
+        html += `<li class="sub">${boldLead(t.replace(/^o(\t|\s{2,})/, ""))}</li>`;
+        return;
+      }
+
+      if (inUl) { html += "</ul>"; inUl = false; }
+
+      if (i === 0) {
+        html += `<h1>${esc(t)}</h1>`;
+        return;
+      }
+
+      const isH2 = /^(\d+\.\s+[A-Z]|\d+\s+Scale|16\s+[—-]|16-[ABC]\s+[—-]|Case Study\s+\d+|Author's Vision|Built Specifically|Tier Hierarchy|Purpose & Analytical|Strict Qualification)/i.test(t);
+      if (isH2) {
+        const id = "h_" + (++idCount);
+        html += `<h2 id="${id}">${esc(t)}</h2>`;
+        tocHtml += `<li><span onclick="document.getElementById('${id}').scrollIntoView({behavior:'smooth'})">${esc(t)}</span></li>`;
+        return;
+      }
+
+      html += `<p>${boldLead(t)}</p>`;
+    });
+
+    if (inUl) html += "</ul>";
+    document.getElementById("content").innerHTML = html;
+    document.getElementById("toc").innerHTML = tocHtml || "<li><span>—</span></li>";
+  }
+
+  async function openTab() {
+    const key = (location.hash || "#scaling").replace("#", "");
+    const activeKey = FILES[key] ? key : "scaling";
+    const path = FILES[activeKey];
+
+    document.querySelectorAll("nav a").forEach(a => a.classList.remove("active"));
+    document.getElementById("tab-" + activeKey).classList.add("active");
+    document.getElementById("pathText").textContent = path;
+    document.getElementById("ghLink").href = `https://github.com{USER}/${REPO}/blob/main/${path.split("/").map(encodeURIComponent).join("/")}`;
+    document.getElementById("content").textContent = "Loading...";
+
+    try {
+      const txt = await getText(path);
+      if (!txt.trim()) {
+        document.getElementById("content").innerHTML = `<div class="box"><b>[LOCKED]</b> Scheduled for release.</div>`;
+        document.getElementById("toc").innerHTML = "";
+        return;
+      }
+      render(txt);
+    } catch (e) {
+      document.getElementById("content").innerHTML = `<div class="box red">Error loading file. Use GITHUB SOURCE link above.</div>`;
+    }
+  }
+
+  window.addEventListener("hashchange", openTab);
+  openTab();
+</script>
+</body>
+</html>
