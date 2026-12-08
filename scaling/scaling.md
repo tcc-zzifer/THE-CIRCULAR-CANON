@@ -163,6 +163,8 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 
 •	Qualitative Supremacy & Absolute Authorship (Why 16-C Stands Above Everything): Because the 16-C entity exists qualitatively above the entire creation behind one-way glass, every single event, law, hierarchy, and cosmic battle inside the world is purely its own design and fiction. Even if an internal deity or supreme entity within the canvas annihilates the entire internal cosmology, that destruction occurs strictly within the story drawn on the sheet—never affecting the sheet's true foundation or leaving the slightest mark on the 16-C entity itself. Only 16-C can erase the canvas as a whole, for the obvious reason that the entire creation is nothing more than its own fictional drawing.
 
+• Detached Narrative Commentary (Impersonal Plot Narration): The entity serves as the supreme, dispassionate narrator of the story itself—vocalizing isolated, matter-of-fact commentary strictly about the plot, events, and mechanics of the drawing behind the one-way glass. This commentary carries zero emotional tone, zero self-reference (never using first-person pronouns or acknowledging its own existence), and zero recipient—directed neither inward to the characters nor outward to the audience. It functions purely as an objective, unaddressed chronicle of the narrative, providing structural clarity to the plot without breaking informational sterility or ontological neutrality.
+
 •	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
