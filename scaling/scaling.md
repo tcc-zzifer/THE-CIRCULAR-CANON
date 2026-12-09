@@ -318,3 +318,9 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 • Clarifying Unclear Visuals: While the Visual Frame remains primary, narration, narrator commentary, or on-screen text can be used as valid supporting evidence when a visualized event is abstract, visually ambiguous, or leaves the exact mechanics of the action unclear.
 
 • Proximity to Action Requirement: Narrator statements are not granted 100% blind authority; they are admissible only when the text aligns reasonably closely with what is actually depicted on screen. Text that clarifies a shown phenomenon counts, whereas grandiloquent statements that blatantly contradict or wildly exaggerate the visual scene remain invalid.
+
+22. Ban on Unreliable Lore, Metaphors & Non-Factual Events (Zero-Truth Annulment)
+
+• Absolute Requirement of Objective Fact: An event, cosmological layer, or feat is valid for evaluation only if it exists as an indisputable, objective reality within the work's canon.
+
+• Instant Nullification of "Unreliable" Claims: If the narrative, narrator, or lore explicitly frames an event as a rumor, legend, subjective hallucination, metaphor, "Schrödinger's truth," or explicitly states that the event is inaccurate or might not have happened ("everything is canon, nothing is true"), it carries zero analytical weight and is completely excluded from scaling. Speculative illusions and unconfirmed myths cannot be used to inflate a verse's tier.
