@@ -119,6 +119,12 @@ o	Descent & Interference: Steps down into creation directly or through avatars, 
 o	Vulnerabilities & Dependence: Possesses confirmed weaknesses (can be harmed, weakened, deceived, or disrupted) or depends on the state, laws, or balance of its creation.
 o	Architectural Limits: Leaves traceable anchors inside the world or presides over a small, flawed, or logically inconsistent cosmology.
 
+Equivalence & Scale Overlap between 16-A and 16-B (Sub-Tier Parity)
+
+• Same Tier, Different Scope: 16-A and 16-B belong to the same overarching tier (below the strict binary threshold of 16-C). The distinction is strictly structural: 16-B has created the entirety of their verse's cosmology, whereas 16-A has created a specific domain, sector, or layer within a larger structure.
+
+• Domain Size Over Total Verse Title: Because cosmologies vary drastically in scale and density, 16-A is not automatically weaker than 16-B. If the domain created by a 16-A entity is larger, denser, or structurally superior to the entire small cosmology created by a 16-B entity, that 16-A can be equal to or even surpass that 16-B.
+
 16-C — Autonomous Demiurge / Creator-Observer (Absolute Ceiling)
 •	Nature & Scope: The supreme, most coherent formulation of a creator within fiction. It rejects the self-contradictory label of "Boundless"—as anything written exists within the boundary of the work—yet within that boundary, its supremacy is total and unblemished.
 Strict Qualification Criteria for 16-C (The Absolute Architect)
