@@ -306,3 +306,9 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 •	"Local" Does Not Mean "Small": Every 16-A Demiurge in TCC is bound to a specific Canon—which, by definition, represents a localized sector within the greater whole rather than the entirety of creation. However, "local" refers strictly to structural boundary, not physical or dimensional size: a 16-A domain can still encompass a colossal, multi-layered macro-cosmology of immense scale.
 
 •	16-A Defeating 16-B & Mandatory Use of Analytical IQ: Because scale and cosmological depth vary drastically across works, a 16-A Demiurge presiding over a massive, complex Canon can readily overpower and defeat a 16-B Demiurge whose "entire" creation is smaller, shallower, or riddled with vulnerabilities. Tier letters (A vs. B) are never a substitute for brainpower—analysts must evaluate actual structural magnitude, depth, and mechanics using their own IQ rather than blindly assuming B automatically beats A.
+
+20. Evaluation by Execution, Not Authorial Intent (Anti-Checklist Exception)
+
+• Substance Over Origin: A fictional universe originally conceived with powerscaling or high-tier battles in mind is still fully eligible for TCC evaluations, provided the finished work delivers a coherent plot, genuine narrative stakes, developed characters, and strict internal logic rather than a hollow race for bigger numbers.
+
+• Irrelevance of Authorial Motive: External speculation about why an author created a verse carries zero analytical weight. If the resulting world stands as a well-crafted, self-consistent story free of stat-padding, it is judged strictly on its actual execution. Only empty "checklist worlds" devoid of real storytelling remain disqualified.
