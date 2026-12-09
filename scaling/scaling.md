@@ -312,3 +312,9 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 • Substance Over Origin: A fictional universe originally conceived with powerscaling or high-tier battles in mind is still fully eligible for TCC evaluations, provided the finished work delivers a coherent plot, genuine narrative stakes, developed characters, and strict internal logic rather than a hollow race for bigger numbers.
 
 • Irrelevance of Authorial Motive: External speculation about why an author created a verse carries zero analytical weight. If the resulting world stands as a well-crafted, self-consistent story free of stat-padding, it is judged strictly on its actual execution. Only empty "checklist worlds" devoid of real storytelling remain disqualified.
+
+21. Contextual Narration & Textual Clarification (Ambiguous Visual Scenes)
+
+• Clarifying Unclear Visuals: While the Visual Frame remains primary, narration, narrator commentary, or on-screen text can be used as valid supporting evidence when a visualized event is abstract, visually ambiguous, or leaves the exact mechanics of the action unclear.
+
+• Proximity to Action Requirement: Narrator statements are not granted 100% blind authority; they are admissible only when the text aligns reasonably closely with what is actually depicted on screen. Text that clarifies a shown phenomenon counts, whereas grandiloquent statements that blatantly contradict or wildly exaggerate the visual scene remain invalid.
