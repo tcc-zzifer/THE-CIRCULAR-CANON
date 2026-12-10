@@ -129,49 +129,21 @@ Equivalence & Scale Overlap between 16-A and 16-B (Sub-Tier Parity)
 •	Nature & Scope: The supreme, most coherent formulation of a creator within fiction. It rejects the self-contradictory label of "Boundless"—as anything written exists within the boundary of the work—yet within that boundary, its supremacy is total and unblemished.
 Strict Qualification Criteria for 16-C (The Absolute Architect)
 
-•	Zero Structural Vulnerabilities: No splitting into avatars, emanations, or aspects; no attempts at self-expression inside the creation, and zero dependence on cosmological structures, energy sources, or narrative laws.
+• Absolute Solitude & Qualitative Authorship (The Drawing Behind One-Way Glass): The entity stands strictly alone at the apex with no co-architect, equal peer, or council beside it. To the entity, the entire colossal cosmology beneath it is strictly its own fictional drawing behind one-way glass. Even if an internal deity or supreme entity annihilates the entire internal cosmology, that destruction occurs strictly within the story drawn on the sheet—never affecting the sheet's true foundation or leaving the slightest mark on the 16-C entity itself. Only 16-C can erase the canvas as a whole.
 
-•	Absolute Prohibition of Descent: The entity never enters the creation physically, nor through projections, avatars, or voices.
+• Innate & Immutable Supremacy (Zero Retcons, Zero Ascension from Below): An Autonomous Demiurge must exist in its supreme, untouchable state from its very first conception and appearance in the work. No character originating from lower tiers (1–15 Scale or 16-A/16-B) can ever ascend, evolve, or "awaken" into 16-C. If the entity was ever humiliated, defeated, depicted as weak, bound, or mortal in an earlier draft, previous canon, or pre-retcon version—and was later rewritten into an Autonomous Demiurge—it is permanently disqualified and capped at 16-B or lower.
 
-•	Creation as a Pure Drawing: To the entity, the entire colossal cosmology beneath it is strictly a drawing behind one-way glass and nothing more.
+• Zero Structural Vulnerabilities & Absolute Ban on Descent or Projections: The entity never enters the creation physically, nor through projections, avatars, emanations, or aspects—and cannot appear as a projection or surrogate even behind the one-way glass (any blurred, indecipherable silhouette behind the glass must be the true, singular 16-C entity itself). It has zero dependence on cosmological structures, energy sources, or narrative laws, and internal power levels cannot affect it regardless of how high characters ascend inside the creation.
 
-•	Informational Sterility: Characters inside the universe have zero knowledge of its existence; there are no cults, prophecies, meta-hints, or hidden references to it anywhere in the world.
+• Informational Sterility & Ban on Names or Readable Visuals: Characters inside the universe have zero knowledge of its existence; there are no cults, prophecies, meta-hints, or hidden references to it anywhere in the world. It possesses no name, title, or epithet in canon, and even if depicted visually behind the glass, its form remains 100% indecipherable—lacking facial features, recognizable anatomy, symbols, or identifiable details.
 
-•	Zero Emotional Attachment: The entity possesses no love, wrath, pride, pity, or personal interest toward its characters or world, maintaining complete ontological neutrality.
+• Detached Chronicle & Unaddressed Commentary (Zero Emotion, Zero Recipient, Zero Self-Reference): The entity serves as the supreme, constant, and dispassionate chronicler of its own drawing—delivering cold, matter-of-fact commentary and text observations strictly about the plot, events, and mechanics of the creation behind the one-way glass. This commentary exists in a vacuum with zero recipient—directed neither inward toward the characters (who remain completely unaware of it) nor outward toward the audience—and contains zero self-reference (never acknowledging its own existence or using first-person pronouns). It maintains complete ontological neutrality with zero love, wrath, pride, pity, or personal interest toward the world.
 
-•	Ban on Names and Titles: A vague silhouette or contour may exist, but it has no name, title, or epithet in canon.
+• Monumental, Substantive & Consistent Cosmology (No Text-Only "Water" or Checklist Worlds): The creation beneath the Demiurge cannot be a purely text-based construct, a collection of self-contradictory scriptures, or hollow word-salad; in strict alignment with Visual Primacy, the cosmos must be concretely visualized, structurally coherent, and seamless in lore, logic, and scaling (Trinity of Consistency). Its scale and structural depth must be strictly not smaller than TCC (which serves as a continuously rising benchmark through its expanding Canon System). Furthermore, the universe must carry genuine meaning, a gripping saga with real moral weight, and cannot be built artificially merely as a "checklist world" to pass 16-C.
 
-•	Completely Unreadable Visuals: Even if depicted visually, its form remains 100% indecipherable, lacking facial features, recognizable anatomy, symbols, or identifiable details.
+• Total Ban on Fanfiction Worlds: The universe must be 100% original and independent in lore, names, races, and cosmology; any AUs, crossovers, fan-continuations, or remixes of existing franchises are permanently disqualified regardless of the rendering engine used.
 
-•	Monumental & Expanding Cosmological Scale: The cosmology and universe beneath the entity must be colossal—strictly not smaller than TCC in structural depth, density, and scale. Because TCC expands logically and infinitely through its Canon System, it serves as a continuously rising benchmark; any verse smaller than TCC is automatically disqualified.
-
-•	Trinity of Consistency: Lore, logic, and scaling must interlock seamlessly without plot holes, retcons, or single-box fallacies.
-
-•	Zero Impact from Internal Scaling: Internal power levels mean nothing to the entity and cannot affect it, regardless of how high characters ascend inside the creation.
-
-•	Purposeful Creation: The universe must carry genuine meaning and design rather than existing as an empty ladder of numbers.
-
-•	Ban on Checklist Worlds: A universe built artificially solely to pass the 16-C requirements is instantly rejected.
-
-•	Compelling Story and Moral Core: The creation cannot be a dry encyclopedia; it must feature a gripping saga with real conflict, drama, and moral weight.
-
-•	Absolute Solitude at the Apex: There is no second creator, co-architect, equal peer, or council of absolutes beside it; it stands strictly alone.
-
-•	Total Ban on Fanfiction Worlds: The universe must be 100% original and independent in lore, names, races, and cosmology; any AUs, crossovers, fan-continuations, or remixes of existing franchises are disqualified regardless of the rendering engine used.
-
-•	Innate & Immutable Supremacy (Zero Retcons, Zero Ascension from Below): An Autonomous Demiurge must exist in its supreme, untouchable state from its very first conception and appearance in the work. No character originating from lower tiers (1–15 Scale or 16-A/16-B) can ever ascend, evolve, or "awaken" into 16-C. Furthermore, if the entity was ever humiliated, defeated, depicted as weak, bound, or mortal in an earlier draft, previous canon, or pre-retcon version—and was later rewritten into an Autonomous Demiurge—it is permanently disqualified and capped at 16-B or lower. True supremacy is innate and immutable; it cannot be earned from below or retroactively patched through retcons.
-
-•	Substantive Visualized World (No Text-Only "Water" or Contradictory Lore): The creation beneath the Demiurge cannot be a purely text-based construct, a collection of self-contradictory scriptures, or hollow "concepts for the sake of concepts" padded with empty word-salad. In strict alignment with Visual Primacy, the cosmos must be concretely visualized, structurally coherent, and built on tangible substance rather than unillustrated prose or conflicting lore entries; otherwise, 16-C qualification is permanently denied.
-
-•	Non-Directional & Impersonal Speech (Zero Self-Reference): The entity may vocalize isolated observations behind the one-way glass, provided such speech has zero recipient—directed neither inward toward the creation or its inhabitants, nor outward toward the audience—and contains zero self-reference (never speaking about itself or using first-person pronouns). Any spoken line must function purely as an impersonal, unaddressed statement of fact about the drawing, akin to detached text existing in a vacuum without breaking informational sterility or ontological neutrality.
-
-•	Absolute Ban on Projections (Inside or Behind the Glass): The entity cannot use, cast, or appear as a projection, avatar, or surrogate anywhere—neither inside the creation nor even behind the one-way glass. Any blurred, indecipherable silhouette shown behind the glass must be the true, singular 16-C entity itself, never a projection.
-
-•	Qualitative Supremacy & Absolute Authorship (Why 16-C Stands Above Everything): Because the 16-C entity exists qualitatively above the entire creation behind one-way glass, every single event, law, hierarchy, and cosmic battle inside the world is purely its own design and fiction. Even if an internal deity or supreme entity within the canvas annihilates the entire internal cosmology, that destruction occurs strictly within the story drawn on the sheet—never affecting the sheet's true foundation or leaving the slightest mark on the 16-C entity itself. Only 16-C can erase the canvas as a whole, for the obvious reason that the entire creation is nothing more than its own fictional drawing.
-
-• Detached Narrative Commentary (Impersonal Plot Narration): The entity serves as the supreme, dispassionate narrator of the story itself—vocalizing isolated, matter-of-fact commentary strictly about the plot, events, and mechanics of the drawing behind the one-way glass. This commentary carries zero emotional tone, zero self-reference (never using first-person pronouns or acknowledging its own existence), and zero recipient—directed neither inward to the characters nor outward to the audience. It functions purely as an objective, unaddressed chronicle of the narrative, providing structural clarity to the plot without breaking informational sterility or ontological neutrality.
-
-•	Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
+• Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
 1. Visual Primacy (Feat >>>>>> Statement)
