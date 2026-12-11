@@ -382,7 +382,7 @@
   <main>
     <div class="bar">
       <span id="pathText">scaling/scaling.md</span>
-      <a id="ghLink" href="https://github.com" target="_blank" rel="noopener">GITHUB SOURCE ↗</a>
+           <a id="ghLink" href="https://github.com" target="_blank" rel="noopener">GITHUB SOURCE ↗</a>
     </div>
     <div id="content">Loading...</div>
   </main>
@@ -391,7 +391,10 @@
 <script>
   const USER = "tcc-zzifer";
   const REPO = "THE-CIRCULAR-CANON";
-  const WEB3FORMS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
+
+  const GOOGLE_FORM_URL = "https://google.com";
+  const ENTRY_CHAR = "entry.476593206";
+  const ENTRY_TIER = "entry.1721095919";
 
   const FILES = {
     scaling: "scaling/scaling.md",
@@ -497,7 +500,7 @@
 
     const notice = document.createElement("div");
     notice.className = "box";
-    notice.innerHTML = "<b>CLOSED ARCHIVE:</b> Public posting is disabled. Submissions are delivered privately to the author's inbox for manual verification under TCC 4.0 rules.";
+    notice.innerHTML = "<b>CLOSED ARCHIVE:</b> Public posting is disabled. Submissions are delivered privately to the author's queue for manual verification under TCC 4.0 rules.";
 
     const form = document.createElement("form");
     form.className = "tcc-form";
@@ -507,12 +510,12 @@
     f1.className = "field";
     const l1 = document.createElement("label");
     l1.setAttribute("for", "charName");
-    l1.textContent = "Имя персонажа / Вселенная (Character / Verse) *";
+    l1.textContent = "CHARACTER / VERSE NAME *";
     const i1 = document.createElement("input");
     i1.type = "text";
     i1.id = "charName";
     i1.required = true;
-    i1.placeholder = "Например: Superboy-Prime (DC) / Tenchi Muyo";
+    i1.placeholder = "e.g. Superboy-Prime (DC) / Tenchi Muyo";
     f1.appendChild(l1);
     f1.appendChild(i1);
 
@@ -520,19 +523,19 @@
     f2.className = "field";
     const l2 = document.createElement("label");
     l2.setAttribute("for", "claimedTier");
-    l2.textContent = "Какой тир ему ставят на VSBW / CSAP *";
+    l2.textContent = "CLAIMED TIER ON VSBW / CSAP *";
     const i2 = document.createElement("input");
     i2.type = "text";
     i2.id = "claimedTier";
     i2.required = true;
-    i2.placeholder = "Например: High 1-A / Tier 0 / Extraversal";
+    i2.placeholder = "e.g. High 1-A / Tier 0 / Extraversal";
     f2.appendChild(l2);
     f2.appendChild(i2);
 
     const btn = document.createElement("button");
     btn.type = "submit";
     btn.className = "neon-btn";
-    btn.textContent = "ОТПРАВИТЬ НА ПРОВЕРКУ TCC";
+    btn.textContent = "SUBMIT FOR TCC AUDIT";
 
     const status = document.createElement("div");
     status.id = "formStatus";
@@ -551,40 +554,22 @@
   async function submitRequest(e) {
     e.preventDefault();
     const status = document.getElementById("formStatus");
+    status.innerHTML = '<div class="box">Transmitting request...</div>';
 
-    if (WEB3FORMS_KEY === "YOUR_WEB3FORMS_ACCESS_KEY") {
-      status.innerHTML = '<div class="box red"><b>SETUP REQUIRED:</b> Вставь свой ключ Web3Forms в переменную <code>WEB3FORMS_KEY</code> внутри <code>index.html</code>, чтобы заявки приходили на почту.</div>';
-      return;
-    }
-
-    status.innerHTML = '<div class="box">Отправка заявки...</div>';
-
-    const charVal = document.getElementById("charName").value;
-    const tierVal = document.getElementById("claimedTier").value;
+    const formData = new URLSearchParams();
+    formData.append(ENTRY_CHAR, document.getElementById("charName").value);
+    formData.append(ENTRY_TIER, document.getElementById("claimedTier").value);
 
     try {
-      const res = await fetch("https://web3forms.com", {
+      await fetch(GOOGLE_FORM_URL, {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json"
-        },
-        body: JSON.stringify({
-          access_key: WEB3FORMS_KEY,
-          subject: "TCC Request: " + charVal,
-          character_or_verse: charVal,
-          vsbw_csap_tier: tierVal
-        })
+        mode: "no-cors",
+        body: formData
       });
-      const data = await res.json();
-      if (data.success) {
-        status.innerHTML = '<div class="box"><b>ПРИНЯТО:</b> Заявка отправлена автору на проверку по законам TCC.</div>';
-        document.getElementById("reqForm").reset();
-      } else {
-        status.innerHTML = '<div class="box red"><b>ОШИБКА:</b> Не удалось отправить. Проверь ключ Web3Forms.</div>';
-      }
+      status.innerHTML = '<div class="box"><b>RECEIVED:</b> Submission delivered to the author for TCC verification.</div>';
+      document.getElementById("reqForm").reset();
     } catch (err) {
-      status.innerHTML = '<div class="box red"><b>ОШИБКА СЕТИ:</b> Попробуй повторить отправку позже.</div>';
+      status.innerHTML = '<div class="box red"><b>NETWORK ERROR:</b> Could not transmit request. Try again later.</div>';
     }
   }
 
@@ -623,3 +608,4 @@
 </script>
 </body>
 </html>
+
