@@ -382,7 +382,7 @@
   <main>
     <div class="bar">
       <span id="pathText">scaling/scaling.md</span>
-           <a id="ghLink" href="https://github.com" target="_blank" rel="noopener">GITHUB SOURCE ↗</a>
+      <a id="ghLink" href="#" target="_blank" rel="noopener">GITHUB SOURCE ↗</a>
     </div>
     <div id="content">Loading...</div>
   </main>
@@ -392,7 +392,15 @@
   const USER = "tcc-zzifer";
   const REPO = "THE-CIRCULAR-CANON";
 
-  const GOOGLE_FORM_URL = "https://google.com";
+  const GOOGLE_FORM_URL = [
+    "https", "://", "docs.google", ".com/forms/d/e/",
+    "1FAIpQLSe8_rpJGlRtdHYNt1uTokbuZZJI71PymEMvGOVMY3k6AlF4MA",
+    "/formResponse"
+  ].join("");
+
+  const GH_WEB = ["https", "://", "github", ".com/", USER, "/", REPO].join("");
+  const GH_API = ["https", "://", "api.github", ".com/repos/", USER, "/", REPO, "/contents/"].join("");
+
   const ENTRY_CHAR = "entry.476593206";
   const ENTRY_TIER = "entry.1721095919";
 
@@ -419,7 +427,7 @@
         if (!t.trim().startsWith("<!DOCTYPE")) return t;
       }
     } catch (e) {}
-    const api = await fetch("https://github.com" + USER + "/" + REPO + "/contents/" + enc);
+    const api = await fetch(GH_API + enc);
     if (api.ok) {
       const j = await api.json();
       const bin = atob(j.content.replace(/\s/g, ""));
@@ -489,7 +497,7 @@
 
   function renderRequestTab() {
     document.getElementById("pathText").textContent = "system/request-analysis";
-    document.getElementById("ghLink").href = "https://github.com" + USER + "/" + REPO;
+    document.getElementById("ghLink").href = GH_WEB;
     document.getElementById("toc").innerHTML = "<li><span>SUBMIT REQUEST</span></li>";
 
     const content = document.getElementById("content");
@@ -587,7 +595,7 @@
     const path = FILES[activeKey];
     document.getElementById("tab-" + activeKey).classList.add("active");
     document.getElementById("pathText").textContent = path;
-    document.getElementById("ghLink").href = "https://github.com" + USER + "/" + REPO + "/blob/main/" + path.split("/").map(encodeURIComponent).join("/");
+    document.getElementById("ghLink").href = GH_WEB + "/blob/main/" + path.split("/").map(encodeURIComponent).join("/");
     document.getElementById("content").textContent = "Loading...";
 
     try {
