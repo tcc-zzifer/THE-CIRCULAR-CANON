@@ -1,12 +1,20 @@
-TCC SCALING — Introduction & Author's Note
-Notice: This scaling system is not a universal standard built for the public, nor does it claim to be flawless. It is a deliberate, author-driven attempt to patch the recurring logical loopholes found across conventional powerscaling—crafted specifically for the TCC universe.
-________________________________________
-Author's Vision & Purpose
-TCC Scaling represents the author's personal vision of how hierarchy, scale, and power should function within fiction. It does not pretend to be the "best" or absolute truth in logic, yet it actively works to eliminate contradictions, hollow statements, and broken tiers that plague traditional systems.
-Whether you choose to accept this logic or reject it is entirely your decision. You are free to criticize it, tear it apart, or praise it—it makes no difference to its foundation. This is my structure, built according to my own reasoning rather than for mass approval or community consensus.
-Built Specifically for the TCC Cosmology
-•	Tailored to One World: While the principles outlined here can be applied to other works of fiction, this system is created specifically for the TCC cosmology, which itself is strictly grounded in internal logic.
-•	Cosmology & Scaling as One: Here, scaling is not detached from world-building—every tier exists to serve and align with the structural rules, layers, and mechanics of TCC without leaving gaps behind.
+
+КРУГОВОЙ КАНОН: АНАЛИТИЧЕСКАЯ СИСТЕМА (ККАС) — Введение и примечание автора
+
+Примечание: Данная аналитическая система не является общепринятым стандартом для масс и не претендует на статус «идеальной» или «непогрешимой». Это осознанная, авторская попытка закрыть системные логические дыры, двойные стандарты и абсурдные допущения, которыми пропитаны классические площадки оценки вымышленных миров — созданная на русском языке и выстроенная в первую очередь под внутреннюю архитектуру вселенной «Круговой Канон: Оригинальные Миры» (ККОМ).
+
+Видение и цель автора
+
+Круговой Канон: Аналитическая Система отражает личный взгляд автора на то, как иерархия, масштаб, боевая механика и законы мироздания должны работать в художественных произведениях. Система не претендует на звание «абсолютной истины», но жёстко отсекает противоречия, пустые заявления, сломанные уровни и псевдоматематический шум, разрушающие традиционные вики-шаблоны.
+Принимать эту логику или отвергать её — исключительно ваше решение. Вы вправе критиковать её, разбирать по частям или хвалить — это никак не влияет на её фундамент. Эта структура создана по внутреннему разумению автора, а не ради одобрения толпы или консенсуса на форумах.
+
+Суверенный стандарт на русском языке
+
+
+• Оригинал на родном языке: Официальным первоисточником Кругового Канона является исключительно русский язык — без слепого копирования англоязычных терминов и западных вики-шаблонов. Переводы на иные языки (включая региональные издания для народов России) носят вторичный характер по отношению к русскому оригиналу.
+
+• Единство мира и анализа: Система не оторвана от живого повествования — каждый уровень и каждое правило служат конкретной структуре, слоям и физике «Кругового Канона: Оригинальных Миров», не оставляя зазоров между теорией и тем, что показано в кадре.
+
 ________________________________________
 Tier Hierarchy & Scale Structure
 Instead of relying on generic wiki templates, TCC Scaling divides power and scale into sequential Scales, where each Scale is broken down into four distinct, grounded progression tiers (with the sole exception of Demiurges, which follow their own classification):
