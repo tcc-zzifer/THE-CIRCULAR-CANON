@@ -174,26 +174,35 @@ ________________________________________
 
 • 15-Высший (11D+) — Верхние высшие размерности: диапазон 11D+, обозначающий финальный размерный порог перед Демиургами (16 Шкала).
 
-16 — The Demiurge Spectrum (Author's Ceiling of TCC)
-Structural Exception: Demiurges are not subdivided into Starting, Average, Large, or Extra-large. Their standing is determined not by raw destructive output, but by independence from creation, absence of vulnerabilities, non-descent into the world, and the architectural quality of the cosmos itself.
+16 — Спектр Демиургов (Авторский потолок ККАС)
+Структурное исключение: Демиурги не подразделяются на Начальный, Средний, Крупный или Сверхкрупный уровни. Их положение определяется не грубой разрушительной мощью, а происхождением, независимостью от творения, отсутствием уязвимостей, отказом от спуска в мир и архитектурным качеством самого мироздания.
 
-16-A — Local Demiurge
-•	Nature & Scope: A creator whose authority and creative nature are confined within a single local world, isolated universe, pocket realm, or bounded sector of reality.
-•	Constraints: Beyond its native domain or against higher cosmological layers, its creative supremacy ceases to apply. It remains bound by internal laws, finite reserves, emotional limits, or direct defeat by comparable forces, and actively interacts with its creation.
-•	Note (15 Scale Inhabitant vs. 16-A Local Creator): The distinction between 15 Scale and 16-A is strictly ontological—separating an inhabitant living inside higher dimensions (15 Scale) from the creator of a bounded, local structure (16-A). Even though 15 Scale entities operate within higher dimensions, they remain inhabitants rather than creators of their framework; conversely, a 16-A entity is a true creator, but strictly of a localized domain. Consequently, an inhabitant of higher dimensions (15 Scale) from a vast cosmology can readily outscale and defeat a 16-A Demiurge whose authority is limited to a local universe or pocket realm.
+16-A — Локальный / Внутризамысловый Демиург
 
-16-B — Bound Demiurge
-•	Nature & Scope: The creator of a vast, multi-layered cosmos (including higher dimensions) that still falls short of absolute autonomy due to direct attachment, internal limits, or world constraints.
-•	Key Identifiers (Any of the following locks an entity into 16-B):
-o	Descent & Interference: Steps down into creation directly or through avatars, communicates with inhabitants, or intervenes in mortal affairs.
-o	Vulnerabilities & Dependence: Possesses confirmed weaknesses (can be harmed, weakened, deceived, or disrupted) or depends on the state, laws, or balance of its creation.
-o	Architectural Limits: Leaves traceable anchors inside the world or presides over a small, flawed, or logically inconsistent cosmology.
+• Природа и масштаб: Творец, созданный внешним Архитектором (16-C) внутри замысла, либо чья власть и созидательная природа ограничены отдельным локальным миром, изолированной вселенной, карманным измерением или выделенным сектором реальности (включая целую систему Канонов внутри полотна).
 
-Equivalence & Scale Overlap between 16-A and 16-B (Sub-Tier Parity)
+• Ограничения: Находясь внутри нарисованного холста, такая сущность остаётся порождением внешнего замысла — обладает именем, формой, личностью или главенствующей эмоцией (например, абсолютной убеждённостью в собственном всемогуществе: «Я создатель всего! Я ВСЁ»), даже если внутри своего творения она не имеет ни одной физической или структурной уязвимости и никогда не спускается в миры, наблюдая за всем с престола. За пределами своего домена или против высшего Автономного Демиурга (16-C) её власть не действует.
 
-• Same Tier, Different Scope: 16-A and 16-B belong to the same overarching tier (below the strict binary threshold of 16-C). The distinction is strictly structural: 16-B has created the entirety of their verse's cosmology, whereas 16-A has created a specific domain, sector, or layer within a larger structure.
+• Примечание (Обитатель 15 Шкалы против 16-A Локального Творца): Различие между 15 Шкалой и 16-A носит строго онтологический характер — оно отделяет обитателя, живущего внутри высших размерностей (15 Шкала), от создателя ограниченной структуры (16-A). Несмотря на то, что сущности 15 Шкалы действуют в высших размерностях, они остаются обитателями, а не творцами своей системы; напротив, сущность 16-A является подлинным создателем, но строго в пределах локального домена. Следовательно, обитатель высших размерностей (15 Шкалы) из колоссальной космологии способен превзойти и победить Демиурга 16-A, чья власть ограничена одним локальным миром или карманным измерением (но не Архитектора, создавшего бесконечную систему Канонов).
 
-• Domain Size Over Total Verse Title: Because cosmologies vary drastically in scale and density, 16-A is not automatically weaker than 16-B. If the domain created by a 16-A entity is larger, denser, or structurally superior to the entire small cosmology created by a 16-B entity, that 16-A can be equal to or even surpass that 16-B.
+16-B — Связанный Первотворец (Внешний аналитический фильтр)
+
+• Природа и масштаб: Верховный первотворец в рамках собственного художественного произведения (не имеющий внешнего создателя над собой внутри канона), создавший всю обширную многослойную космологию (включая высшие размерности), но не достигающий абсолютной автономии из-за прямой привязанности, внутренних лимитов или ограничений мира.
+
+• Ключевые идентификаторы (Любой из следующих признаков фиксирует сущность в 16-B):
+  
+  o Спуск и вмешательство: Спускается в творение напрямую или через аватары, общается с обитателями или вмешивается в дела смертных.
+  
+  o Уязвимости и зависимость: Обладает подтверждёнными слабостями (может быть ранен, ослаблен, обманут, стёрт или зависит от артефактов, стабилизаторов памяти, состояния, законов или баланса своего творения).
+  
+  o Архитектурные пределы: Оставляет отслеживаемые якоря внутри мира, страдает от эмоций вроде скуки либо возглавляет малую, ущербную или логически противоречивую космологию.
+
+Равенство и пересечение масштабов между 16-A и 16-B (Паритет подуровней)
+
+• Один ярус, разная природа и охват: 16-A и 16-B принадлежат к одному надъярусу (ниже строгого бинарного порога 16-C). Различие носит строго структурный характер: 16-B является единственным первотворцом всей космологии своего произведения, но связан ограничениями и не создан никем извне внутри истории, тогда как 16-A создан внешним Архитектором (16-C) внутри замысла либо создал отдельный сектор/систему внутри большей структуры.
+
+• Масштаб домена важнее титула создателя всего мира: Поскольку космологии радикально различаются по объёму, плотности и качеству, 16-A не является автоматически слабее 16-B. Если система или домен, созданный сущностью 16-A, превосходит по масштабу, плотности и отсутствию уязвимостей всю космологию, созданную сущностью 16-B, такой 16-A стоит наравне с 16-B или легко превосходит его.
+
 
 16-C — Autonomous Demiurge / Creator-Observer (Absolute Ceiling)
 •	Nature & Scope: The supreme, most coherent formulation of a creator within fiction. It rejects the self-contradictory label of "Boundless"—as anything written exists within the boundary of the work—yet within that boundary, its supremacy is total and unblemished.
