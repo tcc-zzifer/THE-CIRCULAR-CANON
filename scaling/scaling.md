@@ -223,165 +223,151 @@ ________________________________________
 
 • Порог нулевой терпимости: Квалификация в 16-C носит строго бинарный характер. Если нарушен или отсутствует хотя бы один критерий — сколь угодно незначительный, — доступ в 16-C пожизненно закрыт, а сущность фиксируется на уровне 16-B (Связанный Демиург) или ниже.
 
+1. Визуальный примат и контекстуальное пояснение (Показанное действие >>>>>> Заявление)
+• Строгий стандарт визуального медиа: К анализу допускаются исключительно иллюстрированные и анимированные произведения — такие как фильмы, мультфильмы, комиксы, манга, статичные визуальные хроники и сюжетные игровые кат-сцены. Чисто текстовые рассказы, аудиоспектакли и текстовые записи лора не допускаются к оценке.
 
-1. Visual Primacy & Contextual Clarification (Feat >>>>>> Statement)
+• Абсолютный авторитет экрана: Реплики персонажей, записи в датабуках и сторонние комментарии авторов имеют нулевой вес, если не подкреплены завершённым визуальным действием в кадре.
 
+• Запрет на непоказанный потенциал: Хвастовство о сдерживании сил или наличии скрытой мощи никогда не повышает рейтинг; каждый профиль привязан строго к доказанным действиям.
 
-• Strict Visual Medium Standard: Only illustrated and animated works—such as films, cartoons, comics, manga, and scripted game cutscenes—qualify for analysis. Written-only stories, audio dramas, and text-only lore entries are barred from evaluation.
+• Контекстуальное пояснение для неоднозначных сцен: Хотя действие на экране всегда стоит на первом месте, пояснения рассказчика или надписи в кадре могут служить подтверждающим доказательством, когда изображённое событие носит абстрактный или визуально неясный характер.
 
-• Absolute Authority of the Screen: Spoken lines from characters, databook entries, and outside comments from creators carry zero weight unless backed by finished visual action.
+• Фильтр близости к действию: Надписи и ремарки рассказчика не получают слепого доверия; они учитываются только тогда, когда остаются верны тому, что реально показано. Текст, объясняющий видимую механику, считается действительным, тогда как витиеватая гипербола, противоречащая изображению или преувеличивающая событие, отбрасывается.
 
-• Ban on Unshown Potential: Boasts about holding back or possessing hidden power never elevate a rating; every profile stays tied strictly to proven deeds.
+2. Запрет на пиксель-скейлинг и обратные энергетические расчёты
+• Измерение пикселей экрана и перевод вспышек, облаков пыли или ударных волн в джоули или тонны тротилового эквивалента строго запрещены. Художественное изображение служит композиции, а не инженерным чертежам.
 
-• Contextual Clarification for Ambiguous Scenes: While screen action comes first, narrator explanations or captions can serve as supporting proof when an illustrated event is abstract or visually unclear.
+• Разрушения (1–14 Шкала) калибруются буквально по физическому объекту, который был пробит или смещён, его материалу, плотности и толщине — а не по декоративным визуальным эффектам или абстрактным названиям локаций.
 
-• Proximity to Action Filter: Captions and narrator remarks do not receive unchecked trust; they count only when they stay faithful to what is actually shown. Text that explains a visible mechanic is valid, whereas flowery hype that clashes with the drawing or exaggerates the event is thrown out.
+• Обрушение здания путём перерезания слабых опор или обхода стен с помощью кислоты и фазирования отражает тактическую точность или специализированную механику, но не базовую ударную силу уровня разрушения здания.
 
-2. Ban on Pixel-Scaling & Reverse Energy Math
+3. Закон цены, выносливости и анатомии (с учётом исключений)
+• Напоминание о пределах организма и конструкции: Бойцы являются функциональными биологическими или механическими системами, а не бесконечными таблицами характеристик. По умолчанию каждое действие подчиняется Закону цены — затратам выносливости, термической нагрузке, болевому шоку, психологическому напряжению и восстановлению после атак.
 
-•	Measuring screen pixels and converting flashes, dust clouds, or shockwaves into joules or tons of TNT is strictly prohibited. Art serves composition, not engineering blueprints.
+• Природные исключения (Отсутствие физической усталости): Данное ограничение не является абсолютным запретом на неисчерпаемый запас сил — если сама природа или конституция вида прямо исключает физическое истощение (например, маннды в ККОМ, не нуждающиеся в сне, пище или отдыхе и не испытывающие физической усталости), это учитывается как их законная особенность, хотя они всё равно несут психологический и тактический груз.
 
-•	Destruction (1–14 Scale) is calibrated literally by the structural object breached or displaced, its physical material, density, and thickness—never by decorative visual effects or abstract room labels.
+• Отсутствие монолитной прочности: Внешняя броня не защищает внутренние органы или узлы от ударных волн, удушья, токсинов, радиации или точечных ударов по незащищённым точкам (глаза, суставы, сенсоры), если обратное не обусловлено природой существа.
 
-•	Collapsing a building by severing weak pillars or bypassing walls with acid/phasing reflects tactical precision or specialized mechanics, not baseline building-level striking force.
+• Границы регенерации: Регенерация строго ограничена запасами энергии/биомассы и критическими структурными точками опоры (мозг, сердце, ядро).
 
-3. The Law of Price, Stamina & Anatomy
+4. Верховенство Боевого Интеллекта (БИ), Закон Концептуального Порога и нелинейность исходов
+• Отсутствие гарантированной победы: Обладание более высокой Шкалой или статусом Демиурга (вплоть до 16-B) измеряет масштаб возможностей, но никогда не служит «кнопкой автоматической победы». Исход боя зависит от Боевого Интеллекта (БИ), стартовой дистанции, рельефа, ошибок под давлением и совместимости стилей.
 
-•	Combatants are functional biological or mechanical systems, not infinite spreadsheets. Every action is bound by stamina limits, thermal strain, pain shock, and post-attack recovery (The Law of Price).
+• Закон Концептуального Порога (Линейность сил против нелинейности разума): Способности и базовые параметры могут развиваться линейно, но ни одна способность (манипуляции временем, варп, реткон-удары, взлом кода) не работает как безусловный чит против равного или концептуально/физически превосходящего противника. При равенстве сил способности взаимно блокируются либо требуют истощающего спама, переводя бой в жёсткую физическую схватку, где единственным нелинейным и решающим фактором остаётся разум, контроль пространства и БИ.
 
-•	No Monolithic Durability: External armor does not protect internal organs from shockwaves, asphyxiation, toxins, radiation, or precision strikes to unarmored weak points (eyes, joints, sensors).
+• Запрет на линейные цепочки (A > B > C): Победа над более сильным противником с помощью ловушек, уязвимых точек или тактического истощения не наделяет победителя физическим масштабом побеждённого.
 
-•	Regeneration is strictly bounded by energy/biomass reserves and critical structural anchor points (brain, heart, core).
+• Уклонение от линии огня (Aim-dodging) и телепортация: Уход с линии прицеливания отражает БИ и предвидение, а не сверхскорость; телепортация является пространственной утилитой, а не физической боевой скоростью.
 
-4. Supremacy of Battle Intelligence (BIQ) & Non-Linear Outcomes
+• Обязательное объявление режима оценки: Каждое сравнение обязано заранее фиксировать формат — Равное столкновение (базовый уровень без подготовки и внешней помощи) или Ситуативное столкновение (ловушки, время на подготовку, спецснаряжение и контроль среды).
 
-•	Holding a higher Scale measures capacity, never a guaranteed victory. Outcomes depend on BIQ, starting range, terrain, execution errors under stress, and style compatibility.
+5. Разделение векторов скорости, линейные конституции и специализированные механики
 
-•	No A > B > C Chains: Defeating a superior opponent via traps, weak points, or exhaustion does not grant the victor that opponent's physical scale.
+• Скорость делится на три невзаимозаменяемых показателя: Боевая скорость, Скорость передвижения и Скорость реакции.
 
-•	Aim-dodging reflects BIQ and anticipation, not super-speed. Teleportation is spatial utility, not physical combat velocity.
+• Специализированные способности (хакс, иллюзии, манипуляции разумом/душой, искривление пространства) ограничены продемонстрированным радиусом, задержкой активации, затратами сил и совместимостью с целью (например, ментальные атаки бесполезны против бездушных машин).
 
-•	Every evaluation must declare its mode upfront: Equal Engagement (unassisted baseline, no prep) or Situational Engagement (traps, prep time, specialized gear).
+• Природное исключение (Линейные расы): Если конституция вида прямо определяет пропорциональный рост всех физических, скоростных и концептуальных параметров (как у манндов в ККОМ), это фиксируется как уникальная особенность данного вида.
 
-5. Separation of Speed Vectors & Specialized Mechanics
+• Запрет на искусственную уравниловку вселенных (Verse Equalization): Несовместимые энергетические системы (выносливость, радиация, духовная энергия, техно-ядра) никогда не сливаются в единое универсальное топливо.
 
-•	Velocity is divided into three non-interchangeable metrics: Combat Speed, Travel Velocity, and Reaction Speed.
+6. Закон Концептуального Порога (Линейность сил против нелинейности разума)
 
-•	Specialized abilities (Hax, illusions, mind/soul manipulation, spatial warping) are bounded by demonstrated radius, activation latency, stamina cost, and target compatibility (e.g., mind attacks fail against soulless machines).
+• Способности и базовые параметры могут развиваться линейно, но ни одна способность (манипуляции временем, варп, реткон-удары, взлом кода) не работает как безусловный чит против равного или концептуально/физически превосходящего противника.
 
-•	No Artificial Verse Equalization: Incompatible energy systems (stamina, radiation, spiritual energy, tech cores) are never merged into a single universal fuel.
+• При равенстве сил способности взаимно блокируются либо требуют истощающего спама, переводя бой в жёсткую физическую схватку, где единственным нелинейным и решающим фактором остаётся разум, контроль пространства и БИ.
 
-6. Segregation of Gags, Gameplay & Non-Canon
+7. Закон цены и классификация структурного воздействия
 
-•	Comedic gags, parodies, and slapstick anomalies are isolated in a zero-evidence zone and never override an entity's serious narrative baseline.
+• Последствие действия (Исключения по природе): Каждое применение силы несёт обязательную цену — от истощения и отдачи до психологического и морального груза. Исключение составляют существа, чья фундаментальная природа исключает физическую усталость (например, маннды, не знающие физического истощения, но несущие психологический груз).
 
-•	Interactive games are evaluated strictly through scripted story cutscenes, never through UI health bars, respawns, or gameplay exploits.
+• Три уровня структурного воздействия:
+  
+  o Пробитие / Трещины: Проникновение или разрушение участка цели без уничтожения её общей массы.
+  
+  o Разрушение: Разламывание или обрушение цели в обломки и руины.
+  
+  o Тотальная аннигиляция: Полное уничтожение материи или существования без какого-либо остатка.
 
-•	Distinct visual adaptations (anime, comics, films, games) and chronological eras are evaluated separately—zero artificial composites and zero cross-scaling via background Easter eggs.
+8. Негарантированная победа на всех уровнях (1 Шкала — 16-B) и онтология против боевой мощи
 
-7. Unfiltered Canon & Psychological Integrity
+• Ни одна Шкала не гарантирует победу (1 Шкала — 16-B): Обладание более высокой Шкалой или рангом Демиурга — от 1 Шкалы вплоть до 16-B — никогда не служит кнопкой автоматической победы. Исход решают Боевой Интеллект (БИ), подготовка, слабые точки, истощение по Закону цены, контр-механики, рельеф и каноничные ошибки.
 
-•	Canonical defeats, operational mistakes, aging, and permanent injuries are mandatory parts of an entity's profile and cannot be erased to protect an inflated rating.
+• Онтологический статус против боевой силы (Пример: 15 Шкала против 16-A / 16-B): Переход от 15 Шкалы к 16-A носит строго онтологический характер (обитатель высших размерностей против творца локального домена). Обитатель 11D+ (15-Высший) из колоссальной космологии легко превосходит и побеждает Локального Демиурга (16-A), создавшего лишь одну 3D-вселенную, а в ситуативных условиях способен одолеть и уязвимого Связанного Демиурга (16-B).
 
-•	Combatants retain their canonical personality, moral limiters, and arrogance. Protagonist plot armor is stripped away in neutral evaluations.
+• Всеобщий охват и единственное исключение 16-C: Данный принцип действует для любых нижних уровней против уязвимых высших вплоть до 16-B. Единственным абсолютным исключением является 16-C (Автономный Демиург), находящийся за односторонним стеклом вне любого поля боя.
 
-•	Identical evidentiary standards apply symmetrically to every entity without exception.
+9. Обязательный учёт сюжетных поражений и астрономических переменных
 
-8. Digital Simulations & Subordinate Units
+• Отказ от оправдания «сюжетной глупостью» (PIS): Каноничные поражения, тактические просчёты и ошибки никогда не списываются как «случайность» ради защиты завышенного рейтинга. Показанные провалы доказывают уязвимость бойца к просчётам, туннельному зрению и предельным нагрузкам.
 
-•	Manipulating code or deleting files inside a software sandbox applies strictly within that host program and holds zero equivalence to destroying physical matter (13 Scale). Outside the network, digital entities remain bound to physical hardware.
+• Закон астрономических переменных: Реальные схватки никогда не проходят в стерильном вакууме статичных цифр. Каждый бой зависит от бесчисленного множества факторов — тайминга, слепых зон, неровностей рельефа, микроотвлечений, психологического давления, погоды, опоры и секундного колебания. Ни один боец не обладает безошибочным всеведением в бою.
 
-•	Summoned creatures, drones, and armies are evaluated separately from their commander; neutralizing the commander concludes the engagement.
+10. Нефильтрованный канон и психологическая целостность
 
-9. Validation of 13–15 Scale (Universes & Higher Dimensions)
+• Каноничные поражения, операционные ошибки, старение и необратимые травмы являются обязательной частью профиля сущности и не могут быть вычеркнуты ради защиты рейтинга.
 
-•	Labels like "dimension," "realm," or "pocket universe" carry zero weight without visualized volume: a city-sized pocket realm is 6 Scale, not 13 Scale.
+• Бойцы сохраняют свой каноничный характер, моральные ограничители и гордыню. Сюжетная броня главного героя отключается в нейтральном анализе.
 
-•	Observing a single universe from an external interface or pocket space does not grant multiversal standing (14 Scale).
+• К каждой сущности применяются абсолютно одинаковые стандарты доказательств без исключений.
 
-•	15 Scale (High Dimensional) requires explicit structural proof of existing on or operating within a higher dimension (3–7D, 7–11D, 11D+), never poetic buzzwords.
+11. Изоляция гэгов, игровых условностей и неканона
 
-10. Abolition of "Boundless" & Out-of-Scale Author Boundary (Tier 16)
+• Комедийные гэги, пародии и слэпстик изолируются в зоне нулевых доказательств и никогда не перекрывают серьёзный нарративный уровень сущности.
 
-•	The self-contradictory label "Boundless" is permanently banned: anything defined within a catalog exists inside the boundary of fiction.
+• Интерактивные игры оцениваются строго по сюжетным кат-сценам, а не по полоскам здоровья интерфейса, респавнам или игровым багам.
 
-•	The absolute ceiling inside fiction is The Demiurge Spectrum (16-A / 16-B / 16-C), where supreme 16-C standing demands zero vulnerabilities, absolute non-descent, and a vast, logically coherent cosmology.
+• Разные визуальные адаптации (аниме, комиксы, фильмы, игры) и хронологические эпохи оцениваются отдельно — без искусственных композитов и кросс-скейлинга через фоновые пасхалки.
 
-•	The real-world human author stands strictly outside the scale and is excluded from evaluation.
+12. Цифровые симуляции и подчинённые юниты
 
-11. The Law of Price & Impact Classification
+• Манипуляции кодом или удаление файлов внутри программной песочницы действуют строго внутри этой программы и не имеют ничего общего с разрушением физической материи (13 Шкала). За пределами сети цифровые сущности привязаны к физическому оборудованию.
 
-•	Consequence of Action (Scope & Nature Exceptions): Every deployment of force carries a mandatory cost—ranging from stamina drain and structural recoil to psychological strain and moral consequences—for entities bound by natural limits. Exceptions exist for beings whose fundamental nature bypasses physical tolls (for example, Mannds, who bear no physical exhaustion due to their innate constitution, though they still experience psychological weight). When a cost exists within a character's nature, it must be strictly accounted for in evaluations.
+• Призванные существа, дроны и армии оцениваются отдельно от своего командира; нейтрализация командира завершает столкновение.
 
-•	Three Tiers of Structural Impact:
-	o	Breaching / Cracking: Piercing or fracturing a target without destroying its overall structural mass.
-	o	Destruction: Shattering or collapsing a target into rubble or debris.
-	o	Total Annihilation: Complete eradication of matter or existence leaving zero remainder.
+13. Принятие неопределённых уровней и запрет на спекуляции («Возможно»)
 
-12. Acceptance of Indeterminate Tiers & Ban on Speculative Speculation ("Possibly")
+• Естественная неопределённость важнее натянутых рейтингов: Если каноничные подвиги или космологические пределы сущности намеренно не раскрыты и не поддаются точному измерению, отсутствие фиксированного тира является абсолютно нормальным.
 
-•	Natural Ambiguity Over Forced Ratings: It is completely valid and expected for certain entities to lack a precise, fixed tier when their canonical feats or cosmological limits are intentionally undefined or unquantifiable.
+• Строгий запрет на «Возможно» (Possibly) и спекулятивное раздувание: Отсутствие точного тира никогда не служит поводом для форумных споров, гимнастики цепного скейлинга или навешивания ярлыков вроде «Возможно» на профиль. Сущность оценивается строго по конкретно доказанному — никогда по догадкам.
 
-•	Strict Prohibition of "Possibly" & Speculative Inflation: Lack of a definitive rating is never grounds for endless forum debates, chain-scaling gymnastics, or slapping speculative labels such as "Possibly" onto a profile. An entity is rated strictly by what is concretely proven—never by guesswork.
+14. Запрет на недостоверный лор, метафоры и нефактические события (Аннулирование нулевой истины)
 
-13. Minimum Structural Threshold for a Complete Cosmology
+• Абсолютное требование объективного факта: Событие, космологический слой или подвиг действительны для оценки только тогда, когда существуют как неоспоримая, объективная реальность в каноне произведения.
 
-•	A fictional world does not qualify as a complete, valid cosmology unless it contains at least five structurally distinct dimensions/realms (differing in physical laws, architecture, or ontological nature rather than identical copies) and an established Creator entity (at minimum 16-A — Local Demiurge). Worlds lacking this foundational structural depth and origin point are classified as incomplete fragments or isolated settings rather than full cosmologies.
+• Мгновенное обнуление недостоверных заявлений: Если повествование, рассказчик или лор прямо подают событие как слух, легенду, субъективную галлюцинацию, метафору, «истину Шрёдингера» или прямо указывают, что событие неточно либо могло не произойти («всё канон, ничто не истинно»), оно имеет нулевой аналитический вес и полностью исключается из анализа.
 
-14. Narrative Primacy & Ban on Plotless Lorebooks
+15. Валидация 13–15 Шкалы (Вселенные и высшие размерности)
 
-•	A valid cosmology cannot exist merely as an empty worldbuilding encyclopedia, dry lorebook, or conceptual showcase written solely to inflate scaling tiers. To qualify as a legitimate cosmology, the work must feature a genuine, coherent narrative—complete with driving conflict, character agency, stakes, and plot progression—where the cosmological structure serves the story rather than replacing it. Plotless lore manuals and "cosmology-for-the-sake-of-cosmology" texts are automatically disqualified.
+•Ярлыки вроде «измерение», «царство» или «карманная вселенная» имеют нулевой вес без визуализированного объёма: карманный мир размером с город — это 6 Шкала, а не 13 Шкала.
 
-15. Mandatory Inclusion of Narrative Losses & Infinite Situational Variance
+• Наблюдение за одной вселенной через внешний интерфейс или карманное пространство не даёт мультивселенского статуса (14 Шкала).
 
-•	Rejection of the "Plot-Induced Stupidity" Excuse: Canonical defeats, tactical blunders, and so-called "plot losses" are never dismissed as outliers or ignored to protect a character's rating. On-screen failures prove that a combatant is fallible, capable of miscalculation, susceptible to tunnel vision, and bound by hard operational limits.
+• 15 Шкала (Высшие размерности) требует явного структурного доказательства существования или действия в высшем измерении (3–7D, 7–11D, 11D+), а не поэтических громких слов.
 
-•	The Law of Astronomical Variables: Real confrontations are never decided in a sterile vacuum of static stats. Every engagement is governed by an astronomical web of situational variables—timing, blind spots, terrain irregularities, micro-distractions, psychological pressure, weather, footing, and split-second hesitation. No character possesses flawless omniscience in battle; accounting for these countless factors is mandatory in every TCC evaluation.
+16. Минимальный структурный порог полноценной космологии
 
-16. Ban on VS-Style Plot & Writing Comparisons (Subjectivity Boundary)
+• Вымышленный мир не признаётся полноценной, действительной космологией, если не содержит как минимум пяти структурно различных измерений/миров (отличающихся физическими законами, архитектурой или онтологической природой, а не являющихся одинаковыми копиями) и установленной сущности Творца (минимум 16-A — Локальный Демиург). Миры без этой базовой структурной глубины и точки происхождения классифицируются как неполные фрагменты или изолированные сеттинги.
 
-•	Prohibition of Narrative Scorecards: Comparing story quality, character writing, tragedy, backstories, themes, or cultural impact in a competitive "VS" point-scoring format is strictly prohibited. Assigning arbitrary points to narrative elements to declare one story "objectively superior" to another is analytical fraud.
+17. Нарративный примат и запрет на бессюжетные лорбуки
 
-•	Logic vs. Taste Separation: Physical capabilities, structural scale, and tactical mechanics can be analyzed through rigorous logical systems and visual evidence—even if not to 100% mathematical perfection. Narrative appreciation, emotional resonance, and thematic value, however, belong entirely to personal taste. Different stories serve different genres and artistic purposes; reducing subjective storytelling to a scoreboard falsifies both art and analysis.
+• Действительная космология не может существовать лишь как пустая энциклопедия мироустройства, сухой лорбук или концептуальная витрина, написанная исключительно ради раздувания тиров. Чтобы считаться законной космологией, произведение обязано иметь подлинное, связное повествование с движущим конфликтом, волей персонажей, ставками и развитием сюжета, где космология служит истории, а не заменяет её. Бессюжетные справочники и «космология ради космологии» автоматически дисквалифицируются.
 
-17. Narrative Archetypes & Definition of a Hollow Character
+18. Оценка по исполнению, а не по мотивам автора (Исключение анти-чек-листа)
 
-•	No Superior Archetype: Every well-crafted character carries both narrative strengths and weaknesses, and no archetype is inherently "better" than another—whether a classic superhero, a cosmic dictator, a duty-bound sentinel, or a villain driven by trauma and conviction. Each exists to fulfill a distinct dramatic function within its own story.
+• Суть важнее происхождения: Вымышленная вселенная, изначально задуманная с учётом высоких масштабов или битв, полностью допускается к оценке в ККАС при условии, что готовое произведение даёт связный сюжет, реальные ставки, проработанных персонажей и строгую внутреннюю логику вместо пустой гонки за большими цифрами.
 
-•	The Standard of a Bad Character: Under TCC standards, a genuinely poorly written character is not defined by having fewer stat points, minor flaws, or losing a comparison to another figure. A bad character is an empty shell with no actual story, identity, or dramatic role—an entity that possesses nothing memorable beyond raw power and tier inflation.
+• Незначимость авторского мотива: Сторонние домыслы о том, зачем автор создал вселенную, имеют нулевой аналитический вес. Если итоговый мир представляет собой качественную, непротиворечивую историю без искусственной накрутки статов, он оценивается строго по фактическому исполнению. Дисквалифицируются только пустые «миры-чек-листы», лишённые настоящего сюжета.
 
-18. Non-Guaranteed Victory Across Tiers & Ontological vs. Combat Supremacy (1–16-B vs. 16-C)
+19. Отмена ярлыка «Безграничный» и граница реального автора (16 Шкала)
 
-•	No Tier Guarantees Victory (1 Scale through 16-B): Holding a higher numerical scale or Demiurge rank—from 1 Scale all the way up to 16-B—never serves as an automatic "win button." Higher tiers measure destructive capacity, dimensional scope, or creative status, not invincibility. Any combatant or entity within this range can be defeated by a lower-tiered opponent when decisive factors align.
+• Самопротиворечивый ярлык «Безграничный» (Boundless) пожизненно запрещён: всё, что определено в каталоге, существует внутри границ вымысла.
 
-•	Decisive Factors Enabling Lower-Tier Victories: Outcomes across 1 Scale to 16-B are governed by Battle Intelligence (BIQ), tactical preparation, exploitation of anatomical or structural weak points, stamina exhaustion under the Law of Price, specialized hax or style counters, environmental terrain, and canonical operational mistakes (tunnel vision, arrogance, or miscalculation).
+• Абсолютным потолком внутри фикшена является Спектр Демиургов (16-A / 16-B / 16-C), где высший статус 16-C требует нулевых уязвимостей, абсолютного отказа от спуска и масштабной, логически связной космологии.
 
-•	Ontological Status vs. Combat Power (Illustrative Example: 15 Scale vs. 16-A / 16-B): The transition from 15 Scale to 16-A is strictly ontological—distinguishing an inhabitant of higher dimensions (15 Scale) from a creator of a bounded domain (16-A)—rather than a linear step in raw combat strength. For example, an inhabitant of an 11D+ realm (15-Higher) originating from a vast, deep cosmology effortlessly outscales and crushes a Local Demiurge (16-A) who created only a single 3D universe or pocket world, and under situational conditions can even defeat a vulnerable Bound Demiurge (16-B) due to its confirmed weaknesses, descent, or attachment.
+• Реальный человек-автор находится строго за пределами шкалы и исключён из оценки.
 
-•	Universal Scope & The Sole Exception of 16-C: The 15 Scale vs. 16-A / 16-B scenario above is purely an illustrative example; this principle applies universally to any lower-tier entities or superior cosmologies confronting vulnerable higher tiers up to 16-B. Only 16-C (Autonomous Demiurge) stands as the sole absolute exception—for the obvious reason that it exists entirely behind one-way glass with zero physical form, zero projections, zero descent, zero vulnerabilities, and zero presence inside any battlefield where tactical factors or combat could ever apply.
+20. Распределение Демиургов в ККОМ, масштаб локальных доменов и аналитический интеллект (16-A против 16-B)
 
-19. Demiurge Distribution in TCC, Local Scale Magnitude & Analytical IQ (16-A vs. 16-B)
+• Отсутствие 16-B внутри ККОМ: Внутри самой космологии ККОМ отсутствуют сущности 16-B — существует строго один 16-C (единственный Автономный Архитектор за стеклом) и 16-A (внутризамысловый Творец всей системы Инфинити Канонов, созданный внешним 16-C, а также локальные творцы). Классификация 16-B служит аналитическим фильтром для связанных верховных божеств в сторонних произведениях.
 
-•	Absence of 16-B Within TCC: Within the TCC cosmology itself, there are zero 16-B entities—strictly one 16-C (the sole Autonomous Architect who created everything) and numerous 16-A Demiurges. Because 16-B defines a creator who made the entirety of a work yet remains bound, attached, or vulnerable to it, no such entity exists in TCC, where the creator of everything is entirely autonomous. The 16-B classification serves primarily as an analytical filter for bound supreme deities in external fiction.
-
-•	"Local" Does Not Mean "Small": Every 16-A Demiurge in TCC is bound to a specific Canon—which, by definition, represents a localized sector within the greater whole rather than the entirety of creation. However, "local" refers strictly to structural boundary, not physical or dimensional size: a 16-A domain can still encompass a colossal, multi-layered macro-cosmology of immense scale.
-
-•	16-A Defeating 16-B & Mandatory Use of Analytical IQ: Because scale and cosmological depth vary drastically across works, a 16-A Demiurge presiding over a massive, complex Canon can readily overpower and defeat a 16-B Demiurge whose "entire" creation is smaller, shallower, or riddled with vulnerabilities. Tier letters (A vs. B) are never a substitute for brainpower—analysts must evaluate actual structural magnitude, depth, and mechanics using their own IQ rather than blindly assuming B automatically beats A.
-
-20. Evaluation by Execution, Not Authorial Intent (Anti-Checklist Exception)
-
-• Substance Over Origin: A fictional universe originally conceived with powerscaling or high-tier battles in mind is still fully eligible for TCC evaluations, provided the finished work delivers a coherent plot, genuine narrative stakes, developed characters, and strict internal logic rather than a hollow race for bigger numbers.
-
-• Irrelevance of Authorial Motive: External speculation about why an author created a verse carries zero analytical weight. If the resulting world stands as a well-crafted, self-consistent story free of stat-padding, it is judged strictly on its actual execution. Only empty "checklist worlds" devoid of real storytelling remain disqualified.
-
-21. Contextual Narration & Textual Clarification (Ambiguous Visual Scenes)
-
-• Clarifying Unclear Visuals: While the Visual Frame remains primary, narration, narrator commentary, or on-screen text can be used as valid supporting evidence when a visualized event is abstract, visually ambiguous, or leaves the exact mechanics of the action unclear.
-
-• Proximity to Action Requirement: Narrator statements are not granted 100% blind authority; they are admissible only when the text aligns reasonably closely with what is actually depicted on screen. Text that clarifies a shown phenomenon counts, whereas grandiloquent statements that blatantly contradict or wildly exaggerate the visual scene remain invalid.
-
-22. Ban on Unreliable Lore, Metaphors & Non-Factual Events (Zero-Truth Annulment)
-
-• Absolute Requirement of Objective Fact: An event, cosmological layer, or feat is valid for evaluation only if it exists as an indisputable, objective reality within the work's canon.
-
-• Instant Nullification of "Unreliable" Claims: If the narrative, narrator, or lore explicitly frames an event as a rumor, legend, subjective hallucination, metaphor, "Schrödinger's truth," or explicitly states that the event is inaccurate or might not have happened ("everything is canon, nothing is true"), it carries zero analytical weight and is completely excluded from scaling. Speculative illusions and unconfirmed myths cannot be used to inflate a verse's tier.
