@@ -26,94 +26,153 @@ ________________________________________
 
 • Сверхкрупный уровень — пиковый предел текущей шкалы, сокращающий разрыв до следующего уровня.
 ________________________________________
-1 Scale (Sub-Human & Biological Baseline)
-•	1-Starting level — Microorganisms, single-celled organisms, and protozoan parasites.
-•	1-Average level — Insects and small animals.
-•	1-Large level — Weakened individuals, disabled persons, children, incapable individuals, cats, corgis, and similar small domestic animals.
-•	1-Extra-large level — Wolves, wild boars, lynxes, and comparable predatory or heavy wildlife.
+1 Шкала (Субчеловеческий и базовый биологический уровень)
 
-2 Scale — Human Level
-•	2-Starting level — Ordinary adult civilians without combat training, athletic conditioning, or real fight experience.
-•	2-Average level — Physically fit adults, standard soldiers, street fighters, or individuals armed with basic melee or standard firearms.
-•	2-Large level — Professional athletes, combat veterans, elite special forces operatives, and masters of close-quarters combat and tactical marksmanship within real human anatomy.
-•	2-Extra-large level — The absolute peak of real human biology (maximum strength, endurance, reaction speed, and high BIQ without supernatural traits) paired with light weaponry.
+• 1-Начальный уровень — Микроорганизмы, одноклеточные организмы и простейшие паразиты.
 
-3 Scale — Superhuman & Tactical Level
-•	3-Starting level — Initial breach beyond human anatomy: shattering wood, brick, and thin metal, and surviving impacts lethal to ordinary humans.
-•	3-Average level — Destroying load-bearing walls, concrete slabs, and bending thick steel; equivalent to heavy-caliber firearms and fragmentation grenades.
-•	3-Large level — Demolishing structural supports, fortified rooms, and light armored vehicles; equivalent to heavy infantry ordnance (RPGs, autocannons).
-•	3-Extra-large level — Instant obliteration of large fortified interiors, tank armor, and heavy barriers without yet reaching full-building scale.
+• 1-Средний уровень — Насекомые и мелкие животные.
 
-4 Scale — Building & Complex Scale
-•	4-Starting level — Complete destruction or collapse of small structures: houses, bunkers, hangars, and isolated outposts.
-•	4-Average level — Destruction of standard multi-story residential buildings, administrative blocks, and industrial halls.
-•	4-Large level — Demolition of massive high-rises, skyscrapers, and major military bases.
-•	4-Extra-large level — Total annihilation of gigantic multi-level complexes and heavy fortification hubs in a single decisive act.
+• 1-Крупный уровень — Ослабленные люди, люди с ограниченными возможностями, дети, недееспособные лица, кошки, корги и аналогичные мелкие домашние животные.
 
-5 Scale — District & Sector Scale
-•	5-Starting level — Destruction of a single dense city block or a fortified defensive cluster of multiple buildings.
-•	5-Average level — Leveling several consecutive city blocks or a large residential/industrial district.
-•	5-Large level — Destruction of an entire urban sector or major industrial zone.
-•	5-Extra-large level — Complete erasure of a small town or large military sector on the threshold of a full city.
+• 1-Сверхкрупный уровень — Волки, кабаны, рыси и сопоставимые хищные или крупные дикие животные.
 
-6 Scale — City & Terrain Scale
-•	6-Starting level — Destruction of a full small city along with its entire infrastructure.
-•	6-Average level — Destruction of a major city or large urban agglomeration.
-•	6-Large level — Leveling gigantic metropolises and deep multi-tiered subterranean cities.
-•	6-Extra-large level — Shattering or displacing entire mountain ranges, ridges, and major geological formations.
+2 Шкала — Человеческий уровень
 
-7 Scale — Island & Nation Scale
-•	7-Starting level — Destruction or splitting of a large island.
-•	7-Average level — Scale of an archipelago or the territory of a small nation.
-•	7-Large level — Destruction of the territory of a full medium-sized country.
-•	7-Extra-large level — Destruction of vast territories comparable to the largest sovereign powers.
+• 2-Начальный уровень — Обычные взрослые гражданские лица без боевой подготовки, спортивной закалки или реального опыта драк.
 
-8 Scale — Continental Scale
-•	8-Starting level — Critical devastation of a major region or subcontinent.
-•	8-Average level — Complete destruction or displacement of an entire continent.
-•	8-Large level — Simultaneous destruction of multiple continents.
-•	8-Extra-large level — Total scorching of a planet's entire surface, biosphere, and crust without shattering its gravitational core.
+• 2-Средний уровень — Физически развитые взрослые, рядовые солдаты, уличные бойцы или лица, вооружённые базовым холодным или стандартным огнестрельным оружием.
 
-9 Scale — Planetary Scale
-•	9-Starting level — Destruction of large asteroids, moons, and dwarf planets.
-•	9-Average level — Complete destruction of a standard Earth-like planet, overcoming its gravitational binding integrity.
-•	9-Large level — Destruction of super-Earths and ice giants.
-•	9-Extra-large level — Destruction of gas giants on the scale of Jupiter up to the threshold of stellar ignition.
+• 2-Крупный уровень — Профессиональные спортсмены, ветераны боевых действий, бойцы элитных спецподразделений и мастера рукопашного боя и тактической стрельбы в рамках реальной человеческой анатомии.
 
-10 Scale — Stellar Scale
-•	10-Starting level — Destruction of brown, red, and white dwarfs.
-•	10-Average level — Complete destruction of full main-sequence stars of solar type.
-•	10-Large level — Destruction of massive stars and blue/red giants.
-•	10-Extra-large level — Destruction of supergiants and hypergiants at the upper limit of stellar mass.
+• 2-Сверхкрупный уровень — Абсолютный пик реальной человеческой биологии (максимальная сила, выносливость, скорость реакции и высокий БИ без сверхъестественных черт) в сочетании с лёгким вооружением.
 
-11 Scale — Solar System Scale
-•	11-Starting level — Destruction of a star along with its inner planetary orbits.
-•	11-Average level — Complete destruction of a local star system with all its planets and belts within a unified radius.
-•	11-Large level — Scale of extended binary and multiple-star systems.
-•	11-Extra-large level — Simultaneous destruction of dozens or hundreds of neighboring star systems (interstellar sector).
+3 Шкала — Сверхчеловеческий и тактический уровень
 
-12 Scale — Galactic Scale
-•	12-Starting level — Destruction of dense star clusters and dwarf galaxies.
-•	12-Average level — Complete destruction or creation of a full spiral galaxy on the scale of the Milky Way.
-•	12-Large level — Destruction of giant elliptical galaxies and local galaxy groups.
-•	12-Extra-large level — Destruction of galaxy superclusters and large-scale cosmic filaments up to the boundaries of observable matter.
+• 3-Начальный уровень — Первичный выход за пределы человеческой анатомии: разрушение дерева, кирпича и тонкого металла, а также выживание после ударов, смертельных для обычных людей.
 
-13 Scale — Universal Scale
-•	13-Starting level — Destruction of all observable matter within a universe without affecting its underlying space and time.
-•	13-Average level — Complete destruction or creation of a single closed universe (3D space together with its linear timeline).
-•	13-Large level — Destruction of a large composite universe encompassing attached pocket dimensions or internal sub-layers within a single timeline.
-•	13-Extra-large level — Complete erasure of an entire universal continuum with all its internal realms on the threshold of multiple independent universes.
+• 3-Средний уровень — Разрушение несущих стен, бетонных плит и сгибание толстой стали; эквивалентно крупнокалиберному огнестрельному оружию и осколочным гранатам.
 
-14 Scale — Multiversal Scale
-•	14-Starting level — A small group of separate, independent universes not yet bound into a unified macro-system.
-•	14-Average level — A full multiverse: a large, cohesive network or system of numerous independent universes within a single plane of existence.
-•	14-Large level — An endless or infinite multiverse comprising countless independent universes across one horizontal layer.
-•	14-Extra-large level — The ceiling of a multiversal plane: the totality of universes and structural links within a single dimensional tier prior to ascending to a higher dimensional layer (15 Scale).
+• 3-Крупный уровень — Уничтожение опорных конструкций, укреплённых помещений и лёгкой бронетехники; эквивалентно тяжёлому пехотному вооружению (РПГ, автоматические пушки).
 
-15 Scale — High Dimensional
-•	15-Lower (3–7D) — Lower higher dimensions: breaching beyond standard 3D space into the 3D+ to 7D range.
-•	15-Middle (7–11D) — Middle higher dimensions: entities and structures operating within the 7D to 11D range.
-•	15-Higher (11D+) — Upper higher dimensions: the 11D+ range, marking the final dimensional threshold prior to Demiurges (Tier 16).
+• 3-Сверхкрупный уровень — Мгновенное уничтожение крупных укреплённых внутренних помещений, танковой брони и тяжёлых заграждений без выхода на масштаб целого здания.
+
+4 Шкала — Масштаб зданий и комплексов
+
+• 4-Начальный уровень — Полное разрушение или обрушение малых построек: домов, бункеров, ангаров и изолированных аванпостов.
+
+• 4-Средний уровень — Разрушение стандартных многоэтажных жилых зданий, административных блоков и промышленных цехов.
+
+• 4-Крупный уровень — Снос массивных высотных зданий, небоскрёбов и крупных военных баз.
+
+• 4-Сверхкрупный уровень — Тотальное уничтожение гигантских многоуровневых комплексов и тяжёлых укрепрайонов одним решающим действием.
+
+5 Шкала — Масштаб районов и секторов
+
+• 5-Начальный уровень — Разрушение одного плотного городского квартала или укреплённого оборонительного узла из нескольких зданий.
+
+• 5-Средний уровень — Уничтожение нескольких смежных городских кварталов или крупного жилого/промышленного района.
+
+• 5-Крупный уровень — Разрушение целого городского сектора или крупной промышленной зоны.
+
+• 5-Сверхкрупный уровень — Полное стирание небольшого города или крупного военного сектора на пороге полноценного города.
+
+6 Шкала — Масштаб городов и рельефа
+
+• 6-Начальный уровень — Разрушение полноценного малого города вместе со всей его инфраструктурой.
+
+• 6-Средний уровень — Разрушение крупного города или большой городской агломерации.
+
+• 6-Крупный уровень — Уничтожение гигантских мегаполисов и глубоких многоярусных подземных городов.
+
+• 6-Сверхкрупный уровень — Раскалывание или смещение целых горных цепей, хребтов и крупных геологических образований.
+
+7 Шкала — Масштаб островов и государств
+
+• 7-Начальный уровень — Разрушение или раскол крупного острова.
+
+• 7-Средний уровень — Масштаб архипелага или территории небольшого государства.
+
+• 7-Крупный уровень — Уничтожение территории полноценной страны средних размеров.
+
+• 7-Сверхкрупный уровень — Разрушение обширных территорий, сопоставимых с крупнейшими суверенными державами.
+
+8 Шкала — Континентальный масштаб
+
+• 8-Начальный уровень — Критическое опустошение крупного региона или субконтинента.
+
+• 8-Средний уровень — Полное разрушение или смещение целого континента.
+
+• 8-Крупный уровень — Одновременное разрушение нескольких континентов.
+
+• 8-Сверхкрупный уровень — Тотальное выжигание всей поверхности, биосферы и коры планеты без разрушения её гравитационного ядра.
+
+9 Шкала — Планетарный масштаб
+
+• 9-Начальный уровень — Разрушение крупных астероидов, лун и карликовых планет.
+
+• 9-Средний уровень — Полное разрушение стандартной планеты земного типа с преодолением её гравитационной целостности.
+
+• 9-Крупный уровень — Разрушение суперземель и ледяных гигантов.
+
+• 9-Сверхкрупный уровень — Разрушение газовых гигантов масштаба Юпитера вплоть до порога зажигания звезды.
+
+10 Шкала — Звёздный масштаб
+
+• 10-Начальный уровень — Разрушение коричневых, красных и белых карликов.
+
+• 10-Средний уровень — Полное разрушение полноценных звёзд главной последовательности солнечного типа.
+
+• 10-Крупный уровень — Разрушение массивных звёзд и голубых/красных гигантов.
+
+• 10-Сверхкрупный уровень — Разрушение сверхгигантов и гипергигантов на верхнем пределе звёздной массы.
+
+11 Шкала — Масштаб звёздных систем
+
+• 11-Начальный уровень — Разрушение звезды вместе с её внутренними планетными орбитами.
+
+• 11-Средний уровень — Полное разрушение локальной звёздной системы со всеми её планетами и поясами в пределах единого радиуса.
+
+• 11-Крупный уровень — Масштаб протяжённых двойных и кратных звёздных систем.
+
+• 11-Сверхкрупный уровень — Одновременное разрушение десятков или сотен соседних звёздных систем (межзвёздный сектор).
+
+12 Шкала — Галактический масштаб
+
+• 12-Начальный уровень — Разрушение плотных звёздных скоплений и карликовых галактик.
+
+• 12-Средний уровень — Полное разрушение или создание полноценной спиральной галактики масштаба Млечного Пути.
+
+• 12-Крупный уровень — Разрушение гигантских эллиптических галактик и местных групп галактик.
+
+• 12-Сверхкрупный уровень — Разрушение сверхскоплений галактик и крупномасштабных космических нитей вплоть до границ наблюдаемой материи.
+
+13 Шкала — Вселенский масштаб
+
+• 13-Начальный уровень — Уничтожение всей наблюдаемой материи внутри вселенной без затрагивания её базового пространства и времени.
+
+• 13-Средний уровень — Полное разрушение или создание одной замкнутой вселенной (3D-пространства вместе с её линейной временной линией).
+
+• 13-Крупный уровень — Разрушение крупной составной вселенной, включающей присоединённые карманные измерения или внутренние подслои в рамках одной временной линии.
+
+• 13-Сверхкрупный уровень — Полное стирание целого вселенского континуума со всеми его внутренними мирами на пороге множества независимых вселенных.
+
+14 Шкала — Мультивселенский масштаб
+
+• 14-Начальный уровень — Небольшая группа отдельных, независимых вселенных, ещё не объединённых в единую макросистему.
+
+• 14-Средний уровень — Полноценная мультивселенная: крупная, связная сеть или система многочисленных независимых вселенных в пределах одной плоскости бытия.
+
+• 14-Крупный уровень — Бесконечная мультивселенная, включающая бесчисленное множество независимых вселенных на одном горизонтальном слое.
+
+• 14-Сверхкрупный уровень — Потолок мультивселенской плоскости: совокупность вселенных и структурных связей в пределах одного размерного яруса перед восхождением на более высокий размерный слой (15 Шкала).
+
+15 Шкала — Высшие размерности
+
+• 15-Низший (3–7D) — Нижние высшие размерности: выход за пределы стандартного 3D-пространства в диапазон от 3D+ до 7D.
+
+• 15-Средний (7–11D) — Средние высшие размерности: сущности и структуры, действующие в диапазоне от 7D до 11D.
+
+• 15-Высший (11D+) — Верхние высшие размерности: диапазон 11D+, обозначающий финальный размерный порог перед Демиургами (16 Шкала).
 
 16 — The Demiurge Spectrum (Author's Ceiling of TCC)
 Structural Exception: Demiurges are not subdivided into Starting, Average, Large, or Extra-large. Their standing is determined not by raw destructive output, but by independence from creation, absence of vulnerabilities, non-descent into the world, and the architectural quality of the cosmos itself.
