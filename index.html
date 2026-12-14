@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TCC™ — THE CIRCULAR CANON</title>
+  <title>КК™ — КРУГОВОЙ КАНОН</title>
   <style>
     :root {
       --bg: #050508; --panel: #0b0c12; --neon: #8b5cf6;
@@ -28,12 +28,12 @@
       font-weight: 900; letter-spacing: 2px; color: #fff;
       text-shadow: 0 0 10px var(--neon);
     }
-    .logo span { font-size: 0.72rem; color: var(--bright); font-weight: 700; }
-    nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+    .logo span { font-size: 0.75rem; color: var(--bright); font-weight: 700; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
     .btn {
       background: rgba(139, 92, 246, 0.08); color: var(--text);
-      border: 1px solid rgba(139, 92, 246, 0.35); padding: 7px 14px;
-      border-radius: 6px; cursor: pointer; font-size: 0.88rem; transition: 0.2s;
+      border: 1px solid rgba(139, 92, 246, 0.35); padding: 8px 16px;
+      border-radius: 6px; cursor: pointer; font-size: 0.9rem; transition: 0.2s;
     }
     .btn:hover, .btn.active {
       background: rgba(139, 92, 246, 0.25); border-color: var(--bright);
@@ -60,17 +60,35 @@
 <body>
 
 <header>
-  <div class="logo">TCC™ <span>(THE CIRCULAR CANON) ❯</span></div>
-  <nav id="nav"><span style="color:var(--bright);font-size:0.85rem;">Загрузка разделов...</span></nav>
+  <div class="logo">КК™ <span>(КРУГОВОЙ КАНОН) ❯</span></div>
+  <nav id="nav"></nav>
 </header>
 
-<main id="view"><div class="status">Синхронизация с репозиторием...</div></main>
+<main id="view"><div class="status">Загрузка документа...</div></main>
 
 <script>
-  const USER = 'tcc-zzifer', REPO = 'THE-CIRCULAR-CANON', BRANCH = 'main';
-  const nav = document.getElementById('nav'), view = document.getElementById('view');
+  // Ваши точные закодированные ссылки из адресной строки GitHub
+  const DOCS = [
+    {
+      title: 'Правила и База',
+      url: 'https://github.com/tcc-zzifer/THE-CIRCULAR-CANON/blob/main/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%20%D0%B8%20%D0%91%D0%B0%D0%B7%D0%B0.md'
+    },
+    {
+      title: 'Анализ',
+      url: 'https://github.com/tcc-zzifer/THE-CIRCULAR-CANON/blob/main/%D0%A0%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B2%2C%20%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9%20%D0%B8%20%D0%A4%D0%94/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7.md'
+    }
+  ];
 
-  // Встроенный надёжный парсер Markdown без сторонних CDN
+  const nav = document.getElementById('nav');
+  const view = document.getElementById('view');
+
+  // Автоматически переводим обычную ссылку https://github.com в прямую raw-ссылку
+  function toRawUrl(githubUrl) {
+    return githubUrl
+      .replace('https://github.com/', 'https://githubusercontent.com')
+      .replace('/blob/', '/');
+  }
+
   function renderMD(md) {
     const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
     let html = esc(md)
@@ -86,52 +104,29 @@
     return html.split(/\n{2,}/).map(p => /^<(h\d|ul|blockquote)/.test(p.trim()) ? p : `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
   }
 
-  async function openDoc(path, btn) {
+  async function openDoc(githubUrl, btn) {
     document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
     if (btn) btn.classList.add('active');
-    view.innerHTML = '<div class="status">Загрузка текста...</div>';
+    view.innerHTML = '<div class="status">Загрузка текста из репозитория...</div>';
+
     try {
-      const url = `https://githubusercontent.com{USER}/${REPO}/${BRANCH}/${path.split('/').map(encodeURIComponent).join('/')}`;
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const res = await fetch(toRawUrl(githubUrl));
+      if (!res.ok) throw new Error(`Код ответа ${res.status}`);
       view.innerHTML = renderMD(await res.text());
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (e) {
-      view.innerHTML = `<div class="status" style="color:#f87171;">Ошибка загрузки: ${e.message}</div>`;
+      view.innerHTML = `<div class="status" style="color:#f87171;">Ошибка загрузки (${e.message}).</div>`;
     }
   }
 
-  async function init() {
-    try {
-      // Получаем всё дерево файлов репозитория одним запросом
-      const res = await fetch(`https://github.com{USER}/${REPO}/git/trees/${BRANCH}?recursive=1`);
-      if (!res.ok) throw new Error('Не удалось получить список файлов');
-      const data = await res.json();
-      const files = data.tree.filter(f => f.type === 'blob' && /\.(md|txt)$/i.test(f.path));
-
-      if (!files.length) {
-        nav.innerHTML = '';
-        view.innerHTML = '<div class="status">Текстовые файлы не найдены.</div>';
-        return;
-      }
-
-      nav.innerHTML = '';
-      files.forEach((f, idx) => {
-        const btn = document.createElement('button');
-        btn.className = 'btn';
-        btn.textContent = f.path.split('/').pop().replace(/\.(md|txt)$/i, '');
-        btn.title = f.path;
-        btn.onclick = () => openDoc(f.path, btn);
-        nav.appendChild(btn);
-        if (idx === 0) openDoc(f.path, btn);
-      });
-    } catch (e) {
-      nav.innerHTML = '';
-      view.innerHTML = `<div class="status" style="color:#f87171;">Ошибка синхронизации: ${e.message}</div>`;
-    }
-  }
-
-  init();
+  DOCS.forEach((doc, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'btn';
+    btn.textContent = doc.title;
+    btn.onclick = () => openDoc(doc.url, btn);
+    nav.appendChild(btn);
+    if (idx === 0) openDoc(doc.url, btn);
+  });
 </script>
 </body>
 </html>
