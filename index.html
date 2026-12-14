@@ -1,1 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TCC™ — THE CIRCULAR CANON</title>
+  <style>
+    :root {
+      --bg: #050508; --panel: #0b0c12; --neon: #8b5cf6;
+      --bright: #c4b5fd; --glow: rgba(139, 92, 246, 0.55); --text: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif; line-height: 1.65;
+    }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 16px; padding: 16px 28px;
+      background: var(--panel); border-bottom: 1px solid var(--neon);
+      box-shadow: 0 4px 25px rgba(139, 92, 246, 0.25);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .logo {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 8px 18px; border: 2px solid var(--bright); border-radius: 30px;
+      box-shadow: 0 0 14px var(--glow), inset 0 0 10px var(--glow);
+      font-weight: 900; letter-spacing: 2px; color: #fff;
+      text-shadow: 0 0 10px var(--neon);
+    }
+    .logo span { font-size: 0.72rem; color: var(--bright); font-weight: 700; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+    .btn {
+      background: rgba(139, 92, 246, 0.08); color: var(--text);
+      border: 1px solid rgba(139, 92, 246, 0.35); padding: 7px 14px;
+      border-radius: 6px; cursor: pointer; font-size: 0.88rem; transition: 0.2s;
+    }
+    .btn:hover, .btn.active {
+      background: rgba(139, 92, 246, 0.25); border-color: var(--bright);
+      color: #fff; box-shadow: 0 0 14px var(--glow);
+    }
+    main {
+      max-width: 920px; margin: 32px auto; padding: 32px;
+      background: var(--panel); border: 1px solid rgba(139, 92, 246, 0.25);
+      border-radius: 12px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+    }
+    h1, h2, h3 {
+      color: #fff; text-shadow: 0 0 12px var(--glow);
+      border-bottom: 1px solid rgba(139, 92, 246, 0.25); padding-bottom: 6px;
+    }
+    blockquote {
+      margin: 18px 0; padding: 12px 18px; border-left: 3px solid var(--bright);
+      background: rgba(139, 92, 246, 0.1); border-radius: 0 6px 6px 0;
+    }
+    code { background: #161824; color: var(--bright); padding: 2px 6px; border-radius: 4px; }
+    ul { padding-left: 20px; } li { margin-bottom: 8px; }
+    .status { text-align: center; color: var(--bright); padding: 40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">TCC™ <span>(THE CIRCULAR CANON) ❯</span></div>
+  <nav id="nav"><span style="color:var(--bright);font-size:0.85rem;">Загрузка разделов...</span></nav>
+</header>
+
+<main id="view"><div class="status">Синхронизация с репозиторием...</div></main>
+
+<script>
+  const USER = 'tcc-zzifer', REPO = 'THE-CIRCULAR-CANON', BRANCH = 'main';
+  const nav = document.getElementById('nav'), view = document.getElementById('view');
+
+  // Встроенный надёжный парсер Markdown без сторонних CDN
+  function renderMD(md) {
+    const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    let html = esc(md)
+      .replace(/^### (.*$)/gm, '<h3>$1</h3>')
+      .replace(/^## (.*$)/gm, '<h2>$1</h2>')
+      .replace(/^# (.*$)/gm, '<h1>$1</h1>')
+      .replace(/^&gt; (.*$)/gm, '<blockquote>$1</blockquote>')
+      .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*(.*?)\*/g, '<em>$1</em>')
+      .replace(/`([^`]+)`/g, '<code>$1</code>')
+      .replace(/^\s*[-*•]\s+(.*$)/gm, '<li>$1</li>');
+    html = html.replace(/(<li>.*<\/li>\n?)+/g, m => `<ul>${m}</ul>`);
+    return html.split(/\n{2,}/).map(p => /^<(h\d|ul|blockquote)/.test(p.trim()) ? p : `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
+  }
+
+  async function openDoc(path, btn) {
+    document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    view.innerHTML = '<div class="status">Загрузка текста...</div>';
+    try {
+      const url = `https://githubusercontent.com{USER}/${REPO}/${BRANCH}/${path.split('/').map(encodeURIComponent).join('/')}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      view.innerHTML = renderMD(await res.text());
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (e) {
+      view.innerHTML = `<div class="status" style="color:#f87171;">Ошибка загрузки: ${e.message}</div>`;
+    }
+  }
+
+  async function init() {
+    try {
+      // Получаем всё дерево файлов репозитория одним запросом
+      const res = await fetch(`https://github.com{USER}/${REPO}/git/trees/${BRANCH}?recursive=1`);
+      if (!res.ok) throw new Error('Не удалось получить список файлов');
+      const data = await res.json();
+      const files = data.tree.filter(f => f.type === 'blob' && /\.(md|txt)$/i.test(f.path));
+
+      if (!files.length) {
+        nav.innerHTML = '';
+        view.innerHTML = '<div class="status">Текстовые файлы не найдены.</div>';
+        return;
+      }
+
+      nav.innerHTML = '';
+      files.forEach((f, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'btn';
+        btn.textContent = f.path.split('/').pop().replace(/\.(md|txt)$/i, '');
+        btn.title = f.path;
+        btn.onclick = () => openDoc(f.path, btn);
+        nav.appendChild(btn);
+        if (idx === 0) openDoc(f.path, btn);
+      });
+    } catch (e) {
+      nav.innerHTML = '';
+      view.innerHTML = `<div class="status" style="color:#f87171;">Ошибка синхронизации: ${e.message}</div>`;
+    }
+  }
+
+  init();
+</script>
+</body>
+</html>
 
