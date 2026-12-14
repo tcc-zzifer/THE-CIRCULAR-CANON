@@ -6,55 +6,67 @@
   <title>КК™ — КРУГОВОЙ КАНОН</title>
   <style>
     :root {
-      --bg: #050508; --panel: #0b0c12; --neon: #8b5cf6;
-      --bright: #c4b5fd; --glow: rgba(139, 92, 246, 0.55); --text: #e2e8f0;
+      --bg: #040407; --panel: #090a10; --neon: #9333ea;
+      --bright: #d8b4fe; --glow: rgba(147, 51, 234, 0.65); --text: #f1f5f9;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0; background: var(--bg); color: var(--text);
-      font-family: system-ui, -apple-system, sans-serif; line-height: 1.65;
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif; line-height: 1.5;
     }
     header {
       display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 16px; padding: 16px 28px;
-      background: var(--panel); border-bottom: 1px solid var(--neon);
-      box-shadow: 0 4px 25px rgba(139, 92, 246, 0.25);
-      position: sticky; top: 0; z-index: 100;
+      flex-wrap: wrap; gap: 12px; padding: 14px 28px;
+      background: var(--panel); border-bottom: 3px solid var(--neon);
+      box-shadow: 0 0 30px var(--glow); position: sticky; top: 0; z-index: 100;
     }
     .logo {
       display: inline-flex; align-items: center; gap: 10px;
-      padding: 8px 18px; border: 2px solid var(--bright); border-radius: 30px;
-      box-shadow: 0 0 14px var(--glow), inset 0 0 10px var(--glow);
-      font-weight: 900; letter-spacing: 2px; color: #fff;
-      text-shadow: 0 0 10px var(--neon);
+      padding: 6px 18px; border: 3px solid var(--bright); border-radius: 30px;
+      box-shadow: 0 0 18px var(--glow), inset 0 0 12px var(--glow);
+      font-weight: 900; font-size: 1.15rem; letter-spacing: 2px; color: #fff;
+      text-shadow: 0 0 8px #fff, 0 0 18px var(--neon);
     }
-    .logo span { font-size: 0.75rem; color: var(--bright); font-weight: 700; }
-    nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+    .logo span { font-size: 0.72rem; color: var(--bright); letter-spacing: 1.5px; }
+    nav { display: flex; gap: 10px; }
     .btn {
-      background: rgba(139, 92, 246, 0.08); color: var(--text);
-      border: 1px solid rgba(139, 92, 246, 0.35); padding: 8px 16px;
-      border-radius: 6px; cursor: pointer; font-size: 0.9rem; transition: 0.2s;
+      background: rgba(147, 51, 234, 0.12); color: #fff; font-weight: 700;
+      border: 2px solid var(--neon); padding: 7px 16px; border-radius: 8px;
+      cursor: pointer; font-size: 0.9rem; letter-spacing: 0.5px; transition: 0.2s;
+      text-shadow: 0 0 6px var(--glow);
     }
     .btn:hover, .btn.active {
-      background: rgba(139, 92, 246, 0.25); border-color: var(--bright);
-      color: #fff; box-shadow: 0 0 14px var(--glow);
+      background: rgba(147, 51, 234, 0.35); border-color: var(--bright);
+      box-shadow: 0 0 20px var(--glow), inset 0 0 10px var(--glow);
     }
     main {
-      max-width: 920px; margin: 32px auto; padding: 32px;
-      background: var(--panel); border: 1px solid rgba(139, 92, 246, 0.25);
-      border-radius: 12px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+      max-width: 960px; margin: 22px auto; padding: 26px 32px;
+      background: var(--panel); border: 3px solid var(--neon);
+      border-radius: 14px; box-shadow: 0 0 35px rgba(147, 51, 234, 0.25), inset 0 0 20px rgba(147, 51, 234, 0.08);
     }
-    h1, h2, h3 {
-      color: #fff; text-shadow: 0 0 12px var(--glow);
-      border-bottom: 1px solid rgba(139, 92, 246, 0.25); padding-bottom: 6px;
+    h1 {
+      margin: 0 0 14px; font-size: 1.55rem; font-weight: 900; letter-spacing: 1px;
+      color: #fff; text-transform: uppercase;
+      text-shadow: 0 0 8px #fff, 0 0 20px var(--neon), 0 0 35px var(--neon);
+      border-bottom: 2px solid var(--bright); padding-bottom: 8px;
     }
-    blockquote {
-      margin: 18px 0; padding: 12px 18px; border-left: 3px solid var(--bright);
-      background: rgba(139, 92, 246, 0.1); border-radius: 0 6px 6px 0;
+    h2 {
+      margin: 22px 0 10px; font-size: 1.2rem; font-weight: 800;
+      color: var(--bright); text-shadow: 0 0 12px var(--glow);
+      border-left: 4px solid var(--bright); padding-left: 12px;
+      background: rgba(147, 51, 234, 0.1); padding-top: 4px; padding-bottom: 4px;
     }
-    code { background: #161824; color: var(--bright); padding: 2px 6px; border-radius: 4px; }
-    ul { padding-left: 20px; } li { margin-bottom: 8px; }
-    .status { text-align: center; color: var(--bright); padding: 40px; }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    li::marker { color: var(--bright); }
+    .term { color: #fff; font-weight: 800; text-shadow: 0 0 10px var(--glow); }
+    .directive {
+      margin: 14px 0; padding: 10px 16px; border: 2px solid var(--bright);
+      background: rgba(147, 51, 234, 0.16); border-radius: 8px;
+      box-shadow: 0 0 16px var(--glow); font-weight: 600;
+    }
+    .status { text-align: center; color: var(--bright); padding: 30px; font-weight: 700; text-shadow: 0 0 12px var(--neon); }
   </style>
 </head>
 <body>
@@ -64,7 +76,7 @@
   <nav id="nav"></nav>
 </header>
 
-<main id="view"><div class="status">Загрузка документа...</div></main>
+<main id="view"><div class="status">Синхронизация с каноном...</div></main>
 
 <script>
   const DOCS = [
@@ -82,19 +94,39 @@
 
   const nav = document.getElementById('nav'), view = document.getElementById('view');
 
-  function renderMD(md) {
-    const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-    let html = esc(md)
-      .replace(/^### (.*$)/gm, '<h3>$1</h3>')
-      .replace(/^## (.*$)/gm, '<h2>$1</h2>')
-      .replace(/^# (.*$)/gm, '<h1>$1</h1>')
-      .replace(/^&gt; (.*$)/gm, '<blockquote>$1</blockquote>')
-      .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-      .replace(/\*(.*?)\*/g, '<em>$1</em>')
-      .replace(/`([^`]+)`/g, '<code>$1</code>')
-      .replace(/^\s*[-*•]\s+(.*$)/gm, '<li>$1</li>');
-    html = html.replace(/(<li>.*<\/li>\n?)+/g, m => `<ul>${m}</ul>`);
-    return html.split(/\n{2,}/).map(p => /^<(h\d|ul|blockquote)/.test(p.trim()) ? p : `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
+  function formatCanon(text) {
+    const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+    let out = [], inList = false;
+    const boldTerm = s => s.replace(/^([^:]{3,75}:)/, '<span class="term">$1</span>');
+
+    lines.forEach((line, i) => {
+      const clean = line.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/^#+\s*/, '');
+      const isBullet = /^[•\-*o]\s+/.test(clean);
+
+      if (isBullet) {
+        if (!inList) { out.push('<ul>'); inList = true; }
+        const item = clean.replace(/^[•\-*o]\s+/, '');
+        if (item.startsWith('Директива Кругового Канона:')) {
+          out.push('</ul><div class="directive">' + boldTerm(item) + '</div>');
+          inList = false;
+        } else {
+          out.push('<li>' + boldTerm(item) + '</li>');
+        }
+        return;
+      }
+
+      if (inList) { out.push('</ul>'); inList = false; }
+
+      if (i === 0 || /^КРУГОВОЙ КАНОН:/i.test(clean)) {
+        out.push(`<h1>${clean}</h1>`);
+      } else if (/^(Кейс \d+|[\d.]+\s*Шкала|16-[A-C]\s*—|\d+\.\s+[А-ЯЁ]|Видение и|Суверенный|Иерархия|Равенство)/i.test(clean) && clean.length < 130) {
+        out.push(`<h2>${clean}</h2>`);
+      } else {
+        out.push(`<p>${boldTerm(clean)}</p>`);
+      }
+    });
+    if (inList) out.push('</ul>');
+    return out.join('');
   }
 
   async function openDoc(doc, btn) {
@@ -102,18 +134,17 @@
     if (btn) btn.classList.add('active');
     view.innerHTML = '<div class="status">Загрузка текста...</div>';
 
-    // Сначала берём файл локально с того же домена, если открыто локально с диска — качаем с https://githubusercontent.com
     for (const url of [doc.local, doc.raw]) {
       try {
         const res = await fetch(url);
         if (res.ok) {
-          view.innerHTML = renderMD(await res.text());
+          view.innerHTML = formatCanon(await res.text());
           window.scrollTo({ top: 0, behavior: 'smooth' });
           return;
         }
       } catch (e) {}
     }
-    view.innerHTML = '<div class="status" style="color:#f87171;">Не удалось загрузить документ. Проверьте подключение к сети.</div>';
+    view.innerHTML = '<div class="status" style="color:#f87171;">Ошибка загрузки файла.</div>';
   }
 
   DOCS.forEach((doc, idx) => {
@@ -127,3 +158,4 @@
 </script>
 </body>
 </html>
+
