@@ -146,13 +146,19 @@ Strict Qualification Criteria for 16-C (The Absolute Architect)
 • Zero-Tolerance Threshold: Qualification for 16-C is strictly binary. If even a single criterion—no matter how minor—is violated or missing, access to 16-C is permanently barred and the entity is capped at 16-B (Bound Demiurge) or lower.
 
 
-1. Visual Primacy (Feat >>>>>> Statement)
 
-•	Only visual media (animation, film, scripted video game cutscenes, comics, manga) are valid for evaluation. Purely textual novels, audio narratives, and unillustrated lore entries are excluded.
+1. Visual Primacy & Contextual Clarification (Feat >>>>>> Statement)
 
-•	The Visual Frame is Absolute: Character dialogue, narration, databooks, and external creator interviews carry zero analytical weight unless corroborated by completed on-screen execution.
 
-•	No Speculative Inflation: Claims of "holding back" or unshown potential never grant higher scales; profiles are locked strictly to demonstrated ceilings.
+• Strict Visual Medium Standard: Only illustrated and animated works—such as films, cartoons, comics, manga, and scripted game cutscenes—qualify for analysis. Written-only stories, audio dramas, and text-only lore entries are barred from evaluation.
+
+• Absolute Authority of the Screen: Spoken lines from characters, databook entries, and outside comments from creators carry zero weight unless backed by finished visual action.
+
+• Ban on Unshown Potential: Boasts about holding back or possessing hidden power never elevate a rating; every profile stays tied strictly to proven deeds.
+
+• Contextual Clarification for Ambiguous Scenes: While screen action comes first, narrator explanations or captions can serve as supporting proof when an illustrated event is abstract or visually unclear.
+
+• Proximity to Action Filter: Captions and narrator remarks do not receive unchecked trust; they count only when they stay faithful to what is actually shown. Text that explains a visible mechanic is valid, whereas flowery hype that clashes with the drawing or exaggerates the event is thrown out.
 
 2. Ban on Pixel-Scaling & Reverse Energy Math
 
