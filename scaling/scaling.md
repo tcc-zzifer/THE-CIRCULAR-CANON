@@ -16,12 +16,15 @@
 • Единство мира и анализа: Система не оторвана от живого повествования — каждый уровень и каждое правило служат конкретной структуре, слоям и физике «Кругового Канона: Оригинальных Миров», не оставляя зазоров между теорией и тем, что показано в кадре.
 
 ________________________________________
-Tier Hierarchy & Scale Structure
-Instead of relying on generic wiki templates, TCC Scaling divides power and scale into sequential Scales, where each Scale is broken down into four distinct, grounded progression tiers (with the sole exception of Demiurges, which follow their own classification):
-•	Starting level — the entry threshold of a given scale.
-•	Average level — the standard, established baseline of that scale.
-•	Large level — the upper threshold before a qualitative leap in threat or capability.
-•	Extra-large level — the peak limit of the current scale, bridging the gap to the next tier.
+Иерархия уровней и структура Шкал Вместо опоры на общие вики-шаблоны Круговой Канон: Аналитическая Система разделяет силу и масштаб на последовательные Шкалы, где каждая Шкала разбита на четыре чётких, обоснованных подуровня прогрессии (за единственным исключением Демиургов, которые следуют собственной классификации): 
+
+• Начальный уровень — входной порог данной шкалы. 
+
+•Средний уровень — стандартная, устоявшаяся база этой шкалы. 
+
+• Крупный уровень — верхний порог перед качественным скачком в угрозе или возможностях. 
+
+• Сверхкрупный уровень — пиковый предел текущей шкалы, сокращающий разрыв до следующего уровня.
 ________________________________________
 1 Scale (Sub-Human & Biological Baseline)
 •	1-Starting level — Microorganisms, single-celled organisms, and protozoan parasites.
