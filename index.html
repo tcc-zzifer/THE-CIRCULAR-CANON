@@ -1,1 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КК™ — КРУГОВОЙ КАНОН</title>
+  <style>
+    :root {
+      --bg: #040407; --panel: #090a10; --neon: #9333ea;
+      --bright: #d8b4fe; --glow: rgba(147, 51, 234, 0.65); --text: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif; line-height: 1.5;
+    }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px; padding: 14px 28px;
+      background: var(--panel); border-bottom: 3px solid var(--neon);
+      box-shadow: 0 0 30px var(--glow); position: sticky; top: 0; z-index: 100;
+    }
+    .logo {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 6px 18px; border: 3px solid var(--bright); border-radius: 30px;
+      box-shadow: 0 0 18px var(--glow), inset 0 0 12px var(--glow);
+      font-weight: 900; font-size: 1.15rem; letter-spacing: 2px; color: #fff;
+      text-shadow: 0 0 8px #fff, 0 0 18px var(--neon);
+    }
+    .logo span { font-size: 0.72rem; color: var(--bright); letter-spacing: 1.5px; }
+    nav { display: flex; gap: 10px; }
+    .btn {
+      background: rgba(147, 51, 234, 0.12); color: #fff; font-weight: 700;
+      border: 2px solid var(--neon); padding: 7px 16px; border-radius: 8px;
+      cursor: pointer; font-size: 0.9rem; letter-spacing: 0.5px; transition: 0.2s;
+      text-shadow: 0 0 6px var(--glow);
+    }
+    .btn:hover, .btn.active {
+      background: rgba(147, 51, 234, 0.35); border-color: var(--bright);
+      box-shadow: 0 0 20px var(--glow), inset 0 0 10px var(--glow);
+    }
+    main {
+      max-width: 960px; margin: 22px auto; padding: 26px 32px;
+      background: var(--panel); border: 3px solid var(--neon);
+      border-radius: 14px; box-shadow: 0 0 35px rgba(147, 51, 234, 0.25), inset 0 0 20px rgba(147, 51, 234, 0.08);
+    }
+    h1 {
+      margin: 0 0 14px; font-size: 1.55rem; font-weight: 900; letter-spacing: 1px;
+      color: #fff; text-transform: uppercase;
+      text-shadow: 0 0 8px #fff, 0 0 20px var(--neon), 0 0 35px var(--neon);
+      border-bottom: 2px solid var(--bright); padding-bottom: 8px;
+    }
+    h2 {
+      margin: 22px 0 10px; font-size: 1.2rem; font-weight: 800;
+      color: var(--bright); text-shadow: 0 0 12px var(--glow);
+      border-left: 4px solid var(--bright); padding-left: 12px;
+      background: rgba(147, 51, 234, 0.1); padding-top: 4px; padding-bottom: 4px;
+    }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    li::marker { color: var(--bright); }
+    .term { color: #fff; font-weight: 800; text-shadow: 0 0 10px var(--glow); }
+    .directive {
+      margin: 14px 0; padding: 10px 16px; border: 2px solid var(--bright);
+      background: rgba(147, 51, 234, 0.16); border-radius: 8px;
+      box-shadow: 0 0 16px var(--glow); font-weight: 600;
+    }
+    .status { text-align: center; color: var(--bright); padding: 30px; font-weight: 700; text-shadow: 0 0 12px var(--neon); }
+  </style>
+</head>
+<body>
 
+<header>
+  <div class="logo">КК™ <span>(КРУГОВОЙ КАНОН) ❯</span></div>
+  <nav id="nav"></nav>
+</header>
+
+<main id="view"><div class="status">Синхронизация с каноном...</div></main>
+
+<script>
+  const DOCS = [
+    {
+      title: 'Правила и База',
+      local: './%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%20%D0%B8%20%D0%91%D0%B0%D0%B7%D0%B0.md',
+      raw: 'https://githubusercontent.com'
+    },
+    {
+      title: 'Анализ',
+      local: './%D0%A0%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%D1%8B%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B2%2C%20%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9%20%D0%B8%20%D0%A4%D0%94/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7.md',
+      raw: 'https://githubusercontent.com'
+    }
+  ];
+
+  const nav = document.getElementById('nav'), view = document.getElementById('view');
+
+  function formatCanon(text) {
+    const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+    let out = [], inList = false;
+    const boldTerm = s => s.replace(/^([^:]{3,75}:)/, '<span class="term">$1</span>');
+
+    lines.forEach((line, i) => {
+      const clean = line.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/^#+\s*/, '');
+      const isBullet = /^[•\-*o]\s+/.test(clean);
+
+      if (isBullet) {
+        if (!inList) { out.push('<ul>'); inList = true; }
+        const item = clean.replace(/^[•\-*o]\s+/, '');
+        if (item.startsWith('Директива Кругового Канона:')) {
+          out.push('</ul><div class="directive">' + boldTerm(item) + '</div>');
+          inList = false;
+        } else {
+          out.push('<li>' + boldTerm(item) + '</li>');
+        }
+        return;
+      }
+
+      if (inList) { out.push('</ul>'); inList = false; }
+
+      if (i === 0 || /^КРУГОВОЙ КАНОН:/i.test(clean)) {
+        out.push(`<h1>${clean}</h1>`);
+      } else if (/^(Кейс \d+|[\d.]+\s*Шкала|16-[A-C]\s*—|\d+\.\s+[А-ЯЁ]|Видение и|Суверенный|Иерархия|Равенство)/i.test(clean) && clean.length < 130) {
+        out.push(`<h2>${clean}</h2>`);
+      } else {
+        out.push(`<p>${boldTerm(clean)}</p>`);
+      }
+    });
+    if (inList) out.push('</ul>');
+    return out.join('');
+  }
+
+  async function openDoc(doc, btn) {
+    document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    view.innerHTML = '<div class="status">Загрузка текста...</div>';
+
+    for (const url of [doc.local, doc.raw]) {
+      try {
+        const res = await fetch(url);
+        if (res.ok) {
+          view.innerHTML = formatCanon(await res.text());
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+      } catch (e) {}
+    }
+    view.innerHTML = '<div class="status" style="color:#f87171;">Ошибка загрузки файла.</div>';
+  }
+
+  DOCS.forEach((doc, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'btn';
+    btn.textContent = doc.title;
+    btn.onclick = () => openDoc(doc, btn);
+    nav.appendChild(btn);
+    if (idx === 0) openDoc(doc, btn);
+  });
+</script>
+</body>
+</html>
